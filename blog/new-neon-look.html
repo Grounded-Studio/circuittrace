@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circuit Trace Gets a New Neon Look: What Changed in 2.0.4 | Circuit Trace</title>
+    <meta name="description" content="Circuit Trace 2.0.4 brings a new neon look: a redesigned main menu, a new mode screen, colour-coded level packs, an easier daily calendar and hints from the first level.">
+    <link rel="canonical" href="https://circuittrace.app/blog/new-neon-look.html">
+    <link rel="icon" type="image/png" href="../assets/icons/icon64.png">
+    <meta name="theme-color" content="#FAFAF8">
+    <meta property="og:title" content="A new neon look for Circuit Trace">
+    <meta property="og:description" content="Circuit Trace 2.0.4 brings a new neon look: a redesigned main menu, a new mode screen, colour-coded level packs, an easier daily calendar and hints from the first level.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://circuittrace.app/blog/new-neon-look.html">
+    <meta property="og:image" content="https://circuittrace.app/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A new neon look for Circuit Trace", "description": "Circuit Trace 2.0.4 brings a new neon look: a redesigned main menu, a new mode screen, colour-coded level packs, an easier daily calendar and hints from the first level.", "image": "https://circuittrace.app/assets/img/blog-newui-menu.webp", "author": {"@type": "Organization", "name": "Grounded Studio"}, "publisher": {"@type": "Organization", "name": "Grounded Studio", "logo": {"@type": "ImageObject", "url": "https://circuittrace.app/assets/icons/icon512.png"}}, "datePublished": "2026-11-29", "dateModified": "2026-11-29", "mainEntityOfPage": "https://circuittrace.app/blog/new-neon-look.html"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://circuittrace.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://circuittrace.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "New neon look", "item": "https://circuittrace.app/blog/new-neon-look.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Did the puzzles change in the new look?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every level, pack and your progress stay exactly the same. Only the menus and buttons around the puzzles got a new design."}}, {"@type": "Question", "name": "Where do I find all game modes now?", "acceptedAnswer": {"@type": "Answer", "text": "Tap GAME MODES on the main menu. The campaign sits at the top, and every pack, plus Endless and the Creator, is a coloured tile below it with its own progress bar."}}, {"@type": "Question", "name": "Are hints available from the first level?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. From version 2.0.4 the hint button is there from level one, and hints are unlimited in the first sectors."}}]}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261116b">
+    <style>
+        .post-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px auto 12px; max-width: 720px; }
+        .post-shots.two { grid-template-columns: repeat(2, 1fr); max-width: 520px; }
+        .post-shots figure { margin: 0; }
+        .post-shots img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.35); }
+        .post-shots figcaption { margin-top: 10px; text-align: center; font-size: .88rem; color: var(--ink-mute); }
+        .post-shots figcaption strong { display: block; color: var(--ink); font-size: .95rem; }
+        @media (max-width: 600px) { .post-shots { grid-template-columns: repeat(2, 1fr); } }
+        .post-tip { background: var(--bg-soft); border: 1px solid var(--border); border-left: 4px solid var(--orange); border-radius: 14px; padding: 18px 22px; margin: 28px 0; }
+        .post-tip p:last-child { margin-bottom: 0; }
+        .post-levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0; }
+        .post-levels div { background: var(--bg-card); border: 1.5px solid var(--border); border-radius: 14px; padding: 16px; text-align: center; }
+        .post-levels strong { display: block; font-size: 1.05rem; }
+        .post-levels span { color: var(--ink-mute); font-size: .88rem; }
+        @media (max-width: 600px) { .post-levels { grid-template-columns: 1fr; } }
+    </style>
+<!-- xp-css:start --><style>.xp{padding:40px 20px;border-top:1px solid rgba(127,127,127,.2);color:inherit;font-family:inherit}
+.xp-in{max-width:1080px;margin:0 auto}
+.xp-h{margin:0 0 16px;text-align:center;font-size:1.05rem;font-weight:700;line-height:1.3}
+.xp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+a.xp-card{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.2);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+a.xp-card:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.45)}
+.xp-card img{width:48px;height:48px;border-radius:12px;flex:0 0 48px;margin:0}
+.xp-t{display:block;font-weight:700;font-size:.98rem;line-height:1.25}
+.xp-d{display:block;margin-top:3px;font-size:.84rem;line-height:1.4;opacity:.75}
+.xp-note{margin:14px 0 0;text-align:center;font-size:.78rem;opacity:.65}
+.xp-note a{color:inherit}
+.xp [data-xp-lang]{display:none}
+html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lang="en"]{display:block}</style><!-- xp-css:end -->
+</head>
+<body>
+
+<nav>
+    <div class="c nav-inner">
+        <a href="../" class="nav-logo"><img decoding="async" width="96" height="96" src="../assets/img/logo-96.webp" alt=""><span>Circuit Trace</span></a>
+        <ul class="nav-links">
+            <li><a href="../">Home</a></li>
+            <li><a href="../features.html">Features</a></li>
+            <li><a href="../modes.html">Modes</a></li><li><a href="../daily/">Daily</a></li>
+            <li><a href="../themes.html">Themes</a></li>
+            <li><a href="../editor.html">Editor</a></li>
+            <li><a href="../support.html">Support</a></li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="nav-cta">Download →</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+    <a href="../">🏠 Home</a><a href="../features.html">✨ Features</a><a href="../modes.html">🎮 Modes</a><a href="../daily/">🧩 Daily Puzzle</a><a href="../themes.html">🌈 Themes &amp; FX</a><a href="../editor.html">🎨 Puzzle Editor</a><a href="../achievements.html">🏆 Achievements</a><a href="../support.html">💬 Support</a><a href="../contact.html">✉️ Contact</a><a href="./">📝 Blog</a>
+    <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">⬇️ Download</a>
+</div>
+
+
+<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="c"><ol><li><a href="../">Home</a></li><li><a href="./">Blog</a></li><li aria-current="page">New neon look</li></ol></div></nav>
+
+<header class="page-header">
+    <div class="c">
+        <span class="badge badge-magenta">Update</span>
+        <h1>A new neon look for Circuit Trace.</h1>
+        <p>📅 29 November 2026 · ⏱ 4 min read · ✍️ Grounded Studio</p>
+    </div>
+</header>
+
+<section class="section">
+    <div class="c">
+        <div class="prose">
+
+            <p>The puzzles in Circuit Trace always had a neon glow. The menus around them did not: grey bars, thin icons and a lot of text. Version 2.0.4 fixes that. Every screen now has the same look as the boards you play on, and everything is a little easier to find.</p>
+
+            <div class="post-shots"><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../assets/img/blog-newui-menu.webp" alt="The new Circuit Trace main menu with neon tiles"><figcaption><strong>Main menu</strong>Neon tiles, one big PLAY</figcaption></figure><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../assets/img/blog-newui-modes.webp" alt="The new mode screen with colour-coded pack tiles"><figcaption><strong>Game modes</strong>Every pack on one page</figcaption></figure><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../assets/img/blog-newui-endless.webp" alt="The Endless difficulty picker with a green to pink scale"><figcaption><strong>Endless</strong>From Casual to Legend</figcaption></figure></div>
+
+            <h2>A calmer main menu</h2>
+
+            <p>The daily puzzle, the weekly puzzles and Time Trial now each have their own colour, so you see at a glance what's waiting for you today. Below the big PLAY button, Game Modes, How to Play, Friends and Settings sit in four tiles with their own icon. Your progress is a glowing bar instead of a line of numbers.</p>
+
+            <h2>Every mode on one screen</h2>
+
+            <p>The mode screen was a long list that didn't fit on smaller phones. Now the campaign is one large card at the top, and the level packs (Classic, Diodes, Portals, Arcade, Labyrinth and the 3D Cube), Endless and the Creator are colour-coded tiles below it. Each pack shows its own progress bar, and a pack you finished gets a gold check.</p>
+
+            <h2>Level select in the colour of the sector</h2>
+
+            <p>Finished levels now light up in the colour of their sector, with your stars underneath. The level you can play next says PLAY, and locked levels show a small padlock. Five levels per row means you see a whole sector without scrolling.</p>
+
+            <div class="post-shots two"><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../assets/img/blog-newui-game.webp" alt="A Circuit Trace board with the new neon control bar"><figcaption><strong>In the game</strong>Neon undo, reset and hint</figcaption></figure><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../assets/img/blog-newui-creator.webp" alt="The redesigned Creator screen"><figcaption><strong>Creator</strong>Clear actions with icons</figcaption></figure></div>
+
+            <h2>Clearer buttons while you play</h2>
+
+            <p>Undo, reset and hint each have their own colour now: cyan, orange and yellow, with a soft glow and a short pulse when you tap. A button you can't use right now is clearly dimmed, so you're never left wondering why nothing happens.</p>
+
+            <div class="post-tip"><p><strong>Hints from level one:</strong> the hint button used to be hidden in the first sectors. Now it's there from the very first level, and hints are unlimited early on. Stuck on day one? Tap it.</p></div>
+
+            <h2>Smaller changes you might notice</h2>
+
+            <ul>
+                <li><strong>Bigger daily calendar.</strong> The day tiles are larger and further apart, so you hit the day you meant.</li>
+                <li><strong>Endless at a glance.</strong> The seven difficulties run from green to pink, with a mini board and a 1 to 7 meter.</li>
+                <li><strong>Friends, Challenges, Profile and the Shop</strong> use the same neon cards, each section in its own colour.</li>
+                <li><strong>Rate Us</strong> now always opens the Play Store page.</li>
+            </ul>
+
+            <p>Nothing about the puzzles themselves changed: all 700+ levels, your stars and your progress are exactly where you left them. Earlier this month you could already <a href="redo-a-line.html">redo a single line</a> without undoing everything, and that works the same in the new look.</p>
+
+            <hr>
+
+            <p><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Update or download Circuit Trace free on Google Play and see the new look.</a></p>
+
+            <h2>Frequently asked questions</h2>
+
+            <h3>Did the puzzles change in the new look?</h3>
+            <p>No. Every level, pack and your progress stay exactly the same. Only the menus and buttons around the puzzles got a new design.</p>
+
+            <h3>Where do I find all game modes now?</h3>
+            <p>Tap GAME MODES on the main menu. The campaign sits at the top, and every pack, plus Endless and the Creator, is a coloured tile below it with its own progress bar.</p>
+
+            <h3>Are hints available from the first level?</h3>
+            <p>Yes. From version 2.0.4 the hint button is there from level one, and hints are unlimited in the first sectors.</p>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- xp:start --><section class="xp" aria-label="Try our other apps"><div class="xp-in"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></section><!-- xp:end -->
+<footer>
+    <div class="c">
+        <div class="foot-grid">
+            <div class="foot-brand"><img decoding="async" width="96" height="96" src="../assets/img/logo-96.webp" alt="Circuit Trace logo"><p class="foot-name">Circuit Trace</p><p>Minimalist flow puzzle game by Grounded Studio.</p></div>
+            <div class="foot-col"><p class="foot-h">Product</p><ul><li><a href="../features.html">Features</a></li><li><a href="../modes.html">Game Modes</a></li><li><a href="../themes.html">Themes &amp; FX</a></li><li><a href="../editor.html">Puzzle Editor</a></li><li><a href="../achievements.html">Achievements</a></li><li><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">Download</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Resources</p><ul><li><a href="../support.html">Support & FAQ</a></li><li><a href="../press.html">Press Kit</a></li><li><a href="./">Blog</a></li><li><a href="https://grounded-studio.app" target="_blank">Grounded Studio</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Legal</p><ul><li><a href="../privacy.html">Privacy Policy</a></li><li><a href="../terms.html">Terms of Service</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+        </div>
+        <div class="foot-bottom"><div>© 2026 Grounded Studio</div><div class="foot-socials"><a href="https://tiktok.com/@circuit_trace" target="_blank">🎵</a><a href="https://instagram.com/circuittracegame" target="_blank">📸</a><a href="https://facebook.com/profile.php?id=61594812523243" target="_blank">📘</a><a href="https://www.youtube.com/@CircuitTraceGame" target="_blank" aria-label="YouTube">▶️</a></div></div>
+    </div>
+</footer>
+
+<script src="../assets/js/main.js?v=20261026b" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6dda600516274b5c81183e09a94936a2"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
