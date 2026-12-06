@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You're Invited to Circuit Trace | Circuit Trace</title>
+    <meta name="description" content="A friend invited you to play Circuit Trace, the neon connect-the-dots puzzle game. Open the invite in the app or get it free on Google Play.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://circuittrace.app/friend/">
+    <link rel="icon" type="image/png" href="../assets/icons/icon64.png">
+    <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#060A18">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://circuittrace.app/friend/">
+    <meta property="og:title" content="Play Circuit Trace with me 🧩">
+    <meta property="og:description" content="Tap to add me as a friend in Circuit Trace, the neon connect-the-dots puzzle game. Free on Google Play.">
+    <meta property="og:image" content="https://circuittrace.app/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261116b">
+    <style>
+    [hidden] { display: none !important; }
+    body.fi { background: #060A18; color: #EEF3FF; min-height: 100svh; margin: 0; }
+    .fi-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+             background: radial-gradient(60% 45% at 0% 62%, rgba(64, 140, 255, .30), transparent 70%),
+                         radial-gradient(55% 45% at 100% 40%, rgba(232, 80, 200, .24), transparent 70%),
+                         radial-gradient(70% 40% at 50% 0%, rgba(40, 70, 160, .30), transparent 70%), #060A18; }
+    .fi-bg::before { content: ""; position: absolute; inset: -40px; background: url(/assets/img/circuit-bg.svg) center / cover no-repeat; opacity: .7; }
+    .fi-wrap { width: min(480px, 100%); margin: 0 auto; padding: 28px 16px 40px; box-sizing: border-box; text-align: center; }
+    .fi-logo { display: block; width: min(300px, 74vw); height: auto; margin: 8px auto 22px; filter: drop-shadow(0 0 18px rgba(80, 160, 255, .45)); }
+    .fi-card { background: rgba(9, 14, 34, .86); border: 2px solid rgba(140, 200, 255, .55); border-radius: 26px; padding: 30px 24px 26px;
+               box-shadow: 0 0 34px rgba(90, 180, 255, .22), inset 0 0 24px rgba(90, 180, 255, .07); }
+    .fi-icon { width: 84px; height: 84px; border-radius: 20px; margin: 0 auto 16px; display: block; box-shadow: 0 0 22px rgba(232, 91, 208, .45); }
+    .fi-card h1 { font-size: clamp(1.55rem, 6vw, 2rem); line-height: 1.2; margin: 0 0 10px; color: #fff; }
+    .fi-card p { color: #C3CDE6; margin: 0 0 22px; line-height: 1.55; }
+    .fi-btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 58px; box-sizing: border-box;
+              border-radius: 16px; font-weight: 800; font-size: 1.05rem; letter-spacing: .02em; text-decoration: none; border: 2px solid transparent;
+              cursor: pointer; font-family: inherit; transition: transform .12s ease, box-shadow .2s ease; }
+    .fi-btn:active { transform: scale(.98); }
+    .fi-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .fi-open { background: linear-gradient(90deg, #3E9BFF, #E85BD0); color: #fff; box-shadow: 0 0 22px rgba(120, 140, 255, .45); margin-bottom: 12px; }
+    .fi-play { background: #fff; color: #0F172A; }
+    .fi-play svg { width: 22px; height: 22px; }
+    .fi-code { margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(120, 150, 255, .22); }
+    .fi-code small { display: block; color: #93A1C2; font-size: .86rem; margin-bottom: 10px; }
+    .fi-code-row { display: flex; gap: 10px; justify-content: center; align-items: center; }
+    .fi-code-val { font-family: 'JetBrains Mono', monospace; font-size: 1.7rem; letter-spacing: .32em; color: #8CCBFF; padding: 6px 4px 6px 14px;
+                   border: 2px dashed rgba(140, 200, 255, .5); border-radius: 12px; }
+    .fi-copy { background: transparent; color: #DCE8FF; border: 2px solid rgba(140, 200, 255, .6); border-radius: 12px; min-height: 48px; padding: 0 16px;
+               font-weight: 700; font-family: inherit; cursor: pointer; }
+    .fi-steps { text-align: left; color: #C3CDE6; font-size: .92rem; margin: 16px 0 0; padding-left: 20px; line-height: 1.6; }
+    .fi-foot { margin-top: 22px; font-size: .86rem; color: #93A1C2; }
+    .fi-foot a { color: #8CCBFF; }
+    @media (prefers-reduced-motion: reduce) { .fi-btn { transition: none; } }
+    </style>
+</head>
+<body class="fi">
+<div class="fi-bg" aria-hidden="true"></div>
+<main class="fi-wrap">
+    <a href="../" aria-label="Circuit Trace home"><img class="fi-logo" src="../assets/img/ct-title-neon.webp" width="720" height="241" alt="Circuit Trace"></a>
+    <div class="fi-card">
+        <img class="fi-icon" src="../assets/icons/icon512.png" width="84" height="84" alt="">
+        <h1 id="fTitle">You've been invited!</h1>
+        <p id="fBody">A friend wants to play Circuit Trace with you. Open the invite in the app and you're friends with one tap.</p>
+        <a class="fi-btn fi-open" id="fOpen" href="#">🧩 <span id="fOpenTxt">Open in Circuit Trace</span></a>
+        <a class="fi-btn fi-play" id="fPlay" href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.18 23.75c.36.2.78.22 1.15.07l12.5-11.5L13.67 9 3.18 23.75Z" fill="#EA4335"/><path d="M20.82 10.26a1.5 1.5 0 0 0 0-2.52l-3.17-1.84-3.64 3.35 3.64 3.35 3.17-1.34Z" fill="#FBBC04"/><path d="M3.18.25 13.67 9l3.16-2.9L4.33.18C3.96.03 3.54.05 3.18.25Z" fill="#4285F4"/><path d="M3.18.25C2.49.64 2 1.38 2 2.25v19.5c0 .87.49 1.61 1.18 2l10.49-12L3.18.25Z" fill="#34A853"/></svg>
+            <span id="fPlayTxt">Get it free on Google Play</span>
+        </a>
+        <div class="fi-code" id="fCodeBox" hidden>
+            <small id="fCodeLbl">New to the game? Your friend's code:</small>
+            <div class="fi-code-row">
+                <span class="fi-code-val" id="fCode"></span>
+                <button class="fi-copy" id="fCopy" type="button">Copy</button>
+            </div>
+            <ol class="fi-steps" id="fSteps">
+                <li>Install Circuit Trace from Google Play.</li>
+                <li>Tap this invite link again, or open FRIENDS in the game.</li>
+                <li>Enter the code to add your friend.</li>
+            </ol>
+        </div>
+    </div>
+    <p class="fi-foot" id="fFoot">Free neon puzzle game · 700+ puzzles · <a href="../">circuittrace.app</a></p>
+</main>
+<script>
+(function () {
+  var T = {
+    en: { title: "You've been invited!", body: "A friend wants to play Circuit Trace with you. Open the invite in the app and you're friends with one tap.",
+          open: "Open in Circuit Trace", play: "Get it free on Google Play", lbl: "New to the game? Your friend's code:", copy: "Copy", copied: "Copied ✓",
+          steps: ["Install Circuit Trace from Google Play.", "Tap this invite link again, or open FRIENDS in the game.", "Enter the code to add your friend."],
+          foot: "Free neon puzzle game · 700+ puzzles · ", bad: "This invite link is incomplete. Ask your friend to send it again." },
+    nl: { title: "Je bent uitgenodigd!", body: "Een vriend wil Circuit Trace met je spelen. Open de uitnodiging in de app en jullie zijn met één tik vrienden.",
+          open: "Open in Circuit Trace", play: "Gratis in de Play Store", lbl: "Nieuw in de game? De code van je vriend:", copy: "Kopieer", copied: "Gekopieerd ✓",
+          steps: ["Installeer Circuit Trace via de Play Store.", "Tik nog een keer op deze uitnodigingslink, of open VRIENDEN in de game.", "Vul de code in om je vriend toe te voegen."],
+          foot: "Gratis neon puzzelspel · 700+ puzzels · ", bad: "Deze uitnodigingslink is niet compleet. Vraag je vriend om hem opnieuw te sturen." },
+    de: { title: "Du bist eingeladen!", body: "Ein Freund möchte Circuit Trace mit dir spielen. Öffne die Einladung in der App und ihr seid mit einem Tipp befreundet.",
+          open: "In Circuit Trace öffnen", play: "Gratis bei Google Play", lbl: "Neu im Spiel? Der Code deines Freundes:", copy: "Kopieren", copied: "Kopiert ✓",
+          steps: ["Installiere Circuit Trace über Google Play.", "Tippe noch einmal auf diesen Einladungslink oder öffne FREUNDE im Spiel.", "Gib den Code ein, um deinen Freund hinzuzufügen."],
+          foot: "Gratis Neon-Rätselspiel · über 700 Rätsel · ", bad: "Dieser Einladungslink ist unvollständig. Bitte deinen Freund, ihn noch einmal zu schicken." }
+  };
+  var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  var S = T[lang] || T.en;
+  document.documentElement.lang = T[lang] ? lang : 'en';
+  function $(id) { return document.getElementById(id); }
+  $('fTitle').textContent = S.title; $('fBody').textContent = S.body;
+  $('fOpenTxt').textContent = S.open; $('fPlayTxt').textContent = S.play;
+  $('fCodeLbl').textContent = S.lbl; $('fCopy').textContent = S.copy;
+  var steps = $('fSteps').children;
+  for (var i = 0; i < steps.length; i++) steps[i].textContent = S.steps[i];
+  $('fFoot').firstChild.textContent = S.foot;
+
+  var m = /[?&]c=([A-Za-z0-9]{4,10})(?:&|$)/.exec(location.search);
+  var code = m ? m[1].toUpperCase() : '';
+  var play = 'https://play.google.com/store/apps/details?id=com.game.circuittrace';
+  if (!code) {
+    $('fBody').textContent = S.bad;
+    $('fOpen').hidden = true;
+    return;
+  }
+  $('fCode').textContent = code;
+  $('fCodeBox').hidden = false;
+  // Android: hand the same link to the app; Chrome falls back to the Play Store.
+  var isAndroid = /Android/i.test(navigator.userAgent);
+  $('fOpen').href = isAndroid
+    ? 'intent://circuittrace.app/friend/?c=' + code + '#Intent;scheme=https;package=com.game.circuittrace;S.browser_fallback_url=' + encodeURIComponent(play) + ';end'
+    : play;
+  $('fCopy').addEventListener('click', function () {
+    var done = function () { $('fCopy').textContent = S.copied; setTimeout(function () { $('fCopy').textContent = S.copy; }, 1600); };
+    if (navigator.clipboard) navigator.clipboard.writeText(code).then(done, function () {});
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6dda600516274b5c81183e09a94936a2"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
