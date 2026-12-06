@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vrienden uitnodigen met een link, revanche en een weekranglijst | Circuit Trace</title>
+    <meta name="description" content="Circuit Trace 2.1.0: voeg vrienden toe met één link in plaats van een code, daag één vriend of iedereen uit vanaf het winscherm, neem revanche, zie je onderlinge stand en strijd op een wekelijkse vriendenranglijst.">
+    <link rel="canonical" href="https://circuittrace.app/nl/blog/vrienden-uitnodigen-en-duels.html">
+    <link rel="alternate" hreflang="en" href="https://circuittrace.app/blog/friend-invites-and-duels.html">
+    <link rel="alternate" hreflang="nl" href="https://circuittrace.app/nl/blog/vrienden-uitnodigen-en-duels.html">
+    <link rel="alternate" hreflang="x-default" href="https://circuittrace.app/blog/friend-invites-and-duels.html">
+    <link rel="icon" type="image/png" href="../../assets/icons/icon64.png">
+    <meta name="theme-color" content="#FAFAF8">
+    <meta property="og:title" content="Vrienden uitnodigen met een link, revanche en een weekranglijst">
+    <meta property="og:description" content="Circuit Trace 2.1.0: voeg vrienden toe met één link in plaats van een code, daag één vriend of iedereen uit vanaf het winscherm, neem revanche, zie je onderlinge stand en strijd op een wekelijkse vriendenranglijst.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://circuittrace.app/nl/blog/vrienden-uitnodigen-en-duels.html">
+    <meta property="og:image" content="https://circuittrace.app/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Vrienden uitnodigen met een link, revanche en een weekranglijst", "description": "Circuit Trace 2.1.0: voeg vrienden toe met één link in plaats van een code, daag één vriend of iedereen uit vanaf het winscherm, neem revanche, zie je onderlinge stand en strijd op een wekelijkse vriendenranglijst.", "image": "https://circuittrace.app/assets/img/blog-210-board-nl.webp", "author": {"@type": "Organization", "name": "Grounded Studio"}, "publisher": {"@type": "Organization", "name": "Grounded Studio", "logo": {"@type": "ImageObject", "url": "https://circuittrace.app/assets/icons/icon512.png"}}, "datePublished": "2026-12-06", "dateModified": "2026-12-06", "mainEntityOfPage": "https://circuittrace.app/nl/blog/vrienden-uitnodigen-en-duels.html"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://circuittrace.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://circuittrace.app/nl/blog/"}, {"@type": "ListItem", "position": 3, "name": "Vrienden en duels", "item": "https://circuittrace.app/nl/blog/vrienden-uitnodigen-en-duels.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe voeg ik een vriend toe in Circuit Trace?", "acceptedAnswer": {"@type": "Answer", "text": "Open Vrienden en tik op Nodig een vriend uit om je persoonlijke link te sturen. Tikt je vriend op de link terwijl de game geïnstalleerd is, dan tikt hij of zij op Voeg toe en zijn jullie vrienden. Toevoegen met een code van vijf tekens kan ook nog steeds."}}, {"@type": "Question", "name": "Wat als mijn vriend de game nog niet heeft?", "acceptedAnswer": {"@type": "Answer", "text": "De uitnodigingslink opent een pagina met een knop naar de Play Store en jouw code. Na het installeren tikt je vriend nog een keer op de link of vult de code in op het vriendenscherm."}}, {"@type": "Question", "name": "Wanneer begint de weekranglijst opnieuw?", "acceptedAnswer": {"@type": "Answer", "text": "Elke maandag. Jij en je vrienden worden gerangschikt op de beste Tijdrit-score van die week, en daarna op het aantal opgeloste dagpuzzels."}}, {"@type": "Question", "name": "Telt elke poging in een duel?", "acceptedAnswer": {"@type": "Answer", "text": "Nee, alleen je eerste poging telt. Wil je het nog een keer proberen, gebruik dan de revancheknop in het uitdagingenscherm."}}]}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
+    <link rel="stylesheet" href="../../assets/css/style.css?v=20261116b">
+    <style>
+        .post-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px auto 12px; max-width: 720px; }
+        .post-shots.two { grid-template-columns: repeat(2, 1fr); max-width: 520px; }
+        .post-shots figure { margin: 0; }
+        .post-shots img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.35); }
+        .post-shots figcaption { margin-top: 10px; text-align: center; font-size: .88rem; color: var(--ink-mute); }
+        .post-shots figcaption strong { display: block; color: var(--ink); font-size: .95rem; }
+        @media (max-width: 600px) { .post-shots { grid-template-columns: repeat(2, 1fr); } }
+        .post-tip { background: var(--bg-soft); border: 1px solid var(--border); border-left: 4px solid var(--orange); border-radius: 14px; padding: 18px 22px; margin: 28px 0; }
+        .post-tip p:last-child { margin-bottom: 0; }
+        .post-levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0; }
+        .post-levels div { background: var(--bg-card); border: 1.5px solid var(--border); border-radius: 14px; padding: 16px; text-align: center; }
+        .post-levels strong { display: block; font-size: 1.05rem; }
+        .post-levels span { color: var(--ink-mute); font-size: .88rem; }
+        @media (max-width: 600px) { .post-levels { grid-template-columns: 1fr; } }
+    </style>
+<!-- xp-css:start --><style>.xp{padding:40px 20px;border-top:1px solid rgba(127,127,127,.2);color:inherit;font-family:inherit}
+.xp-in{max-width:1080px;margin:0 auto}
+.xp-h{margin:0 0 16px;text-align:center;font-size:1.05rem;font-weight:700;line-height:1.3}
+.xp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+a.xp-card{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.2);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+a.xp-card:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.45)}
+.xp-card img{width:48px;height:48px;border-radius:12px;flex:0 0 48px;margin:0}
+.xp-t{display:block;font-weight:700;font-size:.98rem;line-height:1.25}
+.xp-d{display:block;margin-top:3px;font-size:.84rem;line-height:1.4;opacity:.75}
+.xp-note{margin:14px 0 0;text-align:center;font-size:.78rem;opacity:.65}
+.xp-note a{color:inherit}
+.xp [data-xp-lang]{display:none}
+html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lang="en"]{display:block}</style><!-- xp-css:end -->
+</head>
+<body>
+
+<nav>
+    <div class="c nav-inner">
+        <a href="../" class="nav-logo"><img decoding="async" width="96" height="96" src="../../assets/img/logo-96.webp" alt=""><span>Circuit Trace</span></a>
+        <ul class="nav-links">
+            <li><a href="../">Home</a></li>
+            <li><a href="../../features.html">Functies</a></li>
+            <li><a href="../../modes.html">Modi</a></li><li><a href="../daily/">Dagpuzzel</a></li>
+            <li><a href="../../themes.html">Thema's</a></li>
+            <li><a href="../../editor.html">Editor</a></li>
+            <li><a href="../../support.html">Support</a></li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="nav-cta">Downloaden →</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+    <a href="../">🏠 Home</a><a href="../../features.html">✨ Functies</a><a href="../../modes.html">🎮 Modi</a><a href="../daily/">🧩 Dagpuzzel</a><a href="../../themes.html">🌈 Thema's &amp; FX</a><a href="../../editor.html">🎨 Puzzel-editor</a><a href="../../achievements.html">🏆 Prestaties</a><a href="../../support.html">💬 Support</a><a href="../../contact.html">✉️ Contact</a><a href="./">📝 Blog</a>
+    <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">⬇️ Downloaden</a>
+</div>
+
+
+<nav class="breadcrumbs" aria-label="Kruimelpad"><div class="c"><ol><li><a href="../">Home</a></li><li><a href="./">Blog</a></li><li aria-current="page">Vrienden en duels</li></ol></div></nav>
+
+<header class="page-header">
+    <div class="c">
+        <span class="badge badge-magenta">Update 2.1.0</span>
+        <h1>Vrienden uitnodigen met een link, revanche en een weekranglijst.</h1>
+        <p>📅 6 december 2026 · ⏱ 4 min lezen · ✍️ Grounded Studio</p>
+    </div>
+</header>
+
+<section class="section">
+    <div class="c">
+        <div class="prose">
+
+            <p>Tegen vrienden spelen hoorde altijd al bij Circuit Trace, maar beginnen kostte te veel stappen: een code van vijf tekens kopiëren, versturen en laten intypen. Versie 2.1.0 maakt het een stuk makkelijker en geeft je meer redenen om samen te blijven spelen.</p>
+
+            <div class="post-shots two"><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../../assets/img/blog-210-invite-nl.webp" alt="Het vriendenscherm met de knop Nodig een vriend uit"><figcaption><strong>Uitnodigen</strong>Stuur je persoonlijke link</figcaption></figure><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../../assets/img/blog-210-added-nl.webp" alt="De popup die vraagt of je de vriend wilt toevoegen"><figcaption><strong>Eén tik</strong>Je vriend tikt op VOEG TOE</figcaption></figure></div>
+
+            <h2>Vrienden uitnodigen met één link</h2>
+
+            <p>Open <strong>VRIENDEN</strong> en tik op <strong>NODIG EEN VRIEND UIT</strong>. Circuit Trace opent het deelmenu van je telefoon met je persoonlijke link. Stuur hem via WhatsApp, Messenger, sms of iets anders. Tikt je vriend erop, dan opent de game en vraagt of hij of zij je wil toevoegen. Eén tik op <strong>VOEG TOE</strong> en jullie zijn vrienden. Niemand hoeft een code te typen.</p>
+
+            <p>Heeft je vriend de game nog niet? Dan opent de link een pagina met een knop naar de Play Store en jouw code. Na het installeren tikt je vriend nog een keer op de link, of vult de code in de game in. Codes werken ook nog steeds, onder <strong>Heb je een code? Vul hem hier in</strong>.</p>
+
+            <div class="post-shots two"><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../../assets/img/blog-210-daily-nl.webp" alt="Het winscherm van de dagpuzzel met de knop Daag een vriend uit"><figcaption><strong>Winscherm</strong>Daag meteen een vriend uit</figcaption></figure><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../../assets/img/blog-210-picker-nl.webp" alt="De kiezer om te bepalen welke vriend je uitdaagt"><figcaption><strong>Kies je tegenstander</strong>Eén vriend, of iedereen</figcaption></figure></div>
+
+            <h2>Daag een vriend uit vanaf het winscherm</h2>
+
+            <p>Net de dagpuzzel opgelost? Direct onder VERDER staat nu een knop <strong>DAAG EEN VRIEND UIT</strong>. Je vriend krijgt dezelfde puzzel en moet hem in minder zetten oplossen dan jij. Na een Tijdrit doe je hetzelfde met je score: halen zij er meer in 60 seconden?</p>
+
+            <p>Jij kiest wie het duel krijgt: één vriend, of <strong>ALLE VRIENDEN</strong> tegelijk. De ⚔-knop naast elke vriend in je lijst werkt ook: kies een Tijdrit of een duel op de dagpuzzel tegen precies die persoon.</p>
+
+            <h2>Revanche</h2>
+
+            <p>Duel verloren? In het uitdagingenscherm heeft elk duel dat je speelde, en elk duel van jou waarin iemand je versloeg, nu een knop <strong>↻</strong>. Bij een Tijdrit start meteen een nieuwe run en gaat je score als nieuw duel naar die vriend. Bij de dagpuzzel gaat je resultaat van vandaag direct terug.</p>
+
+            <div class="post-tip"><p><strong>Eerlijk spel:</strong> in een duel telt alleen je eerste poging. Eerst verving elke nieuwe Tijdrit-run je resultaat, zodat je kon blijven proberen tot je won. Wil je nog een keer? Daar is de revanche voor.</p></div>
+
+            <div class="post-shots"><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../../assets/img/blog-210-board-nl.webp" alt="De ranglijst Deze week en de onderlinge stand naast elke vriend"><figcaption><strong>Deze week</strong>Weekranglijst en onderlinge stand</figcaption></figure></div>
+
+            <h2>Een weekranglijst met je vrienden</h2>
+
+            <p>Bovenaan het vriendenscherm staat nu <strong>DEZE WEEK</strong>: jij en je vrienden, gerangschikt op je beste Tijdrit-score van de week en daarna op het aantal opgeloste dagpuzzels (bijvoorbeeld 5/7). Elke maandag begint hij opnieuw, dus ook wie later instapt maakt nog een echte kans.</p>
+
+            <h2>Je onderlinge stand</h2>
+
+            <p>Onder de naam van elke vriend zie je nu jullie stand, zoals <strong>Jij 3 – 2</strong>, met een groen label als je voorstaat en een rood label als je achterstaat. Open het profiel van een vriend voor de hele stand: duels gewonnen, verloren en gespeeld.</p>
+
+            <p>Dit is allemaal gratis, net als de rest van de vriendenfuncties. Je hebt er alleen internet voor nodig; de puzzels zelf werken nog steeds offline.</p>
+
+            <hr>
+
+            <p><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Update of download Circuit Trace gratis in de Play Store.</a></p>
+
+            <h2>Veelgestelde vragen</h2>
+
+            <h3>Hoe voeg ik een vriend toe in Circuit Trace?</h3>
+            <p>Open Vrienden en tik op Nodig een vriend uit om je persoonlijke link te sturen. Tikt je vriend op de link terwijl de game geïnstalleerd is, dan tikt hij of zij op Voeg toe en zijn jullie vrienden. Toevoegen met een code van vijf tekens kan ook nog steeds.</p>
+
+            <h3>Wat als mijn vriend de game nog niet heeft?</h3>
+            <p>De uitnodigingslink opent een pagina met een knop naar de Play Store en jouw code. Na het installeren tikt je vriend nog een keer op de link of vult de code in op het vriendenscherm.</p>
+
+            <h3>Wanneer begint de weekranglijst opnieuw?</h3>
+            <p>Elke maandag. Jij en je vrienden worden gerangschikt op de beste Tijdrit-score van die week, en daarna op het aantal opgeloste dagpuzzels.</p>
+
+            <h3>Telt elke poging in een duel?</h3>
+            <p>Nee, alleen je eerste poging telt. Wil je het nog een keer proberen, gebruik dan de revancheknop in het uitdagingenscherm.</p>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- xp:start --><section class="xp" aria-label="Probeer ook onze andere apps"><div class="xp-in"><p class="xp-h">Probeer ook onze andere apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/nl/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Bouwcalculators, offertes en facturen. Werkt offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/nl/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Houdbaarheid van je eten bijhouden, met herinnering op tijd.</span></span></a><a class="xp-card" href="https://kwispelboek.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Kwispelboek</span><span class="xp-d">Vaccinaties, medicijnen en dierenarts van je huisdieren op één plek.</span></span></a></div><p class="xp-note">Gratis voor Android · <a href="https://grounded-studio.app/">van Grounded Studio</a></p></div></section><!-- xp:end -->
+<footer>
+    <div class="c">
+        <div class="foot-grid">
+            <div class="foot-brand"><img decoding="async" width="96" height="96" src="../../assets/img/logo-96.webp" alt="Circuit Trace-logo"><p class="foot-name">Circuit Trace</p><p>Minimalistisch flow-puzzelspel van Grounded Studio.</p></div>
+            <div class="foot-col"><p class="foot-h">Product</p><ul><li><a href="../../features.html">Functies</a></li><li><a href="../../modes.html">Spelmodi</a></li><li><a href="../../themes.html">Thema's &amp; FX</a></li><li><a href="../../editor.html">Puzzel-editor</a></li><li><a href="../../achievements.html">Prestaties</a></li><li><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">Downloaden</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Info</p><ul><li><a href="../../support.html">Support &amp; FAQ</a></li><li><a href="../../press.html">Perskit</a></li><li><a href="./">Blog</a></li><li><a href="https://grounded-studio.app" target="_blank">Grounded Studio</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Juridisch</p><ul><li><a href="../../privacy.html">Privacybeleid</a></li><li><a href="../../terms.html">Gebruiksvoorwaarden</a></li><li><a href="../../contact.html">Contact</a></li></ul></div>
+        </div>
+        <div class="foot-bottom"><div>© 2026 Grounded Studio · <a href="../../blog/friend-invites-and-duels.html" class="lang-switch" hreflang="en" lang="en">English</a></div><div class="foot-socials"><a href="https://tiktok.com/@circuit_trace" target="_blank">🎵</a><a href="https://instagram.com/circuittracegame" target="_blank">📸</a><a href="https://facebook.com/profile.php?id=61594812523243" target="_blank">📘</a><a href="https://www.youtube.com/@CircuitTraceGame" target="_blank" aria-label="YouTube">▶️</a></div></div>
+    </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=20261026b" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6dda600516274b5c81183e09a94936a2"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
