@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <url>
         <loc>https://circuittrace.app/</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -14,7 +14,7 @@
     </url>
     <url>
         <loc>https://circuittrace.app/modes.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
@@ -26,7 +26,7 @@
     </url>
     <url>
         <loc>https://circuittrace.app/editor.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -44,13 +44,13 @@
     </url>
     <url>
         <loc>https://circuittrace.app/blog/</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/blog/labyrinth.html</loc>
-        <lastmod>2026-11-08</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.6</priority>
     </url>
@@ -176,13 +176,13 @@
     </url>
     <url>
         <loc>https://circuittrace.app/modes/endless.html</loc>
-        <lastmod>2026-11-08</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/modes/expert.html</loc>
-        <lastmod>2026-11-08</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -200,7 +200,7 @@
     </url>
     <url>
         <loc>https://circuittrace.app/video.html</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
         <video:video>
@@ -215,31 +215,31 @@
     </url>
     <url>
         <loc>https://circuittrace.app/daily/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/puzzle/</loc>
-        <lastmod>2026-11-20</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/blog/advanced-flow-puzzle-strategy.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/blog/how-diodes-work.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/blog/how-portals-work.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -257,188 +257,194 @@
     </url>
     <url>
         <loc>https://circuittrace.app/blog/redo-a-line.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/blog/time-trial-tips.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/blog/undo-reset-hints.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/blog/new-neon-look.html</loc>
-        <lastmod>2026-11-29</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/blog/sound-styles-and-new-intro.html</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/blog/friend-invites-and-duels.html</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/blog/cube-pro.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/daily/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/3d-kubus-puzzel.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/beste-logische-puzzelspellen-android.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/flow-puzzel-strategie-gevorderd.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/flow-puzzels-oplossen.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/hoe-werken-diodes.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/hoe-werken-portals.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/zelf-flow-puzzel-maken.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/de/blog/3d-wuerfel-puzzle.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/de/blog/beste-logikspiele-android.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/de/blog/eigenes-flow-puzzle-erstellen.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/de/blog/flow-puzzle-strategie-fortgeschritten.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/de/blog/flow-puzzles-loesen.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/de/blog/</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/de/blog/wie-funktionieren-dioden.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/de/blog/wie-funktionieren-portale.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/de/daily/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/de/</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/nieuwe-neon-look.html</loc>
-        <lastmod>2026-11-29</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/geluidsstijlen-en-nieuwe-intro.html</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/vrienden-uitnodigen-en-duels.html</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://circuittrace.app/nl/blog/cube-pro.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://circuittrace.app/blog/circuit-trace-2-1-2.html</loc>
+        <lastmod>2026-12-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
     </url>
 </urlset>

@@ -45,7 +45,23 @@
     return bits.join(' · ');
   }
 
-  function open(raw, push) {
+  // Accepts a bare code, a circuittrace.app/puzzle/?c=... link or a whole chat message.
+  function extract(raw) {
+    var t = String(raw || '').trim();
+    var m = t.match(/[?&]c=(CT[-0-9A-Za-z]+)/i) || t.match(/(CT-[-0-9A-Za-z]+)/i);
+    return m ? m[1] : t;
+  }
+  // On Android: a button that opens this puzzle straight in the app (or the Play Store).
+  function appButton(fromLink) {
+    var a = $('pOpenApp');
+    if (!a) return;
+    var android = /Android/i.test(navigator.userAgent);
+    a.hidden = !(android && fromLink);
+    a.href = 'intent://circuittrace.app/puzzle/?c=' + code + '#Intent;scheme=https;package=com.game.circuittrace;S.browser_fallback_url=' + encodeURIComponent(PLAY) + ';end';
+  }
+
+  function open(raw, push, fromLink) {
+    raw = extract(raw);
     var p = CTBoard.decode(raw);
     $('pError').textContent = '';
     if (!p.ok) { $('pError').textContent = p.error; return; }
@@ -58,6 +74,7 @@
     $('pInfo').textContent = describe(p);
     $('pAppCode').textContent = code;
     $('pExample').hidden = code !== EXAMPLE;
+    appButton(!!fromLink && code !== EXAMPLE);
     tick();
     // fresh canvas so old listeners go away
     var old = $('pBoard'), c = old.cloneNode(false);
@@ -114,5 +131,5 @@
   $('pCopyLink').addEventListener('click', function () { share('Try this Circuit Trace puzzle: ' + link(), $('pLinkMsg')); });
 
   var q = new URLSearchParams(location.search).get('c') || (location.hash.length > 3 ? decodeURIComponent(location.hash.slice(1)) : '');
-  open(q || EXAMPLE, false);
+  open(q || EXAMPLE, false, !!q);
 })();
