@@ -2,6 +2,7 @@
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
+<meta name="p:domain_verify" content="937d2c4eb10105dabad1fab5876e8530"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Circuit Trace — Gratis flow puzzel &amp; logisch spel voor Android</title>
     <meta name="description" content="Verbind de stippen en vul het raster in 700+ flow puzzels. 9 spelmodi, een dagpuzzel, een puzzel-editor en duels met vrienden. Gratis op Android.">
@@ -139,6 +140,70 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
             </div>
         </div>
     </div>
+</section>
+
+<!-- ─── CHRISTMAS GIFT (shown 1-26 Dec; countdown to 24 Dec, then "open now") ─── -->
+<section class="section-sm" id="christmas-gift" data-gift hidden>
+    <div class="c">
+        <div class="gb">
+            <div class="gb-text">
+                <span class="badge gb-badge">🎁 Kerstcadeau · 24 t/m 26 december</span>
+                <h2>Met kerst is het kerstthema gratis</h2>
+                <p>Open Circuit Trace op 24, 25 of 26 december en het kerstthema is voor altijd van jou: kerstballen, een slinger met lampjes en sneeuw op elk bord. Geen aankoop nodig.</p>
+                <div class="gb-soon">
+                    <div class="gb-label">Cadeau gaat open over</div>
+                    <div class="gb-clock" aria-live="off">
+                        <div class="gb-t"><b data-gd>0</b><span>dagen</span></div>
+                        <div class="gb-t"><b data-gh>00</b><span>uur</span></div>
+                        <div class="gb-t"><b data-gm>00</b><span>min</span></div>
+                        <div class="gb-t"><b data-gs>00</b><span>sec</span></div>
+                    </div>
+                </div>
+                <div class="gb-now" hidden>
+                    <div class="gb-open">🎁 Het cadeau is nu open – tot en met 26 december</div>
+                </div>
+                <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener" class="btn btn-primary gb-btn">Download in de Play Store →</a>
+            </div>
+            <div class="gb-shot">
+                <img src="../assets/img/xmas-theme-nl.webp" width="360" height="757" alt="Kerstthema met kerstballen en een slinger" loading="lazy" decoding="async">
+                <span class="gb-bow" aria-hidden="true">🎁</span>
+            </div>
+        </div>
+    </div>
+    <style>
+    .gb{display:grid;grid-template-columns:1.35fr 1fr;gap:34px;align-items:center;padding:34px 38px;border-radius:24px;position:relative;overflow:hidden;
+      background:radial-gradient(120% 140% at 100% 0%,#5a1418 0%,#2a0c10 38%,#0E2A1C 100%);color:#fff;border:2px solid #FF5A5F;box-shadow:0 18px 50px -12px rgba(150,30,40,.45)}
+    .gb h2{color:#fff;margin:12px 0 10px;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15}
+    .gb p{color:rgba(255,255,255,.84);margin:0 0 18px;line-height:1.6}
+    .gb-badge{background:rgba(255,90,95,.16);color:#FFB3B5;border:2px solid rgba(255,90,95,.55)}
+    .gb-label{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#FFD66B;margin-bottom:8px;font-weight:700}
+    .gb-clock{display:flex;gap:10px;margin-bottom:20px}
+    .gb-t{min-width:66px;padding:10px 8px;border-radius:14px;text-align:center;background:rgba(255,255,255,.07);border:2px solid rgba(255,214,107,.45)}
+    .gb-t b{display:block;font-size:1.7rem;line-height:1.1;font-variant-numeric:tabular-nums;color:#fff;text-shadow:0 0 14px rgba(255,200,80,.6)}
+    .gb-t span{font-size:.72rem;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.08em}
+    .gb-open{display:inline-block;margin-bottom:20px;padding:10px 16px;border-radius:14px;background:rgba(255,214,107,.14);border:2px solid #FFD66B;color:#FFE7A3;font-weight:700;animation:gbPulse 1.8s ease-in-out infinite}
+    @keyframes gbPulse{0%,100%{box-shadow:0 0 0 rgba(255,214,107,0)}50%{box-shadow:0 0 22px rgba(255,214,107,.55)}}
+    .gb .btn-primary{background:linear-gradient(135deg,#FF6B6B,#E0303A);color:#fff;border:2px solid #FF8A8E}
+    .gb .btn-primary:hover{box-shadow:0 0 22px rgba(255,90,95,.55)}
+    .gb-shot{position:relative;display:flex;justify-content:center}
+    .gb-shot img{width:210px;height:auto;border-radius:22px;border:2px solid #FFD66B;box-shadow:0 0 30px rgba(255,90,95,.45);transform:rotate(3deg)}
+    .gb-bow{position:absolute;top:-14px;right:calc(50% - 128px);font-size:46px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4));transform:rotate(12deg)}
+    @media (max-width:760px){.gb{grid-template-columns:1fr;padding:26px 22px}.gb-shot{order:-1}.gb-shot img{width:170px}.gb-t{min-width:58px}.gb-t b{font-size:1.4rem}}
+    @media (prefers-reduced-motion:reduce){.gb-open{animation:none}}
+    </style>
+    <script>
+    (function(){var s=document.getElementById('christmas-gift');if(!s)return;
+    var q=/[?&]gift=(soon|now)/.exec(location.search),d=new Date(),y=d.getFullYear(),
+    open=new Date(y,11,24),end=new Date(y,11,27),st=q?q[1]:(d.getMonth()!==11||d>=end?'':(d>=open?'now':'soon'));
+    if(!st)return;s.hidden=false;var soon=s.querySelector('.gb-soon'),now=s.querySelector('.gb-now');
+    if(st==='now'){soon.hidden=true;now.hidden=false;return;}
+    function p(n){return(n<10?'0':'')+n}
+    function tick(){var ms=Math.max(0,open-new Date()),t=Math.floor(ms/1000);
+    if(t<=0&&!q){soon.hidden=true;now.hidden=false;return;}
+    s.querySelector('[data-gd]').textContent=Math.floor(t/86400);s.querySelector('[data-gh]').textContent=p(Math.floor(t%86400/3600));
+    s.querySelector('[data-gm]').textContent=p(Math.floor(t%3600/60));s.querySelector('[data-gs]').textContent=p(t%60);setTimeout(tick,1000);}
+    tick();})();
+    </script>
 </section>
 
 <!-- ─── CHRISTMAS (shown 1 Dec - 6 Jan by assets/js/xmas.js) ─── -->
