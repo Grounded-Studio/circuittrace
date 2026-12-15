@@ -44,7 +44,7 @@
     </url>
     <url>
         <loc>https://circuittrace.app/blog/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -292,6 +292,12 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://circuittrace.app/blog/christmas-gift.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://circuittrace.app/blog/cube-pro.html</loc>
         <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
@@ -432,6 +438,12 @@
     <url>
         <loc>https://circuittrace.app/nl/blog/vrienden-uitnodigen-en-duels.html</loc>
         <lastmod>2026-12-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://circuittrace.app/nl/blog/kerstcadeau.html</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
