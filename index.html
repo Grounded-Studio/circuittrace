@@ -231,7 +231,7 @@
      "name": "Can I play Circuit Trace offline?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. All puzzles and the Puzzle Editor work without internet. You only need a connection for friend duels, optional Google Play Games cloud save and ads."
+      "text": "Yes. All puzzles and the Puzzle Editor work without internet. Wire Duel only needs a shared wifi or hotspot. You need internet for online friend duels, Google Play Games leaderboards and ads."
      }
     },
     {
@@ -247,7 +247,7 @@
      "name": "Can I play against friends?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Send a friend your invite link and they join with one tap (a short code works too). Challenge one friend or all of them to a Daily Duel on the same puzzle, a 60-second Time Trial Duel or a puzzle you built yourself, take a rematch, and compete on a weekly friends leaderboard."
+      "text": "Yes, in two ways. In the same room, play Wire Duel with 2 to 4 phones on one wifi or hotspot: race, sabotage or solve a big board together. Online, send a friend your invite link and they join with one tap (a short code works too). Challenge one friend or all of them to a Daily Duel on the same puzzle, a 60-second Time Trial Duel or a puzzle you built yourself, take a rematch, and compete on a weekly friends leaderboard."
      }
     }
    ]
@@ -367,99 +367,49 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
     </div>
 </section>
 
-<!-- ─── CHRISTMAS GIFT (shown 1-26 Dec; countdown to 24 Dec, then "open now") ─── -->
-<section class="section-sm" id="christmas-gift" data-gift hidden>
+<!-- ─── WIRE DUEL (local wifi multiplayer, 2.2.1) ─────── -->
+<section class="section-sm" id="wire-duel">
     <div class="c">
-        <div class="gb">
-            <div class="gb-text">
-                <span class="badge gb-badge">🎁 Christmas gift · 24 – 26 December</span>
-                <h2>The Christmas theme is free at Christmas</h2>
-                <p>Open Circuit Trace on 24, 25 or 26 December and the Christmas theme is yours forever: baubles, a garland with lights and snow on every board. No purchase needed.</p>
-                <div class="gb-soon">
-                    <div class="gb-label">Gift opens in</div>
-                    <div class="gb-clock" aria-live="off">
-                        <div class="gb-t"><b data-gd>0</b><span>days</span></div>
-                        <div class="gb-t"><b data-gh>00</b><span>hours</span></div>
-                        <div class="gb-t"><b data-gm>00</b><span>min</span></div>
-                        <div class="gb-t"><b data-gs>00</b><span>sec</span></div>
-                    </div>
+        <div class="dlb">
+            <div class="dlb-text">
+                <span class="badge dlb-badge">⚡ New: play together</span>
+                <h2>Wire Duel: play together on the same wifi</h2>
+                <p>Grab 2, 3 or 4 phones and play Circuit Trace against each other or as one team. It runs over your own wifi or a phone's hotspot, so you don't need internet.</p>
+                <ul class="dlb-list">
+                    <li><strong>🏁 Race:</strong> everyone gets the same board, the first to finish it wins the round</li>
+                    <li><strong>💥 Sabotage:</strong> finished lines give you power. Hit the others with a glitch or a short circuit, or put up your shield</li>
+                    <li><strong>🤝 Together:</strong> one big board for the whole team, against the clock</li>
+                </ul>
+                <div class="dlb-btns">
+                    <a href="blog/wire-duel-wifi-multiplayer.html" class="btn btn-primary">How Wire Duel works →</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener" class="btn dlb-btn2">Download free</a>
                 </div>
-                <div class="gb-now" hidden>
-                    <div class="gb-open">🎁 The gift is open now – until 26 December</div>
-                </div>
-                <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener" class="btn btn-primary gb-btn">Get it on Google Play →</a>
             </div>
-            <div class="gb-shot">
-                <img src="assets/img/xmas-theme-en.webp" width="360" height="757" alt="Christmas theme with baubles and a garland" loading="lazy" decoding="async">
-                <span class="gb-bow" aria-hidden="true">🎁</span>
+            <div class="dlb-shots">
+                <img src="assets/img/duel-lobby.webp" width="540" height="1170" alt="Wire Duel lobby with four players ready to start" loading="lazy" decoding="async">
+                <img src="assets/img/duel-sabotage.webp" width="540" height="1170" alt="Sabotage: a shield stops a short circuit from the other player" loading="lazy" decoding="async">
+                <img src="assets/img/duel-team.webp" width="540" height="1170" alt="Together: four players draw lines on one big board" loading="lazy" decoding="async">
             </div>
         </div>
     </div>
     <style>
-    .gb{display:grid;grid-template-columns:1.35fr 1fr;gap:34px;align-items:center;padding:34px 38px;border-radius:24px;position:relative;overflow:hidden;
-      background:radial-gradient(120% 140% at 100% 0%,#5a1418 0%,#2a0c10 38%,#0E2A1C 100%);color:#fff;border:2px solid #FF5A5F;box-shadow:0 18px 50px -12px rgba(150,30,40,.45)}
-    .gb h2{color:#fff;margin:12px 0 10px;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15}
-    .gb p{color:rgba(255,255,255,.84);margin:0 0 18px;line-height:1.6}
-    .gb-badge{background:rgba(255,90,95,.16);color:#FFB3B5;border:2px solid rgba(255,90,95,.55)}
-    .gb-label{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#FFD66B;margin-bottom:8px;font-weight:700}
-    .gb-clock{display:flex;gap:10px;margin-bottom:20px}
-    .gb-t{min-width:66px;padding:10px 8px;border-radius:14px;text-align:center;background:rgba(255,255,255,.07);border:2px solid rgba(255,214,107,.45)}
-    .gb-t b{display:block;font-size:1.7rem;line-height:1.1;font-variant-numeric:tabular-nums;color:#fff;text-shadow:0 0 14px rgba(255,200,80,.6)}
-    .gb-t span{font-size:.72rem;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.08em}
-    .gb-open{display:inline-block;margin-bottom:20px;padding:10px 16px;border-radius:14px;background:rgba(255,214,107,.14);border:2px solid #FFD66B;color:#FFE7A3;font-weight:700;animation:gbPulse 1.8s ease-in-out infinite}
-    @keyframes gbPulse{0%,100%{box-shadow:0 0 0 rgba(255,214,107,0)}50%{box-shadow:0 0 22px rgba(255,214,107,.55)}}
-    .gb .btn-primary{background:linear-gradient(135deg,#FF6B6B,#E0303A);color:#fff;border:2px solid #FF8A8E}
-    .gb .btn-primary:hover{box-shadow:0 0 22px rgba(255,90,95,.55)}
-    .gb-shot{position:relative;display:flex;justify-content:center}
-    .gb-shot img{width:210px;height:auto;border-radius:22px;border:2px solid #FFD66B;box-shadow:0 0 30px rgba(255,90,95,.45);transform:rotate(3deg)}
-    .gb-bow{position:absolute;top:-14px;right:calc(50% - 128px);font-size:46px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4));transform:rotate(12deg)}
-    @media (max-width:760px){.gb{grid-template-columns:1fr;padding:26px 22px}.gb-shot{order:-1}.gb-shot img{width:170px}.gb-t{min-width:58px}.gb-t b{font-size:1.4rem}}
-    @media (prefers-reduced-motion:reduce){.gb-open{animation:none}}
-    </style>
-    <script>
-    (function(){var s=document.getElementById('christmas-gift');if(!s)return;
-    var q=/[?&]gift=(soon|now)/.exec(location.search),d=new Date(),y=d.getFullYear(),
-    open=new Date(y,11,24),end=new Date(y,11,27),st=q?q[1]:(d.getMonth()!==11||d>=end?'':(d>=open?'now':'soon'));
-    if(!st)return;s.hidden=false;var soon=s.querySelector('.gb-soon'),now=s.querySelector('.gb-now');
-    if(st==='now'){soon.hidden=true;now.hidden=false;return;}
-    function p(n){return(n<10?'0':'')+n}
-    function tick(){var ms=Math.max(0,open-new Date()),t=Math.floor(ms/1000);
-    if(t<=0&&!q){soon.hidden=true;now.hidden=false;return;}
-    s.querySelector('[data-gd]').textContent=Math.floor(t/86400);s.querySelector('[data-gh]').textContent=p(Math.floor(t%86400/3600));
-    s.querySelector('[data-gm]').textContent=p(Math.floor(t%3600/60));s.querySelector('[data-gs]').textContent=p(t%60);setTimeout(tick,1000);}
-    tick();})();
-    </script>
-</section>
-
-<!-- ─── CHRISTMAS (shown 1 Dec - 6 Jan by assets/js/xmas.js) ─── -->
-<section class="section-sm" id="christmas" data-xmas hidden>
-    <div class="c">
-        <div class="xmb">
-            <div class="xmb-text">
-                <span class="badge xmb-badge">🎄 Until 6 January</span>
-                <h2>Christmas has arrived in Circuit Trace</h2>
-                <p>A free December puzzle in a Christmas shape every day, the free Winter Aurora theme with falling snow, and the Christmas Edition with baubles, a garland and 50 Christmas puzzles.</p>
-                <a href="themes.html#christmas" class="btn btn-primary">See the Christmas themes →</a>
-            </div>
-            <div class="xmb-shots">
-                <img src="assets/img/xmas-daily-tree-en.webp" width="360" height="757" alt="Christmas Eve puzzle shaped like a Christmas tree" loading="lazy" decoding="async">
-                <img src="assets/img/xmas-theme-en.webp" width="360" height="757" alt="Christmas theme with baubles and a garland" loading="lazy" decoding="async">
-                <img src="assets/img/theme-winter-aurora-en.webp" width="360" height="757" alt="Winter Aurora theme" loading="lazy" decoding="async">
-            </div>
-        </div>
-    </div>
-    <style>
-    .xmb{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;padding:34px 38px;border-radius:24px;
-      background:linear-gradient(135deg,#0E2A1C 0%,#12301F 45%,#3A1214 100%);color:#fff;border:2px solid #F2C14E;box-shadow:0 18px 50px -12px rgba(16,60,35,.45)}
-    .xmb h2{color:#fff;margin:12px 0 10px;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15}
-    .xmb p{color:rgba(255,255,255,.82);margin:0 0 20px;line-height:1.6}
-    .xmb-badge{background:rgba(242,193,78,.16);color:#FFD66B;border:2px solid rgba(242,193,78,.5)}
-    .xmb .btn-primary{background:linear-gradient(135deg,#FFD24D,#FF9F43);color:#13261B;border:2px solid #FFD24D}
-    .xmb .btn-primary:hover{box-shadow:0 0 22px rgba(255,200,80,.55)}
-    .xmb-shots{display:flex;gap:12px;justify-content:center}
-    .xmb-shots img{width:31%;max-width:150px;height:auto;border-radius:16px;border:2px solid rgba(255,255,255,.16);box-shadow:0 10px 30px rgba(0,0,0,.35)}
-    .xmb-shots img:nth-child(2){transform:translateY(-12px)}
-    @media (max-width:800px){.xmb{grid-template-columns:1fr;padding:26px 22px}}
+    .dlb{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding:34px 38px;border-radius:24px;
+      background:linear-gradient(135deg,#07182B 0%,#0E1D4A 50%,#38104A 100%);color:#fff;border:2px solid #FF6FC8;box-shadow:0 18px 50px -12px rgba(150,40,140,.45)}
+    .dlb h2{color:#fff;margin:12px 0 10px;font-size:clamp(1.6rem,3.2vw,2.3rem);line-height:1.15}
+    .dlb p{color:rgba(255,255,255,.84);margin:0 0 14px;line-height:1.6}
+    .dlb-badge{background:rgba(255,111,200,.16);color:#FFB3E2;border:2px solid rgba(255,111,200,.55)}
+    .dlb-list{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
+    .dlb-list li{color:rgba(255,255,255,.87);line-height:1.45;font-size:.98rem}
+    .dlb-list strong{color:#fff}
+    .dlb-btns{display:flex;flex-wrap:wrap;gap:10px}
+    .dlb .btn-primary{background:linear-gradient(135deg,#6FD3FF,#FF8AD4);color:#0B1230;border:2px solid #6FD3FF}
+    .dlb .btn-primary:hover{box-shadow:0 0 22px rgba(255,111,200,.55)}
+    .dlb-btn2{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45)}
+    .dlb-btn2:hover{border-color:#fff}
+    .dlb-shots{display:flex;gap:12px;justify-content:center;padding-top:12px}
+    .dlb-shots img{width:32%;max-width:170px;height:auto;border-radius:18px;border:2px solid rgba(255,255,255,.18);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+    .dlb-shots img:nth-child(2){transform:translateY(-12px)}
+    @media (max-width:800px){.dlb{grid-template-columns:1fr;padding:26px 22px}.dlb-btns .btn{width:100%;justify-content:center;text-align:center}}
     </style>
 </section>
 
@@ -566,6 +516,12 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
         <div class="features-grid">
 
             <div class="feature-card">
+                <div class="feature-icon magenta">⚡</div>
+                <h3>Wire Duel: local multiplayer</h3>
+                <p>Play with 2 to 4 people on the same wifi or a hotspot, no internet needed. Race, sabotage each other or solve one big board as a team. <a href="blog/wire-duel-wifi-multiplayer.html">How it works →</a></p>
+            </div>
+
+            <div class="feature-card">
                 <div class="feature-icon cyan">🧩</div>
                 <h3>700+ levels that make you think</h3>
                 <p>Every level is checked by a solver that plays like a person. Boards you can read at a glance don't make the cut, and the difficulty climbs sector by sector.</p>
@@ -604,7 +560,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
             <div class="feature-card">
                 <div class="feature-icon blue">🏆</div>
                 <h3>Google Play Games</h3>
-                <p>27 achievements to earn. Global leaderboards for Daily, Time Trial, and Endless streak. Cloud save across devices.</p>
+                <p>27 achievements to earn. Global leaderboards for Daily, Time Trial, and Endless streak.</p>
             </div>
 
             <div class="feature-card">
@@ -900,7 +856,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
             </div>
             <div class="faq-item">
                 <button class="faq-q" aria-expanded="false">Can I play Circuit Trace offline? <span class="faq-icon">+</span></button>
-                <div class="faq-a"><div class="faq-a-inner">Yes. All puzzles and the Puzzle Editor work without internet. You only need a connection for friend duels, optional Google Play Games cloud save and ads.</div></div>
+                <div class="faq-a"><div class="faq-a-inner">Yes. All puzzles and the Puzzle Editor work without internet. Wire Duel only needs a shared wifi or hotspot. You need internet for online friend duels, Google Play Games leaderboards and ads.</div></div>
             </div>
             <div class="faq-item">
                 <button class="faq-q" aria-expanded="false">Can I make my own puzzles? <span class="faq-icon">+</span></button>
@@ -908,7 +864,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
             </div>
             <div class="faq-item">
                 <button class="faq-q" aria-expanded="false">Can I play against friends? <span class="faq-icon">+</span></button>
-                <div class="faq-a"><div class="faq-a-inner">Yes. Send a friend your invite link and they join with one tap (a short code works too). Challenge one friend or all of them to a Daily Duel on the same puzzle, a 60-second Time Trial Duel or a puzzle you built yourself, take a rematch, and compete on a weekly friends leaderboard.</div></div>
+                <div class="faq-a"><div class="faq-a-inner">Yes, in two ways. In the same room, play Wire Duel with 2 to 4 phones on one wifi or hotspot: race, sabotage or solve a big board together. Online, send a friend your invite link and they join with one tap (a short code works too). Challenge one friend or all of them to a Daily Duel on the same puzzle, a 60-second Time Trial Duel or a puzzle you built yourself, take a rematch, and compete on a weekly friends leaderboard.</div></div>
             </div>
         </div>
     </div>
@@ -937,7 +893,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
 </section>
 
 <!-- ─── FOOTER ────────────────────────────────────────── -->
-<!-- xp:start --><section class="xp" aria-label="Try our other apps"><div class="xp-in"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pawn race with cards. Coming soon to Google Play.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></section><!-- xp:end -->
+<!-- xp:start --><section class="xp" aria-label="Try our other apps"><div class="xp-in"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pawn race with cards. Free on Google Play.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></section><!-- xp:end -->
 <footer>
     <div class="c">
         <div class="foot-grid">
@@ -1001,6 +957,6 @@ document.querySelectorAll('.yt-video a[data-yt]').forEach(function (a) {
 });
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6dda600516274b5c81183e09a94936a2"}'></script><!-- End Cloudflare Web Analytics -->
-<script src="/assets/js/xmas.js?v=20261214" data-flake="#8fb3e0" defer></script>
+<script src="/assets/js/xmas.js?v=20261228" data-flake="#8fb3e0" defer></script>
 </body>
 </html>
