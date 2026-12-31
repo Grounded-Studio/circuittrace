@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labyrint: 100 levels waarin het bord de puzzel is</title>
+    <meta name="description" content="Labyrint is een gratis pakket van 100 levels in Circuit Trace op borden in vormen, met gaten en lichtgevende muren. Zo werkt het, plus tips.">
+    <link rel="canonical" href="https://circuittrace.app/nl/blog/labyrint.html">
+    <link rel="alternate" hreflang="en" href="https://circuittrace.app/blog/labyrinth.html">
+    <link rel="alternate" hreflang="nl" href="https://circuittrace.app/nl/blog/labyrint.html">
+    <link rel="alternate" hreflang="x-default" href="https://circuittrace.app/blog/labyrinth.html">
+    <script src="/assets/js/lang.js?v=1"></script>
+    <link rel="icon" type="image/png" href="../../assets/icons/icon64.png">
+    <meta name="theme-color" content="#FAFAF8">
+    <meta property="og:title" content="Labyrint: 100 levels waarin het bord zelf de puzzel is">
+    <meta property="og:description" content="Borden in vormen, gaten waar je omheen moet en muren waar je lijnen niet door kunnen. Alles over het pakket Labyrint.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://circuittrace.app/nl/blog/labyrint.html">
+    <meta property="og:image" content="https://circuittrace.app/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Labyrint: 100 levels waarin het bord zelf de puzzel is", "image": "https://circuittrace.app/assets/img/labyrinth.webp", "author": {"@type": "Organization", "name": "Grounded Studio"}, "publisher": {"@type": "Organization", "name": "Grounded Studio", "logo": {"@type": "ImageObject", "url": "https://circuittrace.app/assets/icons/icon512.png"}}, "datePublished": "2026-11-05", "inLanguage": "nl"}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
+    <link rel="stylesheet" href="../../assets/css/style.css?v=20261116b">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://circuittrace.app/nl/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://circuittrace.app/nl/blog/"}, {"@type": "ListItem", "position": 3, "name": "Labyrint", "item": "https://circuittrace.app/nl/blog/labyrint.html"}]}</script>
+    <style>
+        .post-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px auto 12px; max-width: 720px; }
+        .post-shots.two { grid-template-columns: repeat(2, 1fr); max-width: 520px; }
+        .post-shots figure { margin: 0; }
+        .post-shots img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.35); }
+        .post-shots figcaption { margin-top: 10px; text-align: center; font-size: .88rem; color: var(--ink-mute); }
+        .post-shots figcaption strong { display: block; color: var(--ink); font-size: .95rem; }
+        @media (max-width: 600px) { .post-shots { grid-template-columns: repeat(2, 1fr); } }
+        .post-tip { background: var(--bg-soft); border: 1px solid var(--border); border-left: 4px solid var(--orange); border-radius: 14px; padding: 18px 22px; margin: 28px 0; }
+        .post-tip p:last-child { margin-bottom: 0; }
+        .post-levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0; }
+        .post-levels div { background: var(--bg-card); border: 1.5px solid var(--border); border-radius: 14px; padding: 16px; text-align: center; }
+        .post-levels strong { display: block; font-size: 1.05rem; }
+        .post-levels span { color: var(--ink-mute); font-size: .88rem; }
+        @media (max-width: 600px) { .post-levels { grid-template-columns: 1fr; } }
+    </style>
+<!-- xp-css:start --><style>.xp{padding:40px 20px;border-top:1px solid rgba(127,127,127,.2);color:inherit;font-family:inherit}
+.xp-in{max-width:1080px;margin:0 auto}
+.xp-h{margin:0 0 16px;text-align:center;font-size:1.05rem;font-weight:700;line-height:1.3}
+.xp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+a.xp-card{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.2);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+a.xp-card:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.45)}
+.xp-card img{width:48px;height:48px;border-radius:12px;flex:0 0 48px;margin:0}
+.xp-t{display:block;font-weight:700;font-size:.98rem;line-height:1.25}
+.xp-d{display:block;margin-top:3px;font-size:.84rem;line-height:1.4;opacity:.75}
+.xp-note{margin:14px 0 0;text-align:center;font-size:.78rem;opacity:.65}
+.xp-note a{color:inherit}
+.xp [data-xp-lang]{display:none}
+html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lang="en"]{display:block}</style><!-- xp-css:end -->
+</head>
+<body>
+
+<nav>
+    <div class="c nav-inner">
+        <a href="../" class="nav-logo"><img decoding="async" width="96" height="96" src="../../assets/img/logo-96.webp" alt=""><span>Circuit Trace</span></a>
+        <ul class="nav-links">
+            <li><a href="../">Home</a></li>
+            <li><a href="../features.html">Functies</a></li>
+            <li><a href="../modes.html">Modi</a></li><li><a href="../daily/">Dagpuzzel</a></li>
+            <li><a href="../themes.html">Thema's</a></li>
+            <li><a href="../editor.html">Editor</a></li>
+            <li><a href="../support.html">Support</a></li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="nav-cta">Downloaden →</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mob-menu" id="mobMenu"><a href="../">🏠 Home</a><a href="../features.html">✨ Functies</a><a href="../modes.html">🎮 Modi</a><a href="../daily/">🧩 Dagpuzzel</a><a href="../themes.html">🌈 Thema's &amp; FX</a><a href="../editor.html">🎨 Puzzel-editor</a><a href="../achievements.html">🏆 Prestaties</a><a href="../support.html">💬 Support</a><a href="../contact.html">✉️ Contact</a><a href="./">📝 Blog</a> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">⬇️ Downloaden</a></div>
+
+<nav class="breadcrumbs" aria-label="Kruimelpad"><div class="c"><ol><li><a href="../">Home</a></li><li><a href="./">Blog</a></li><li aria-current="page">Labyrint</li></ol></div></nav>
+
+<header class="page-header">
+    <div class="c">
+        <span class="badge badge-orange">Nieuw pakket</span>
+        <h1>Labyrint: 100 levels waarin het bord zelf de puzzel is.</h1>
+        <p>📅 5 november 2026 · ⏱ 5 min lezen · ✍️ Grounded Studio</p>
+    </div>
+</header>
+
+<section class="section">
+    <div class="c">
+        <div class="prose">
+
+            <p>Een jaar lang was elk bord in Circuit Trace een vierkant. Een 5×5, een 7×7, een 9×9: je zag alles in één oogopslag en de randen zaten altijd waar je ze verwachtte.</p>
+
+            <p><strong>Labyrint</strong> breekt daarmee. Het is een nieuw pakket van 100 levels waarin het bord zelf bij de puzzel hoort. Het is gratis en je vindt het onder <strong>SPELMODI → LABYRINT</strong>.</p>
+
+            <div class="post-shots">
+                <figure><img decoding="async" loading="lazy" width="540" height="1170" src="../../assets/img/labyrinth-levels.webp" alt="De lijst met levels van Labyrint"><figcaption><strong>10 sectoren</strong>MAZE I tot en met MAZE X</figcaption></figure>
+                <figure><img decoding="async" loading="lazy" width="540" height="1170" src="../../assets/img/labyrinth-2.webp" alt="Een bord van Labyrint in de vorm van een toren, met muren"><figcaption><strong>Borden in vormen</strong>Met gaten waar je omheen moet</figcaption></figure>
+                <figure><img decoding="async" loading="lazy" width="540" height="1170" src="../../assets/img/labyrinth.webp" alt="Een hoog bord van Labyrint met gaten en lichtgevende muren"><figcaption><strong>Tot 9×14</strong>De laatste sector</figcaption></figure>
+            </div>
+
+            <h2>Twee nieuwe dingen op het bord</h2>
+
+            <p>De regels ken je al: verbind elk paar gelijke stippen, kruis nooit een andere lijn en vul het bord. Labyrint voegt twee dingen toe.</p>
+
+            <ul>
+                <li><strong>Gaten.</strong> Sommige vakjes bestaan gewoon niet. Het bord heeft de vorm van een ring, een toren, een kasteel of een vesting, vaak met een gat precies in het midden. Je lijnen moeten eromheen.</li>
+                <li><strong>Muren.</strong> Een dunne lichtgevende streep tussen twee vakjes. Ze liggen naast elkaar, maar geen lijn kan van het ene naar het andere. Een muur maakt van twee buren vreemden.</li>
+            </ul>
+
+            <p>Dat klinkt klein, maar het verandert alles. Flow puzzels draaien om welke vakjes elkaar kunnen bereiken. Haal één verbinding weg en een kleur die drie kanten op kon, kan er opeens nog maar één op.</p>
+
+            <h2>Van 5×5 tot 9×14</h2>
+
+            <p>Het pakket begint rustig en eindigt groot. Elke sector wordt iets groter en iets moeilijker:</p>
+
+            <div class="post-levels">
+                <div><strong>MAZE I–II</strong><span>Borden van 5×5 en 6×6, je eerste muren en gangen</span></div>
+                <div><strong>MAZE III–VI</strong><span>Borden in vormen, ringen, lange gangen en doodlopende wegen</span></div>
+                <div><strong>MAZE VII–X</strong><span>Torens, diepe doolhoven en vestingen van 9×14</span></div>
+            </div>
+
+            <p>In de eerste vier sectoren win je zodra elk paar verbonden is; vul je ook het hele bord, dan krijg je PERFECT. Vanaf sector 5 moet elk vakje gevuld zijn. Levels gaan één voor één open, dus je weet altijd wat er komt.</p>
+
+            <h2>Elk level heeft precies één antwoord</h2>
+
+            <p>Dit was voor ons de belangrijkste regel. Elk level van Labyrint heeft <strong>precies één oplossing</strong>. Dat is belangrijker dan het klinkt: je hoeft nooit te gokken. Zit je vast, dan is er altijd ergens een vakje dat maar één kant op kan. Vind het en de volgende stap gaat open.</p>
+
+            <p>Dat kan dankzij de muren. Overal waar een bord op twee manieren kon worden opgelost, sluit een muur de kortere weg af. Zie je een muur, dan is dat dus geen versiering. Zonder die muur zou de puzzel een tweede antwoord hebben.</p>
+
+            <div class="post-tip">
+                <p><strong>💡 Lees eerst de muren.</strong> Kijk voordat je iets tekent waar de muren staan, en vraag je af waarom. Een muur blokkeert meestal de route die het meest voor de hand ligt, en dat vertelt je waar een lijn echt heen moet.</p>
+            </div>
+
+            <h2>Vijf tips voor je eerste doolhoven</h2>
+
+            <ul>
+                <li><strong>Begin bij de randen van de gaten.</strong> Een vakje naast een gat heeft minder buren en dus minder keuzes. Minder keuzes betekent makkelijker redeneren.</li>
+                <li><strong>Zoek doodlopende wegen.</strong> Een vakje met maar één open buur moet wel het eind van een lijn zijn. Dat is vaak je eerste zet.</li>
+                <li><strong>Smalle doorgangen bepalen veel.</strong> Is een stuk bord maar één vakje breed, dan kan er maar één kleur door. Zoek uit welke, en twee andere kleuren vallen af.</li>
+                <li><strong>Tel de vakjes.</strong> Moet elk vakje gevuld zijn, dan heeft elke hoek van het doolhof een lijn nodig. Is een stuk afgesloten door muren, dan moet een van de kleuren in de buurt erin en er weer uit.</li>
+                <li><strong>Wees niet bang voor de grote.</strong> Een bord van 9×14 ziet er eng uit, maar de gaten verdelen het in kleinere kamers. Los het kamer voor kamer op.</li>
+            </ul>
+
+            <h2>Waarom we het maakten</h2>
+
+            <p>Na 500 levels op vierkante borden wilden we iets dat anders aanvoelt, niet alleen moeilijker. Borden in vormen doen dat. Zodra de rand geen rechte lijn meer is, kijk je op een nieuwe manier naar de puzzel.</p>
+
+            <p>Labyrint is ook het eerste pakket dat helemaal is gebouwd met de nieuwe solver uit <a href="waarom-onze-puzzels-moeilijker-werden.html">Waarom onze puzzels moeilijker werden</a>. Van elk level is gemeten hoeveel denkwerk het kost, dus het wordt echt moeilijker van MAZE I naar MAZE X.</p>
+
+            <hr>
+
+            <p>Bekijk alle manieren om te spelen op de pagina <a href="../modes.html">Spelmodi</a>, of <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">werk Circuit Trace bij</a> en open SPELMODI → LABYRINT.</p>
+
+        </div>
+    </div>
+</section>
+
+<!-- xp:start --><section class="xp" aria-label="Try our other apps"><div class="xp-in"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pawn race with cards. Free on Google Play.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></section><!-- xp:end -->
+<footer>
+    <div class="c">
+        <div class="foot-grid">
+            <div class="foot-brand"><img decoding="async" width="96" height="96" src="../../assets/img/logo-96.webp" alt="Circuit Trace-logo"><p class="foot-name">Circuit Trace</p><p>Minimalistisch flow-puzzelspel van Grounded Studio.</p></div>
+            <div class="foot-col"><p class="foot-h">Product</p><ul><li><a href="../features.html">Functies</a></li><li><a href="../modes.html">Spelmodi</a></li><li><a href="../themes.html">Thema's &amp; FX</a></li><li><a href="../editor.html">Puzzel-editor</a></li><li><a href="../achievements.html">Prestaties</a></li><li><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">Downloaden</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Info</p><ul><li><a href="../support.html">Support &amp; FAQ</a></li><li><a href="../press.html">Perskit</a></li><li><a href="./">Blog</a></li><li><a href="https://grounded-studio.app" target="_blank">Grounded Studio</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Juridisch</p><ul><li><a href="../privacy.html">Privacybeleid</a></li><li><a href="../terms.html">Gebruiksvoorwaarden</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+        </div>
+        <div class="foot-bottom"><div>© 2026 Grounded Studio · <a href="../../blog/labyrinth.html" class="lang-switch" hreflang="en" lang="en">English</a></div><div class="foot-socials"><a href="https://tiktok.com/@circuit_trace" target="_blank">🎵</a><a href="https://instagram.com/circuittracegame" target="_blank">📸</a><a href="https://facebook.com/profile.php?id=61594812523243" target="_blank">📘</a><a href="https://www.youtube.com/@CircuitTraceGame" target="_blank" aria-label="YouTube">▶️</a><a href="https://linktr.ee/grounded_studio" target="_blank" rel="noopener" aria-label="Alle links" title="Alle links">🔗</a></div></div>
+    </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=20261026b" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6dda600516274b5c81183e09a94936a2"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/assets/js/xmas.js?v=20261228" data-flake="#8fb3e0" defer></script>
+</body>
+</html>

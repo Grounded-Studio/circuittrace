@@ -1,0 +1,44 @@
+0 De wiskunde achter korte codes
+1 Techniek
+2 De wiskunde achter korte codes.
+3 📅 17 oktober 2026 · ⏱ 8 min lezen · ✍️ Grounded Studio
+4 Tik je in de editor van Circuit Trace op DELEN, dan krijg je zoiets:
+6 Dertig tekens na het voorvoegsel <code>CT-</code>, in zes blokjes van vijf. Dat is een complete puzzel: het formaat, elk kleurenpaar, elke diode en een controlegetal. Hier lees je hoe we daar kwamen, en waarom we niet gewoon een link in het deelscherm zetten.
+7 Het probleem met links
+8 Het eerste waar je aan denkt is een link: <code>circuittrace.app/puzzle?data=...</code>. Dat werkt, maar het gaat op drie vervelende manieren mis:
+9 <strong>WhatsApp haalt soms een deel van de link weg.</strong> Niet altijd, maar vaak genoeg. Herschrijft een voorbeeldweergave je link, dan is je puzzel weg.
+10 <strong>Geen app, geen puzzel.</strong> Heeft je vriend Circuit Trace niet, dan opent een link een browser in plaats van het spel. Dan is het installeren, terug en opnieuw tikken.
+11 <strong>Links zijn lelijk.</strong> Een sliert van 60 tekens met is-gelijktekens en procenttekens stuur je niet naar je moeder.
+12 We wilden een code die je desnoods <em>door de telefoon kunt voorlezen</em>. Een code die iemand <em>met de hand kan overtypen</em> van een screenshot. Een code die kopiëren en plakken door vijf apps overleeft.
+13 Stap 1: wat zit er in een puzzel?
+14 Een puzzel van Circuit Trace bestaat uit verrassend weinig gegevens:
+15 Formaat (5×5 tot 8×8) → 2 bits
+16 Aantal kleurenparen → 3 bits
+17 Tot 5 kleurenparen, elk een kleur van 3 bits plus twee plekken → 5 × (3 + 6 + 6) = 75 bits (6 bits is genoeg voor alle 64 vakjes van een 8×8)
+18 Aantal diodes → 3 bits
+19 Tot 5 diodes, elk met kleur, richting en plek → 5 × (3 + 2 + 6) = 55 bits
+20 8 bits voor later, en een controlegetal van 4 bits voor typefouten
+21 Totaal: precies 150 bits.
+22 Stap 2: Crockford Base32
+23 150 bits ÷ 5 bits per teken = precies 30 tekens. Welke <em>tekens</em> je gebruikt, is net zo belangrijk als hoeveel.
+24 Gewone Base64 gebruikt <code>A-Z a-z 0-9 + /</code>. Vreselijk om voor te lezen ("hoofdletter B of kleine?"), vreselijk om van een foto te lezen ("is dat een kleine L of een 1?"), en de tekens <code>+</code> en <code>/</code> gaan in links ook nog stuk.
+25 Wij gebruiken <strong>Crockford Base32</strong>. De versie van Douglas Crockford heeft 32 tekens die zo gekozen zijn dat mensen ze niet verwisselen:
+26 Alleen hoofdletters, dus geen verwarring over grote en kleine letters
+27 De <code>I</code>, <code>L</code>, <code>O</code> en <code>U</code> doen niet mee, dus geen letters die op cijfers lijken
+28 Bij het lezen gelden <code>I</code> en <code>L</code> als <code>1</code>, en <code>O</code> als <code>0</code>: een typefout wordt je vergeven
+29 Kleine letters mogen bij het invoeren ook, voor als je telefoon de tekst zelf aanpast
+30 Het resultaat: je leest een code voor door de telefoon en de ander typt hem in één keer goed.
+31 Stap 3: één vaste lengte voor gewone puzzels
+32 Elke gewone puzzelcode is even lang. Lege plekken voor paren en diodes worden met nullen gevuld. Daarom eindigt de code van een kleine puzzel op een rij <code>0</code>'en, zoals die hierboven. Een vaste lengte kun je in één oogopslag controleren: ontbreekt er een blokje, dan zie je het.
+33 Grotere puzzels passen niet in 150 bits: meer dan vijf paren, portals, sterren of checkpoints. Die krijgen een tweede vorm die alleen bewaart wat de puzzel gebruikt, dus de lengte verschilt per puzzel. De app herkent ze aan de lengte: een gewone code is altijd precies 30 tekens. Elke puzzel die in de eerste vorm past, houdt die, zodat oudere versies van de app hem ook kunnen spelen. Daarna zetten we om de 5 tekens een streepje, zodat het leesbaar blijft. Bij het inlezen gaan die er weer uit, ze zijn alleen voor mensen.
+34 Stap 4: het voorvoegsel CT-
+35 Elke code begint met <code>CT-</code>. Dat is niet alleen voor de herkenning, het is ook het kenmerk van de vorm. Plakt iemand een Base32-tekst die ergens anders vandaan komt, dan ziet de editor meteen dat het geen code van Circuit Trace is en geeft hij een duidelijke melding, in plaats van er onzin van te maken.
+36 Door het voorvoegsel kunnen we ook op het klembord kijken: open je het scherm "SPEEL GEDEELDE PUZZEL" en begint je klembord met <code>CT-</code>, dan biedt de app aan om de code te plakken. Weer een tik minder.
+37 Stap 5: het controlegetal
+38 Het laatste teken van een gewone code is een controlegetal van 4 bits: alle groepjes van 5 bits ervoor, bij elkaar opgeteld. Gaat er bij het plakken een teken mis, dan klopt de som bijna nooit meer en toont de app een melding in plaats van een kapotte puzzel. De langere vorm voor grote puzzels heeft een sterker controlegetal van 8 bits.
+39 Zware beveiliging is niet nodig (niemand valt een puzzelcode aan). We willen alleen weten of er bij het plakken een teken is veranderd. Een simpele optelsom doet dat vrijwel gratis.
+40 Wat de speler ervan merkt
+41 Niets. Je tikt op DELEN, plakt een code bij een vriend, en die tikt erop om te spelen. Die ene code is alles wat je ziet.
+42 Maar al die keuzes (Crockford Base32, de vaste lengte, het voorvoegsel <code>CT-</code>, het controlegetal, de streepjes om de 5 tekens) zijn er omdat iemand, ergens, die code verkeerd gaat overnemen. Of de telefoon verbetert hem, of iemand leest hem voor tijdens het videobellen, of haalt hem uit een screenshot. Het doel is dat hij in geen van die gevallen <em>stukgaat</em>.
+43 Saaie techniek. Je merkt het alleen doordat er niets misgaat.
+44 Zelf deelcodes in actie zien? <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Installeer Circuit Trace</a>, open de puzzel-editor en bouw iets.

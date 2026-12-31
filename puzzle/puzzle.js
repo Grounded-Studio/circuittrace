@@ -5,6 +5,12 @@
   'use strict';
   var EXAMPLE = 'CT-D04B5-2Y9G0-C2EGT-V0000-00000-0000B';
   var PLAY = 'https://play.google.com/store/apps/details?id=com.game.circuittrace';
+  var NL = /^nl/i.test(document.documentElement.lang || '');
+  function L(en, nl) { return NL ? nl : en; }
+  var ERR = [[/starts with CT/, 'Een code van Circuit Trace begint met CT-'], [/too short/, 'Deze code is te kort.'],
+    [/not used in codes/, 'In deze code staat een teken dat niet in codes voorkomt.'], [/valid puzzle/, 'Deze code beschrijft geen geldige puzzel.'],
+    [/damaged/, 'Deze code lijkt beschadigd. Kijk of er een typefout in zit.']];
+  function err(t) { if (NL) for (var i = 0; i < ERR.length; i++) if (ERR[i][0].test(t)) return ERR[i][1]; return t; }
   function $(id) { return document.getElementById(id); }
   var board = null, code = '', startedAt = 0, solvedSecs = null, timer = null, bonusLabel = null;
   var RM = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -21,11 +27,11 @@
   function link() { return 'https://circuittrace.app/puzzle/?c=' + code; }
   function tick() { $('pTime').textContent = fmt(solvedSecs !== null ? solvedSecs : (startedAt ? (Date.now() - startedAt) / 1000 : 0)); }
   function status() {
-    $('pStatus').textContent = board.solved ? 'Solved ✓' : board.connected() + ' / ' + board.pairCount + ' connected';
+    $('pStatus').textContent = board.solved ? L('Solved ✓', 'Opgelost ✓') : board.connected() + ' / ' + board.pairCount + L(' connected', ' verbonden');
     var full = board.full(), bonus = $('pBonus'), cov = board.covered();
     if (bonusLabel === null) bonusLabel = bonus.textContent;
     bonus.classList.toggle('on', full);
-    bonus.textContent = full ? '★ Bonus done!' : cov ? '★ ' + cov + ' / ' + board.size * board.size + ' cells' : bonusLabel;
+    bonus.textContent = full ? L('★ Bonus done!', '★ Bonus gehaald!') : cov ? '★ ' + cov + ' / ' + board.size * board.size + L(' cells', ' vakjes') : bonusLabel;
     $('pUndo').disabled = !board.canUndo();
     $('pReset').disabled = board.solved;
   }
@@ -37,10 +43,10 @@
   }
 
   function describe(p) {
-    var bits = [p.size + '×' + p.size, p.pairs.length + ' pairs'];
+    var bits = [p.size + '×' + p.size, p.pairs.length + L(' pairs', ' paren')];
     if (p.diodes.length) bits.push(p.diodes.length + (p.diodes.length > 1 ? ' diodes' : ' diode'));
-    if (p.portals.length) bits.push(p.portals.length + (p.portals.length > 1 ? ' portal pairs' : ' portal pair'));
-    if (p.stars.length) bits.push(p.stars.length + (p.stars.length > 1 ? ' stars' : ' star'));
+    if (p.portals.length) bits.push(p.portals.length + (p.portals.length > 1 ? L(' portal pairs', ' paren portals') : L(' portal pair', ' paar portals')));
+    if (p.stars.length) bits.push(p.stars.length + (p.stars.length > 1 ? L(' stars', ' sterren') : L(' star', ' ster')));
     if (p.checkpoints.length) bits.push(p.checkpoints.length + (p.checkpoints.length > 1 ? ' checkpoints' : ' checkpoint'));
     return bits.join(' · ');
   }
@@ -64,7 +70,7 @@
     raw = extract(raw);
     var p = CTBoard.decode(raw);
     $('pError').textContent = '';
-    if (!p.ok) { $('pError').textContent = p.error; return; }
+    if (!p.ok) { $('pError').textContent = err(p.error); return; }
     code = tidy(raw);
     $('pCode').value = code;
     if (push) { try { history.replaceState(null, '', '?c=' + code); } catch (e) {} }
@@ -93,8 +99,8 @@
         setTimeout(function () {
           var chips = $('pChips');
           chips.textContent = '';
-          chips.appendChild(board.full() ? chip('★ Perfect: every cell filled', 'gold') : chip('Tip: fill every cell for ★ Perfect'));
-          chips.appendChild(chip(board.moves + ' moves'));
+          chips.appendChild(board.full() ? chip(L('★ Perfect: every cell filled', '★ Perfect: elk vakje gevuld'), 'gold') : chip(L('Tip: fill every cell for ★ Perfect', 'Tip: vul elk vakje voor ★ Perfect')));
+          chips.appendChild(chip(board.moves + L(' moves', ' zetten')));
           $('pControls').hidden = true;
           $('pResult').hidden = false;
           var big = $('pResTime');
@@ -117,7 +123,7 @@
     if (navigator.share && /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)) {
       navigator.share({ text: text }).catch(function () {});
     } else if (navigator.clipboard) {
-      navigator.clipboard.writeText(text).then(function () { msgEl.textContent = 'Copied to clipboard!'; },
+      navigator.clipboard.writeText(text).then(function () { msgEl.textContent = L('Copied to clipboard!', 'Gekopieerd!'); },
                                                function () { msgEl.textContent = text; });
     } else msgEl.textContent = text;
   }
@@ -126,9 +132,9 @@
   $('pReset').addEventListener('click', function () { if (board) board.clear(); });
   $('pUndo').addEventListener('click', function () { if (board) board.undo(); });
   $('pShare').addEventListener('click', function () {
-    share('I solved this Circuit Trace puzzle in ' + fmt(solvedSecs) + (board && board.full() ? ' · Perfect' : '') + ' ⚡ Can you beat it? ' + link(), $('pShareMsg'));
+    share(L('I solved this Circuit Trace puzzle in ', 'Ik loste deze puzzel van Circuit Trace op in ') + fmt(solvedSecs) + (board && board.full() ? ' · Perfect' : '') + L(' ⚡ Can you beat it? ', ' ⚡ Kun jij het sneller? ') + link(), $('pShareMsg'));
   });
-  $('pCopyLink').addEventListener('click', function () { share('Try this Circuit Trace puzzle: ' + link(), $('pLinkMsg')); });
+  $('pCopyLink').addEventListener('click', function () { share(L('Try this Circuit Trace puzzle: ', 'Probeer deze puzzel van Circuit Trace: ') + link(), $('pLinkMsg')); });
 
   var q = new URLSearchParams(location.search).get('c') || (location.hash.length > 3 ? decodeURIComponent(location.hash.slice(1)) : '');
   open(q || EXAMPLE, false, !!q);

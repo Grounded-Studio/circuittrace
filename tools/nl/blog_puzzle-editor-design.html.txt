@@ -1,0 +1,38 @@
+0 Hoe we de puzzel-editor ontwierpen
+1 Hoe we de puzzel-editor ontwierpen.
+2 📅 15 oktober 2026 · ⏱ 7 min lezen · ✍️ Grounded Studio
+3 De puzzel-editor begon met een melding. Een vriend die een vroege versie testte, stuurde me een screenshot van level 47 en vroeg: "kan ik er zo een maken voor mijn broer?"
+4 Drie weken later was hij er. Zo ging dat.
+5 Het idee erachter
+6 In de meeste mobiele puzzelspellen is zelf maken iets voor de fanatiekste 1% van de spelers. Grote menu's om te importeren en exporteren, accounts in de cloud, wachtrijen voor controle, een apart tabblad "Community". Bedacht aan een vergadertafel, en niemand gebruikt het.
+7 Wij wilden het tegenovergestelde: iets wat een gewone speler in 60 seconden kan proberen, zonder uitleg te openen. We maten het succes niet aan "hoeveel puzzels worden er geüpload", maar aan "hoeveel deelcodes worden er in WhatsApp geplakt".
+8 Door zo te kijken vielen veel ideeën af voordat we ze bouwden. Geen stemmen, geen profielen, geen reacties. Geen server. De hele editor is een rechte lijn van het hoofd van de een naar de telefoon van de ander.
+9 Week 1: het bord
+10 De eerste versie was beschamend kaal: kies een formaat (5×5 tot 8×8), tik op een vakje voor een gekleurde stip, tik op een ander vakje voor de tweede. Dat was het.
+11 Wat me verraste, was hoelang het duurde voor <em>dat</em> goed voelde. Vooral dit:
+12 <strong>Waar je tikt.</strong> Een bord op een telefoon heeft grote tikgebieden nodig. Een vakje in de editor is groter dan een vakje in het spel, met een onzichtbare rand van 20% die ook tikken opvangt. Niemand merkt het, tot je het weghaalt en tikken opeens vervelend voelt.
+13 <strong>De kleur onthouden.</strong> De editor onthoudt je laatste kleur en zet hem bij de eerste tik neer. De tweede tik maakt het paar af. De derde begint een nieuw paar in dezelfde kleur. Iets kleins, maar het scheelt ongeveer de helft van het getik.
+14 <strong>De knop LEEG is eng.</strong> In de eerste versie was het hele bord meteen weg. De eerste tester deed het per ongeluk, was de puzzel kwijt en was duidelijk geïrriteerd. Nu vraagt LEEG eerst of je het zeker weet, en heb je 2 seconden om het ongedaan te maken.
+15 Week 2: is hij op te lossen?
+16 Hier wordt de editor interessant, en hier vallen goedkope kopieën door de mand. Stippen laten neerzetten kan iedereen. Het lastige is om te vertellen of de puzzel <em>echt op te lossen</em> is voordat je hem naar een vriend stuurt.
+17 Circuit Trace heeft een echte solver onder de motorkap: dezelfde die de 500 handgemaakte puzzels van de campagne nakijkt. Die hebben we ook in de editor gezet. Druk op <code>CONTROLEER</code> en binnen 100 ms krijg je een van drie antwoorden:
+18 ✅ <strong>"Lijkt oplosbaar, speel hem om het zeker te weten"</strong>: de solver vond minstens één manier die klopt.
+19 ⚠️ <strong>"Geen oplossing, paar X en Y blokkeren elkaar"</strong>: er is een duidelijk conflict. De twee paren die elkaar blokkeren, knipperen een seconde rood.
+20 ❓ <strong>"Controleren duurt te lang, probeer minder paren"</strong>: de solver stopte na 2 seconden. We sturen geen puzzel naar een vriend die misschien niet op te lossen is.
+21 "Speel hem om het zeker te weten" staat er niet voor niets. Een solver kan bewijzen dat een puzzel <em>technisch</em> op te lossen is, maar niet dat hij <em>leuk</em> is. Daarom zit er een knop TEST naast CONTROLEER: speel je eigen puzzel in de editor voordat je hem deelt. Lukt het jou niet in 3 minuten, dan je vriend misschien ook niet.
+22 Week 3: het delen
+23 De laatste week ging bijna helemaal over de knop DELEN. Vooral over wat er gebeurt nadat je erop tikt.
+24 Versie 1 maakte een code en zette die op het klembord, met een klein berichtje: "Code gekopieerd!" Het werkte, en niemand deelde er iets mee. Waarom? Omdat je dan nog van app moet wisselen, moet plakken en je vriend moet uitleggen wat het is.
+25 Versie 2 (de versie die in het spel kwam) opent meteen het deelscherm van je telefoon, met een bericht dat al klaarstaat:
+26 "Ik heb een puzzel van Circuit Trace voor je gemaakt, probeer hem: CT-D04B5-2Y9G0-C2EGT-V0000-00000-0000B. Haal het spel: https://circuittrace.app"
+27 WhatsApp kiezen, iemand kiezen, versturen. Drie tikken in plaats van zes. In onze tests werd er ongeveer drie keer zoveel gedeeld.
+28 Wat eruit ging
+29 Drie functies die het bijna haalden:
+30 <strong>Portals in de editor.</strong> Technisch klaar. Eruit gehaald omdat 90% van de mensen die de editor voor het eerst gebruikten al genoeg had aan stippen en diodes. We voegen ze later toe, als de basis zich bewezen heeft.
+31 <strong>Een galerij met puzzels van spelers.</strong> Daarvoor waren een server, toezicht, meldingen en toestemming volgens de AVG nodig. Veel werk, voor iets wat ten koste gaat van "deel hem met je echte vriend", en juist daar ging het ons om.
+32 <strong>Een cijfer voor de moeilijkheid.</strong> Spelers hadden daar meteen mee gespeeld ("de mijne is 10/10!"). Nu ziet de ontvanger alleen het formaat en het aantal paren. Kale feiten, geen opschepperij.
+33 Wat het werd
+34 Borden van 5×5 tot 8×8. Stippen en diodes. Een echte solver die meteen controleert. Een bibliotheek met 5 plekken voor je beste puzzels. Deelcodes in de vorm <code>CT-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>, die in een WhatsApp-bericht passen. En de knop TEST, zodat je je eigen puzzel speelt voordat je hem verstuurt.
+35 Geen account. Geen cloud. Geen galerij. Alleen jij, een bord en iemand om het naar te sturen.
+36 Drie weken werk, en ongemerkt is het de functie geworden waar onze testers het vaakst over beginnen.
+37 Zelf de puzzel-editor proberen? <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Installeer Circuit Trace</a> en tik op <strong>CREATOR</strong> in het hoofdmenu.

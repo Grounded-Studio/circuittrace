@@ -1,0 +1,35 @@
+0 Speel een gedeelde puzzel
+1 ▶ Open in Circuit Trace
+2 Link of code van een puzzel
+3 Speel
+4 <span id="pInfo"></span><span id="pExample" hidden> · voorbeeldpuzzel</span>
+5 <span id="pStatus" aria-live="polite"></span><span class="dn-bonus" id="pBonus">★ Bonus: vul elk vakje</span>
+6 Toetsenbord: pijltjestoetsen bewegen, Enter pakt een lijn op of laat hem los, U maakt ongedaan.
+7 Opgelost in
+8 Deel je resultaat
+9 700+ puzzels, 3D-kubus, portals &amp; diodes → Download Circuit Trace
+10 Kopieer de link naar deze puzzel
+11 Speel een code
+12 Gratis · zonder account
+13 Heb je van een vriend een link of een code zoals <code class="mono">CT-XXXXX-…</code> gekregen? Speel de flow puzzel hier in je browser, of open hem in de app.
+14 Zo speel je
+15 Sleep van een gekleurde stip naar de andere stip van dezelfde kleur.
+16 Lijnen mogen elkaar niet kruisen of overlappen.
+17 <strong>Diodes</strong> (pijlen): een lijn die erdoorheen gaat, moet eruit in de richting van de pijl. Een gekleurde diode laat alleen die kleur door.
+18 <strong>Portals</strong> (ringen): een lijn die er een bereikt, gaat verder bij de tweeling. Tik op de andere ring om te springen.
+19 <strong>Checkpoints</strong> (ruiten): een gekleurde moet op de lijn van die kleur liggen, een witte op een lijn naar keuze.
+20 <strong>Sterren</strong> zijn een extraatje.
+21 Verbind elk paar om hem op te lossen. Vul elk vakje voor een perfecte oplossing.
+22 Over puzzelcodes
+23 Wat is een puzzelcode van Circuit Trace?
+24 Een korte code die begint met CT- en één puzzel beschrijft: het formaat, de gekleurde stippen en eventuele diodes, portals, sterren of checkpoints. Hij zit in elke link die je deelt vanuit de puzzel-editor in de app.
+25 Staan mijn gegevens in de code?
+26 Nee. Een code beschrijft alleen het bord. Er zit geen naam, account of spelersinformatie in. Deze pagina leest hem in je browser; er gaat niets naar een server.
+27 Hoe maak ik mijn eigen puzzel?
+28 Installeer Circuit Trace, open de Creator in het hoofdmenu en tik op Maak een puzzel. Zegt de solver dat hij klopt, tik dan op DELEN en stuur de link naar je vrienden.
+29 Hoe speel ik een code in de app?
+30 Tik gewoon op de link: heb je Circuit Trace, dan opent hij meteen in de app. Je kunt ook de Creator openen, op Speel gedeelde puzzel tikken en de link of code plakken; de app biedt aan om hem van je klembord te halen.
+31 Elke dag een puzzel? Speel de gratis <a href="../daily/">dagelijkse flow puzzel</a>. Benieuwd hoe een hele puzzel in 30 tekens past? Lees <a href="../blog/short-codes-math.html">de wiskunde achter de korte codes</a>.
+32 Speel hem in de app, of maak er zelf een
+33 Tik op je telefoon op de link om de puzzel in Circuit Trace te openen, of ga naar de Creator → Speel gedeelde puzzel en plak <span class="app-code" id="pAppCode"></span>. Bouw je eigen puzzels met de puzzel-editor, en speel 700+ puzzels in 9 modi. Gratis op Google Play.
+34 <small style="color:#0F172A;">Download op</small><span style="color:#0F172A;">Google Play</span>

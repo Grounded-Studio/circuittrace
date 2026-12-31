@@ -1,0 +1,116 @@
+0 <a href="themes.html" class="active">Thema's</a>
+2 Thema's &amp; FX
+3 Nieuw · Thema's &amp; visuele FX
+4 Maak elk circuit van jou
+5 Kies uit 15 kleurthema's die het hele spel een andere kleur geven, van de achtergrond tot het bord. De meeste verdien je met sterren. Wil je meer, dan zijn er het exclusieve Themapakket en twee visuele FX-pakketten voor een nog helderder bord.
+6 <strong>15</strong><span>kleurthema's</span>
+7 <strong>10</strong><span>gratis te verdienen</span>
+8 <strong>2</strong><span>visuele FX-pakketten</span>
+9 <a href="#themes" class="btn btn-primary">Bekijk alle thema's ↓</a> <a href="#fx" class="btn btn-secondary">Visuele FX</a>
+10 🎄 Kerst &amp; winter · 1 dec – 6 jan
+11 Kerst in Circuit Trace
+12 Elke december trekt het spel zijn winterjas aan. Het meeste is gratis voor iedereen; de Kersteditie is een optionele extra.
+13 <span class="swatch" style="background:#F2594D"></span>Kerst<small>Kersteditie · €1.99</small>
+14 <span class="swatch" style="background:#FFC74D"></span>50 kerstpuzzels<small>Kersteditie · 5 sectoren</small>
+15 <span class="swatch" style="background:#73F2CC"></span>Winter Aurora<small>Gratis · 1 dec – 6 jan</small>
+16 <span class="swatch" style="background:#4DD98C"></span>Decemberpuzzels<small>Gratis · elke dag een nieuwe vorm</small>
+17 🎁 Gratis voor iedereen
+18 <strong>Decemberpuzzels</strong>: elke dag van december heeft de dagpuzzel een kerstvorm: sneeuwvlokken, cadeaus, sokken, klokken, kaarsen, peperkoekhuisjes en sneeuwpoppen
+19 <strong>Kerstavond en beide kerstdagen</strong> hebben elk een speciaal bord, met een complete kerstboom op de 24e
+20 <strong>Thema Winter Aurora</strong>: noorderlicht en vallende sneeuw, gratis te gebruiken van 1 december tot en met 6 januari
+21 <strong>Sneeuw in het startmenu</strong>, met welk thema je ook speelt, tot en met 6 januari
+22 🎄 Kersteditie
+23 <strong>Kerstthema</strong>: diep dennengroen met een warme rode gloed; elke stip wordt een kerstbal en de rand van het bord krijgt een slinger met lichtjes en sneeuw
+24 <strong>50 kerstpuzzels</strong> in feestelijke vormen, in vijf sectoren van de eerste sneeuw tot de werkplaats van de Kerstman, zonder advertenties
+25 Te koop van 1 december tot en met 6 januari, daarna voor altijd van jou
+26 <span class="price">€1.99<small>eenmalig</small></span> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="btn btn-primary">Haal het in het spel →</a>
+27 15 thema's
+28 Een thema voor elke stemming
+29 Wissel wanneer je wilt via Profiel → Kies thema. De rand en het bord volgen de kleuren van je thema.
+30 Gratis vanaf het begin
+31 Meteen beschikbaar voor iedereen.
+32 <span class="swatch" style="background:#4D8CF2"></span>Midnight<small>Standaard · diep marineblauw</small>
+33 <span class="swatch" style="background:#BF59F2"></span>Amethyst<small>Paars met een magenta gloed</small>
+34 <span class="swatch" style="background:#4DD98C"></span>Emerald<small>Bosgroen</small>
+35 <span class="swatch" style="background:#F28C40"></span>Sunset<small>Warm rood en oranje</small>
+36 Verdienen met sterren
+37 Verzamel sterren in welke modus dan ook en deze komen onderweg vrij.
+38 <span class="swatch" style="background:#FF5926"></span>Volcano<small>★ 50 sterren</small>
+39 <span class="swatch" style="background:#99E6FF"></span>Arctic<small>★ 100 sterren</small>
+40 <span class="swatch" style="background:#FFA6B3"></span>Rose Gold<small>★ 150 sterren</small>
+41 <span class="swatch" style="background:#FF59E6"></span>Neon<small>★ 200 sterren</small>
+42 <span class="swatch" style="background:#4DE6CC"></span>Deep Sea<small>★ 300 sterren</small>
+43 <span class="swatch" style="background:#D9E0F2"></span>Mono<small>★ 500 sterren</small>
+44 💎 Themapakket
+45 Drie exclusieve thema's
+46 Golden Hour, Midnight Sakura en Cosmic Nebula zitten alleen in het Themapakket. Je kunt ze niet met sterren verdienen, dus ze zijn net wat specialer.
+47 <strong>Golden Hour</strong>: zonsopkomst in warm goud en amber
+48 <strong>Midnight Sakura</strong>: diep pruimenpaars met kersenbloesemroze
+49 <strong>Cosmic Nebula</strong>: de ruimte met een paars en aqua noorderlicht
+50 Eenmalige aankoop, voor altijd van jou, op elk toestel terug te zetten
+51 <span class="price">€1.99<small>eenmalig</small></span> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="btn btn-primary">Haal het in het spel →</a>
+52 Breng het bord tot leven
+53 FX-pakketten veranderen hoe de stippen, lijnen en het bord eruitzien, in elk level, elke modus en met elk thema. Je zet ze in de winkel aan of uit wanneer je wilt.
+54 <strong>Standaard</strong><span>Het klassieke uiterlijk</span>
+55 <strong>Neon Circuit</strong><span>Pulsen + datapakketjes</span>
+56 <strong>Hyper Grid</strong><span>Gloed + circuitbord</span>
+57 <strong>Beide pakketten</strong><span>Alles aan</span>
+59 Elke stip wordt een pulserende energiespoel.
+60 Sonargolven en een draaiende radar op elke stip
+61 Lichtgevende datapakketjes lopen over voltooide lijnen
+62 Een felle gloeidraad door elke lijn
+63 Vuurwerkvonken als je een level oplost
+64 <span class="price">€1.99<small>eenmalig</small></span>
+65 ⭐ Meeste voordeel · bespaar €1
+66 FX-bundel
+67 Neon Circuit en Hyper Grid samen, voor minder.
+68 Alles uit Neon Circuit FX
+69 Alles uit Hyper Grid FX
+70 Beide effecten tegelijk op hetzelfde bord
+71 Zet elk pakket aan of uit wanneer je wilt
+72 <span class="price">€2.99<small>in plaats van €3.98</small></span>
+74 Het bord zelf verandert in een circuit.
+75 De punten van het bord worden lichtgevende plustekens
+76 Een dikkere, fellere gloed om elke stip
+77 Bliksemvonken bij de stip die je versleept
+78 Werkt samen met Neon Circuit
+79 <span class="price">€1.99<small>eenmalig</small></span>
+80 Open het spel en tik op <strong>🛍 SHOP</strong> linksonder in het hoofdmenu.
+81 Ook in de winkel
+82 Meer extra's
+83 Niet voor het uiterlijk, maar altijd optioneel. Allemaal eenmalige aankopen via Google Play.
+84 Starterspakket
+85 De beste start, in één aankoop.
+86 Advertenties voorgoed weg
+87 Neon Circuit FX en Hyper Grid FX
+88 15 bonus-hints
+89 Eén keer aangeboden na level 20, daarna drie dagen in de winkel
+90 <span class="price">€4.99<small>eenmalig</small></span>
+92 50 van de moeilijkste 3D-kubuspuzzels.
+93 Kubussen van 4×4 met minder, langere lijnen
+94 Vijf sectoren, één oplossing per level
+95 Geen advertenties tussen levels
+96 <a href="blog/cube-pro.html">Meer over Cube Pro</a>
+97 <span class="price">€2.49<small>eenmalig</small></span>
+98 Hint-pakketten
+99 Bonus-hints voor als je vastzit.
+100 Gebruikt als de hints van een level op zijn, nog voor een video
+101 10 hints voor €0.99 of 30 voor €1.99
+102 Zo vaak te kopen als je wilt
+103 Of verdien ze gratis met je dagreeks
+104 <span class="price">€0.99<small>vanaf</small></span>
+105 Goed om te weten
+106 Eerlijk, en alleen voor het uiterlijk
+107 Maken thema's of FX het spel makkelijker? [+]
+108 Nee. Thema's en FX veranderen alleen het uiterlijk: puzzels en scores zijn voor iedereen gelijk. Hints kun je kopen, maar je verdient ze ook altijd gratis, met je dagreeks of een korte video als je dat wilt.
+109 Hoe verdien ik de thema's met sterren? [+]
+110 In de campagne en de andere modi liggen op veel puzzels sterren. Laat een lijn door een ster lopen om hem te pakken. Met je totaal speel je Volcano vrij bij 50 sterren, en daarna Arctic, Rose Gold, Neon, Deep Sea en tot slot Mono bij 500.
+111 Zijn dit abonnementen? [+]
+112 Nee. Elke aankoop is een eenmalige betaling via Google Play. Gekocht op een ander toestel? Zet je aankopen in de winkel terug op je nieuwe toestel.
+113 Kan ik de FX weer uitzetten? [+]
+114 Ja. Elk FX-pakket heeft een eigen schakelaar in de winkel, dus je kunt altijd terug naar het rustige standaardbord zonder je aankoop kwijt te raken.
+115 Werken FX-pakketten met elk thema? [+]
+116 Ja. De effecten gebruiken de kleuren van je lijnen en passen zich aan elk thema aan, ook aan die uit het Themapakket.
+117 Vind jouw favoriete thema
+118 Circuit Trace is gratis op Google Play. Tien thema's verdien je gewoon door te spelen.
+119 <a href="themes.html">Thema's &amp; FX</a>

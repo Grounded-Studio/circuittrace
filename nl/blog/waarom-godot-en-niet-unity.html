@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waarom we voor Godot kozen en niet voor Unity | Circuit Trace</title>
+    <meta name="description" content="De keuze voor een engine als je in 2026 alleen games maakt: installatie, export naar Android, rust over de licentie en het plezier van een kleine editor.">
+    <link rel="canonical" href="https://circuittrace.app/nl/blog/waarom-godot-en-niet-unity.html">
+    <link rel="alternate" hreflang="en" href="https://circuittrace.app/blog/godot-over-unity.html">
+    <link rel="alternate" hreflang="nl" href="https://circuittrace.app/nl/blog/waarom-godot-en-niet-unity.html">
+    <link rel="alternate" hreflang="x-default" href="https://circuittrace.app/blog/godot-over-unity.html">
+    <script src="/assets/js/lang.js?v=1"></script>
+    <link rel="icon" type="image/png" href="../../assets/icons/icon64.png">
+    <meta name="theme-color" content="#FAFAF8">
+    <meta property="og:title" content="Waarom we voor Godot kozen en niet voor Unity">
+    <meta property="og:description" content="De keuze voor een engine als je in 2026 alleen games maakt.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://circuittrace.app/assets/og-image.jpg">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Waarom we voor Godot kozen en niet voor Unity", "author": {"@type": "Organization", "name": "Grounded Studio"}, "publisher": {"@type": "Organization", "name": "Grounded Studio", "logo": {"@type": "ImageObject", "url": "https://circuittrace.app/assets/icons/icon512.png"}}, "datePublished": "2026-10-18", "inLanguage": "nl"}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
+    <link rel="stylesheet" href="../../assets/css/style.css?v=20261116b">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://circuittrace.app/nl/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://circuittrace.app/nl/blog/"}, {"@type": "ListItem", "position": 3, "name": "Waarom we voor Godot kozen en niet voor Unity", "item": "https://circuittrace.app/nl/blog/waarom-godot-en-niet-unity.html"}]}</script>
+<!-- xp-css:start --><style>.xp{padding:40px 20px;border-top:1px solid rgba(127,127,127,.2);color:inherit;font-family:inherit}
+.xp-in{max-width:1080px;margin:0 auto}
+.xp-h{margin:0 0 16px;text-align:center;font-size:1.05rem;font-weight:700;line-height:1.3}
+.xp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+a.xp-card{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.2);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+a.xp-card:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.45)}
+.xp-card img{width:48px;height:48px;border-radius:12px;flex:0 0 48px;margin:0}
+.xp-t{display:block;font-weight:700;font-size:.98rem;line-height:1.25}
+.xp-d{display:block;margin-top:3px;font-size:.84rem;line-height:1.4;opacity:.75}
+.xp-note{margin:14px 0 0;text-align:center;font-size:.78rem;opacity:.65}
+.xp-note a{color:inherit}
+.xp [data-xp-lang]{display:none}
+html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lang="en"]{display:block}</style><!-- xp-css:end -->
+</head>
+<body>
+
+<nav>
+    <div class="c nav-inner">
+        <a href="../" class="nav-logo"><img decoding="async" width="96" height="96" src="../../assets/img/logo-96.webp" alt=""><span>Circuit Trace</span></a>
+        <ul class="nav-links">
+            <li><a href="../">Home</a></li>
+            <li><a href="../features.html">Functies</a></li>
+            <li><a href="../modes.html">Modi</a></li><li><a href="../daily/">Dagpuzzel</a></li>
+            <li><a href="../themes.html">Thema's</a></li>
+            <li><a href="../editor.html">Editor</a></li>
+            <li><a href="../support.html">Support</a></li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="nav-cta">Downloaden →</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mob-menu" id="mobMenu"><a href="../">🏠 Home</a><a href="../features.html">✨ Functies</a><a href="../modes.html">🎮 Modi</a><a href="../daily/">🧩 Dagpuzzel</a><a href="../themes.html">🌈 Thema's &amp; FX</a><a href="../editor.html">🎨 Puzzel-editor</a><a href="../achievements.html">🏆 Prestaties</a><a href="../support.html">💬 Support</a><a href="../contact.html">✉️ Contact</a><a href="./">📝 Blog</a> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">⬇️ Downloaden</a></div>
+
+<nav class="breadcrumbs" aria-label="Kruimelpad"><div class="c"><ol><li><a href="../">Home</a></li><li><a href="./">Blog</a></li><li aria-current="page">Waarom we voor Godot kozen en niet voor Unity</li></ol></div></nav>
+
+<header class="page-header">
+    <div class="c">
+        <span class="badge badge-purple">Logboek van de maker</span>
+        <h1>Waarom we voor Godot kozen en niet voor Unity.</h1>
+        <p>📅 18 oktober 2026 · ⏱ 6 min lezen · ✍️ Grounded Studio</p>
+    </div>
+</header>
+
+<section class="section">
+    <div class="c">
+        <div class="prose">
+            <p style="background:var(--bg-soft);border-left:4px solid var(--cyan);padding:14px 18px;border-radius:10px;"><strong>Update, november 2026:</strong> Circuit Trace heeft nu 700+ puzzels in 7 pakketten van 100 levels, waaronder <a href="../modes/labyrinth.html">Labyrint</a> en de <a href="../modes/3d-cube.html">3D-kubus</a>, verdeeld over <a href="../modes.html">9 spelmodi</a>. Dit artikel is geschreven toen het er 500 waren.</p>
+
+            <p>Elke keer dat ik een andere ontwikkelaar vertel dat Circuit Trace in Godot is gemaakt, komt dezelfde vraag. "Maar <em>waarom</em>?" Alsof er een horrorverhaal over Unity achter moet zitten. Dat is niet zo. Het eerlijke antwoord is saaier, en volgens mij nuttiger.</p>
+
+            <h2>De licentierel van 2023 telde minder mee dan je denkt</h2>
+
+            <p>Je zou beginnen bij het gedoe rond de Unity Runtime Fee, eind 2023, maar dat is eigenlijk het minst interessante deel van de keuze. Ja, elke kleine maker die ik ken schrok ervan. Ja, Unity heeft veel teruggedraaid. Maar toen hadden genoeg van ons al bij de uitgang gekeken en daar iets gevonden dat de moeite waard was.</p>
+
+            <p>Wat die rel vooral deed, was mij toestemming geven om alternatieven serieus te <em>bekijken</em>. Voor 2023 had ik zonder nadenken aangenomen: "serieuze mobiele game = Unity". Na 2023 bouwde ik twee weken lang hetzelfde prototype in allebei en liet ik het resultaat beslissen.</p>
+
+            <h2>Prototype 1: een flow puzzel in Unity</h2>
+
+            <p>Drie dagen om te installeren, een project te openen en een bord te maken waarop je kunt slepen. Prima. Het invoersysteem kan veel. Er is overal gereedschap voor. En er zijn 90 lessen over elk onderwerp, dus je zit nooit echt vast.</p>
+
+            <p>Wat me stoorde, van erg naar minder erg:</p>
+
+            <ul>
+                <li><strong>De installatie was 7 GB.</strong> Met de Android-tools erbij nog eens 4 GB. En dan de Hub zelf. Bij elke keer opslaan hoorde ik de ventilator van mijn laptop.</li>
+                <li><strong>Het scènebestand is binair.</strong> Je kunt in git niet zien wat er in een scène veranderde. Voor één ontwikkelaar is dat lastig, voor een team kost het echt tijd.</li>
+                <li><strong>C# is fijn, maar er hoort veel bij.</strong> Visual Studio, een pakketbeheerder, serialisatie-attributen, scriptable objects, assembly definitions. Voor een puzzelspel is dat veel bedrading.</li>
+                <li><strong>Het lege project was al 32 MB.</strong> Voor een spel waarvan alle spellogica uiteindelijk nog geen 2 MB aan GDScript is, voelde dat niet goed.</li>
+            </ul>
+
+            <h2>Prototype 2: hetzelfde in Godot</h2>
+
+            <p>De editor gedownload. 95 MB. Eén los programma. Geopend. En in een lange middag hetzelfde bord met slepen gemaakt.</p>
+
+            <p>Drie dingen vielen op hun plek:</p>
+
+            <ul>
+                <li><strong>Alles is een scène.</strong> Een bord is een scène. Een knop is een scène. Het hele hoofdmenu is een scène die naar andere scènes verwijst. Een spel als scènes in scènes past bij hoe ik over schermen denk, en daar zat het meeste werk in.</li>
+                <li><strong>GDScript lijkt op Python.</strong> Niet beter dan C#, wel lichter. Je hoeft niets te bouwen. Aanpassen, F5, en je ziet het. Voor schaven aan kleine puzzelregels is dat verrassend snel.</li>
+                <li><strong>Scènebestanden zijn tekst.</strong> Een `.tscn`-bestand is gewone tekst die je kunt vergelijken en samenvoegen. In een pull request zie ik precies wat iemand aan een scène veranderde. Voor mij, die later mijn eigen werk terugleest, telt dat zwaarder dan ik dacht.</li>
+            </ul>
+
+            <h2>Wat Unity nog steeds beter doet</h2>
+
+            <p>Ik wil niet doen alsof Godot al Unity is. Dat is het niet, en deze verschillen zijn echt:</p>
+
+            <ul>
+                <li><strong>Gereedschap voor 3D.</strong> Voor een racespel of shooter zou ik waarschijnlijk nog steeds Unity kiezen. De 3D van Godot gaat hard vooruit, maar het aanbod aan 3D-modellen, werkwijzen en plug-ins van anderen komt nog niet in de buurt.</li>
+                <li><strong>Diepte van de documentatie.</strong> De documentatie van Unity behandelt uitzonderingen waarvan ik niet wist dat ze bestonden. Die van Godot is goed, die van Unity is geweldig.</li>
+                <li><strong>Mensen aannemen.</strong> Als Grounded Studio ooit groter wordt dan "ik", zijn er 10 Unity-ontwikkelaars voor elke Godot-ontwikkelaar. In je eentje maakt dat niets uit, voor een team van vijf wel.</li>
+                <li><strong>Een grote winkel met onderdelen.</strong> Snel een dialoogsysteem of een bundel shaders nodig? In de Unity Asset Store vind je er 50. De AssetLib van Godot is kleiner en de kwaliteit wisselt.</li>
+            </ul>
+
+            <h2>Wat bij Circuit Trace de doorslag gaf</h2>
+
+            <p>Drie dingen maakten Godot de logische keuze voor <em>dit</em> project:</p>
+
+            <p><strong>1. Het spel bestaat vooral uit schermen.</strong> Circuit Trace is een puzzel op een aanraakscherm, met menu's, kaarten, badges, thema's en een puzzel-editor. Platte borden en vectorbeelden. Het systeem van Godot voor schermen past daar precies bij. De uGUI van Unity kan veel, maar het voelt alsof je met een 3D-engine vecht om een plat scherm te tekenen.</p>
+
+            <p><strong>2. De download moest klein blijven.</strong> Spelers met een goedkope Android-telefoon downloaden geen puzzelspel van 60 MB als dat niet hoeft. Onze AAB zit rond de 62 MB, met 5 modi, 500+ handgemaakte puzzels en alle beelden. Dezelfde versie in Unity zou zonder optimaliseren vrijwel zeker groter zijn, en dat optimaliseren kost je een weekend.</p>
+
+            <p><strong>3. De licentie is gewoon MIT.</strong> Geen kosten per installatie, geen runtime fee, geen kleine lettertjes met "dit kan later veranderen". Ik hoef het verdienmodel van Godot niet in de gaten te houden, want er is er geen dat mij raakt. Als je in je eentje een spel van €0 maakt, met optioneel €3.99 om advertenties weg te halen, is die rust elke maand meer waard.</p>
+
+            <h2>Moet <em>jij</em> Godot gebruiken?</h2>
+
+            <p>Eerlijk antwoord: probeer ze allebei een weekend met je eigen idee. Welke engine past, hangt af van wat je maakt, niet van wat het internet roept.</p>
+
+            <ul>
+                <li><strong>Maak je een 2D-puzzel, platformer, roguelike of een mobiel spel met veel schermen?</strong> Probeer eerst Godot. Dat past.</li>
+                <li><strong>Maak je een 3D-shooter, rijsimulator of iets met veel zware modellen?</strong> Begin met Unity (of Unreal). Godot kan het ook, maar je loopt tegen meer ruwe randjes aan.</li>
+                <li><strong>Neem je mensen aan voor een studio?</strong> Kies de engine die ze in jouw regio kennen. In het grootste deel van Europa is dat nog steeds Unity.</li>
+                <li><strong>Bang voor het verdienmodel van Unity op de lange termijn?</strong> Godot is MIT. Dat is geen functie, dat is een zorg minder.</li>
+            </ul>
+
+            <h2>Drie jaar verder</h2>
+
+            <p>Circuit Trace is mijn eerste uitgebrachte spel in Godot. De volgende drie projecten van Grounded Studio zijn dat ook. Niet uit principe, want ik vind Unity prima. Maar voor het soort spellen dat ik in mijn eentje wil maken, klein, snel en rustig, blijft Godot winnen.</p>
+
+            <p>Twijfel je? Download de editor van 95 MB en bouw een weekend lang aan je eigen idee. De engine vertelt je de rest.</p>
+
+            <hr>
+
+            <p>Circuit Trace is gemaakt in Godot 4.7 en je vindt het op <a href="https://circuittrace.app">circuittrace.app</a>. De engine zelf staat op <a href="https://godotengine.org" target="_blank" rel="noopener">godotengine.org</a>.</p>
+
+        </div>
+    </div>
+</section>
+
+<!-- xp:start --><section class="xp" aria-label="Try our other apps"><div class="xp-in"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pawn race with cards. Free on Google Play.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></section><!-- xp:end -->
+<footer>
+    <div class="c">
+        <div class="foot-grid">
+            <div class="foot-brand"><img decoding="async" width="96" height="96" src="../../assets/img/logo-96.webp" alt="Circuit Trace-logo"><p class="foot-name">Circuit Trace</p><p>Minimalistisch flow-puzzelspel van Grounded Studio.</p></div>
+            <div class="foot-col"><p class="foot-h">Product</p><ul><li><a href="../features.html">Functies</a></li><li><a href="../modes.html">Spelmodi</a></li><li><a href="../themes.html">Thema's &amp; FX</a></li><li><a href="../editor.html">Puzzel-editor</a></li><li><a href="../achievements.html">Prestaties</a></li><li><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">Downloaden</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Info</p><ul><li><a href="../support.html">Support &amp; FAQ</a></li><li><a href="../press.html">Perskit</a></li><li><a href="./">Blog</a></li><li><a href="https://grounded-studio.app" target="_blank">Grounded Studio</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Juridisch</p><ul><li><a href="../privacy.html">Privacybeleid</a></li><li><a href="../terms.html">Gebruiksvoorwaarden</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+        </div>
+        <div class="foot-bottom"><div>© 2026 Grounded Studio · <a href="../../blog/godot-over-unity.html" class="lang-switch" hreflang="en" lang="en">English</a></div><div class="foot-socials"><a href="https://tiktok.com/@circuit_trace" target="_blank">🎵</a><a href="https://instagram.com/circuittracegame" target="_blank">📸</a><a href="https://facebook.com/profile.php?id=61594812523243" target="_blank">📘</a><a href="https://www.youtube.com/@CircuitTraceGame" target="_blank" aria-label="YouTube">▶️</a><a href="https://linktr.ee/grounded_studio" target="_blank" rel="noopener" aria-label="Alle links" title="Alle links">🔗</a></div></div>
+    </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=20261026b" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6dda600516274b5c81183e09a94936a2"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/assets/js/xmas.js?v=20261228" data-flake="#8fb3e0" defer></script>
+</body>
+</html>

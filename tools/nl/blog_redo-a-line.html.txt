@@ -1,0 +1,34 @@
+0 Eén lijn overdoen
+1 Nieuw
+2 Eén lijn overdoen zonder alles ongedaan te maken.
+3 📅 26 november 2026 · ⏱ 4 min lezen · ✍️ Grounded Studio
+4 Iedereen die flow puzzels speelt, kent dit moment. Er staan vijf lijnen, het bord is bijna vol, en dan zie je het: lijn twee loopt verkeerd. Tot nu toe moest je dan drie, vier, vijf keer op ongedaan maken drukken en raakte je onderweg de goede lijnen kwijt. Vanaf versie 2.0.1 doe je in Circuit Trace alleen de lijn over die fout is.
+5 <strong>Platte borden</strong>Sleep vanaf een stip
+6 <strong>3D-kubus</strong>Houd de stip vast
+7 Op een plat bord: sleep vanaf een stip
+8 Zet je vinger op een van de twee stippen van de lijn en begin te slepen. Zodra je vinger de stip verlaat, verdwijnt de oude lijn en teken je de nieuwe. Je andere lijnen blijven precies zoals ze zijn.
+9 <strong>Een tik doet niets.</strong> Raak je een stip aan zonder te bewegen, dan blijft de lijn staan en telt het niet als zet.
+10 <strong>Het is één zet.</strong> Overdoen telt als één zet op de teller.
+11 <strong>Met ongedaan maken krijg je hem terug.</strong> Toch liever de oude lijn? Ongedaan maken zet hem terug.
+12 Op de 3D-kubus: houd de stip vast
+13 Op de kubus draai je door te vegen, dus slepen vanaf een stip zou daarmee botsen. Daarom werkt het op de kubus anders:
+14 <strong>Tikken of vegen</strong> op een stip draait de kubus, net als overal.
+15 <strong>Houd de stip stil vast</strong> en er loopt een ring in de kleur van de lijn omheen vol. Is de ring rond, dan vraagt het spel: <em>Deze lijn opnieuw?</em>
+16 Tik op <strong>OPNIEUW</strong> en alleen die lijn gaat weg. Teken hem opnieuw wanneer je wilt.
+17 Nieuw met de kubus? In <a href="cube-3d-puzzle.html">Zo werkt de 3D-kubus</a> lees je hoe je draait en over de rand gaat.
+18 <strong>Tip:</strong> het spel herinnert je er één keer aan. Druk drie keer achter elkaar op ongedaan maken en een korte tip wijst je op de stip. Je hoeft dit dus niet te onthouden.
+19 Overdoen of ongedaan maken: wat kies je?
+20 <strong>Doe een lijn over</strong> als één lijn fout is en de rest klopt. Op grotere borden komt dat het vaakst voor: je tekende een kleur vroeg, en drie lijnen later blijkt hij een hoek te blokkeren.
+21 <strong>Maak ongedaan</strong> als je laatste paar zetten bij elkaar hoorden, of als je terug wilt naar een moment dat je je herinnert. Ongedaan maken gaat terug in de tijd, overdoen herstelt één kleur.
+22 <strong>Begin opnieuw</strong> als het hele plan niet klopte. Soms gaat een frisse blik op een leeg bord sneller dan repareren. Meer over de hulpknoppen lees je in <a href="undo-reset-hints.html">ongedaan maken, opnieuw en hints uitgelegd</a>.
+23 Kost het iets?
+24 Een lijn overdoen kost geen beurt ongedaan maken. In latere sectoren, waar je die maar beperkt hebt, is het dus de goedkoopste manier om één kleur te herstellen. Wel goed om te weten: bij doelen waar je moet oplossen <em>zonder ongedaan maken</em>, telt overdoen ook als hulp. Eerlijk is eerlijk.
+25 In Time Trial
+26 In <a href="time-trial-tips.html">Time Trial</a> kon je een lijn al meteen opnieuw tekenen, en dat blijft zo. Ongedaan maken bestaat daar niet, dus opnieuw tekenen is de enige manier om een lijn te herstellen, en het gaat direct.
+27 <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Speel Circuit Trace gratis op Google Play: 700+ flow puzzels, en nu kun je één lijn overdoen.</a>
+28 Hoe doe ik één lijn over in Circuit Trace?
+29 Sleep vanaf een van de stippen van de lijn. De oude lijn verdwijnt zodra je vinger de stip verlaat, en je tekent de nieuwe route. Je andere lijnen blijven staan.
+30 Hoe doe ik een lijn over op de 3D-kubus?
+31 Houd een stip van de lijn stil vast tot de ring eromheen vol is, en tik dan op OPNIEUW. Een korte tik of een veeg draait de kubus.
+32 Kost een lijn overdoen een beurt ongedaan maken?
+33 Nee. Het telt als één zet en kost geen beurt. Bij doelen waar je zonder ongedaan maken moet oplossen, telt het wel als hulp.

@@ -1,0 +1,34 @@
+0 Labyrint
+1 Nieuw pakket
+2 Labyrint: 100 levels waarin het bord zelf de puzzel is.
+3 📅 5 november 2026 · ⏱ 5 min lezen · ✍️ Grounded Studio
+4 Een jaar lang was elk bord in Circuit Trace een vierkant. Een 5×5, een 7×7, een 9×9: je zag alles in één oogopslag en de randen zaten altijd waar je ze verwachtte.
+5 <strong>Labyrint</strong> breekt daarmee. Het is een nieuw pakket van 100 levels waarin het bord zelf bij de puzzel hoort. Het is gratis en je vindt het onder <strong>SPELMODI → LABYRINT</strong>.
+6 <strong>10 sectoren</strong>MAZE I tot en met MAZE X
+7 <strong>Borden in vormen</strong>Met gaten waar je omheen moet
+8 <strong>Tot 9×14</strong>De laatste sector
+9 Twee nieuwe dingen op het bord
+10 De regels ken je al: verbind elk paar gelijke stippen, kruis nooit een andere lijn en vul het bord. Labyrint voegt twee dingen toe.
+11 <strong>Gaten.</strong> Sommige vakjes bestaan gewoon niet. Het bord heeft de vorm van een ring, een toren, een kasteel of een vesting, vaak met een gat precies in het midden. Je lijnen moeten eromheen.
+12 <strong>Muren.</strong> Een dunne lichtgevende streep tussen twee vakjes. Ze liggen naast elkaar, maar geen lijn kan van het ene naar het andere. Een muur maakt van twee buren vreemden.
+13 Dat klinkt klein, maar het verandert alles. Flow puzzels draaien om welke vakjes elkaar kunnen bereiken. Haal één verbinding weg en een kleur die drie kanten op kon, kan er opeens nog maar één op.
+14 Van 5×5 tot 9×14
+15 Het pakket begint rustig en eindigt groot. Elke sector wordt iets groter en iets moeilijker:
+16 <strong>MAZE I–II</strong><span>Borden van 5×5 en 6×6, je eerste muren en gangen</span>
+17 <strong>MAZE III–VI</strong><span>Borden in vormen, ringen, lange gangen en doodlopende wegen</span>
+18 <strong>MAZE VII–X</strong><span>Torens, diepe doolhoven en vestingen van 9×14</span>
+19 In de eerste vier sectoren win je zodra elk paar verbonden is; vul je ook het hele bord, dan krijg je PERFECT. Vanaf sector 5 moet elk vakje gevuld zijn. Levels gaan één voor één open, dus je weet altijd wat er komt.
+20 Elk level heeft precies één antwoord
+21 Dit was voor ons de belangrijkste regel. Elk level van Labyrint heeft <strong>precies één oplossing</strong>. Dat is belangrijker dan het klinkt: je hoeft nooit te gokken. Zit je vast, dan is er altijd ergens een vakje dat maar één kant op kan. Vind het en de volgende stap gaat open.
+22 Dat kan dankzij de muren. Overal waar een bord op twee manieren kon worden opgelost, sluit een muur de kortere weg af. Zie je een muur, dan is dat dus geen versiering. Zonder die muur zou de puzzel een tweede antwoord hebben.
+23 <strong>💡 Lees eerst de muren.</strong> Kijk voordat je iets tekent waar de muren staan, en vraag je af waarom. Een muur blokkeert meestal de route die het meest voor de hand ligt, en dat vertelt je waar een lijn echt heen moet.
+24 Vijf tips voor je eerste doolhoven
+25 <strong>Begin bij de randen van de gaten.</strong> Een vakje naast een gat heeft minder buren en dus minder keuzes. Minder keuzes betekent makkelijker redeneren.
+26 <strong>Zoek doodlopende wegen.</strong> Een vakje met maar één open buur moet wel het eind van een lijn zijn. Dat is vaak je eerste zet.
+27 <strong>Smalle doorgangen bepalen veel.</strong> Is een stuk bord maar één vakje breed, dan kan er maar één kleur door. Zoek uit welke, en twee andere kleuren vallen af.
+28 <strong>Tel de vakjes.</strong> Moet elk vakje gevuld zijn, dan heeft elke hoek van het doolhof een lijn nodig. Is een stuk afgesloten door muren, dan moet een van de kleuren in de buurt erin en er weer uit.
+29 <strong>Wees niet bang voor de grote.</strong> Een bord van 9×14 ziet er eng uit, maar de gaten verdelen het in kleinere kamers. Los het kamer voor kamer op.
+30 Waarom we het maakten
+31 Na 500 levels op vierkante borden wilden we iets dat anders aanvoelt, niet alleen moeilijker. Borden in vormen doen dat. Zodra de rand geen rechte lijn meer is, kijk je op een nieuwe manier naar de puzzel.
+32 Labyrint is ook het eerste pakket dat helemaal is gebouwd met de nieuwe solver uit <a href="smarter-puzzles.html">Waarom onze puzzels moeilijker werden</a>. Van elk level is gemeten hoeveel denkwerk het kost, dus het wordt echt moeilijker van MAZE I naar MAZE X.
+33 Bekijk alle manieren om te spelen op de pagina <a href="../modes.html">Spelmodi</a>, of <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">werk Circuit Trace bij</a> en open SPELMODI → LABYRINT.

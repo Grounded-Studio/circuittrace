@@ -1,0 +1,55 @@
+1 Support &amp; FAQ
+3 Waar kunnen we mee helpen?
+4 Veelgestelde vragen, oplossingen en direct contact. We lezen elke mail.
+5 Mail ons
+6 Rechtstreeks naar de maker. Meestal antwoord binnen 24 tot 48 uur.
+7 Een fout gevonden? Vermeld je toestel, je Android-versie en wat je deed toen het misging.
+8 Fout melden →
+9 Idee voor het spel
+10 Een idee voor een nieuwe modus, spelregel of verbetering? Laat het ons weten.
+11 Stuur je idee →
+13 Snel antwoord op veelgestelde vragen.
+14 Is Circuit Trace gratis? [+]
+15 Ja. Gratis op Google Play: alle 700+ puzzels in 9 modi, de puzzel-editor en alle functies. Optioneel zijn Cube Pro (50 extra moeilijke kubuspuzzels, €2.49), hint-pakketten en thema's en FX voor het uiterlijk. Advertenties verschijnen alleen tussen campagnelevels, nooit tijdens het spelen. Met een eenmalige aankoop van €3.99 zijn ze voorgoed weg.
+16 Werkt het offline? [+]
+17 Ja, volledig. Alle 700+ puzzels, 9 modi en de puzzel-editor werken offline. Internet is alleen nodig voor vrienden en duels, Google Play Games (als je dat aanzet), anonieme spelstatistieken en advertenties (tenzij je die hebt weggekocht).
+18 Hoe voeg ik vrienden toe en daag ik ze uit? [+]
+19 Open Vrienden in het hoofdmenu en tik op Vriend uitnodigen om je eigen link te sturen. Heeft je vriend het spel, dan is het tikken op de link en op Vriend toevoegen, en jullie zijn verbonden. Zonder het spel toont de linkpagina een knop naar Google Play en je code. Je kunt elkaar ook toevoegen met een code van vijf letters. Daag een vriend uit vanaf het winscherm van de dagpuzzel of na een Time Trial, of met de knop ⚔ naast de naam. In een duel telt alleen je eerste poging; tik op ↻ in het scherm Uitdagingen voor een revanche. <a href="blog/friend-invites-and-duels.html">Meer over vrienden en duels</a>.
+20 Hoe speel ik Stroomduel online met een vriend? [+]
+21 Open Stroomduel en tik op VRIENDEN. Tik op UITNODIGEN naast een vriend die online is en kies een spel. Je vriend krijgt een kaart in het spel en doet met één tik mee. Niet online? Maak een kamer met een code en stuur de zes cijfers. De vriendenlijst werkt vanaf versie 2.4.0. <a href="blog/wire-duel-friends-list.html">Meer over de vriendenlijst →</a>
+22 Ik viel uit een online wedstrijd. Kan ik terug? [+]
+23 Ja, anderhalve minuut lang. Open het spel opnieuw en gebruik de knop in het hoofdmenu of op het scherm van Stroomduel om terug te gaan. <a href="blog/wire-duel-online-multiplayer.html">Meer over online spelen →</a>
+24 Stroomduel vindt de andere telefoon niet. Wat kan ik doen? [+]
+25 Controleer of alle telefoons op dezelfde wifi zitten en dezelfde versie van Circuit Trace hebben. Je kunt ook de vijfcijferige code van de eerste telefoon intypen. Op gastwifi kunnen telefoons elkaar vaak niet zien: zet dan op één telefoon de hotspot aan en verbind de andere daarmee. <a href="blog/wire-duel-wifi-multiplayer.html">Meer over Stroomduel →</a>
+26 Welke Android-versie heb ik nodig? [+]
+27 Android 8.0 (Oreo) of nieuwer. Het spel is klein (ongeveer 65 MB) en loopt ook soepel op oudere toestellen vanaf 2018.
+28 Hoe speel ik alle levels vrij? [+]
+29 In elk levelpakket (de campagne, Classic, Diodes, Portals, Arcade, Labyrint en 3D-kubus) gaan de levels één voor één open als je ze oplost. Eindeloos, de dagpuzzel, de weekpuzzels, Time Trial en Proef Expert zijn meteen open.
+30 Hoe werkt de puzzel-editor? [+]
+31 Open de Creator in het hoofdmenu, tik op "Maak een puzzel", kies een formaat (5×5 tot 8×8), zet gekleurde paren en eventueel diodes neer en tik op CONTROLEER. Klopt hij, tik dan op DELEN voor een korte code zoals <code class="mono">CT-D04B5-2Y9G0-C2EGT-V0000-00000-0000B</code>. Die stuur je naar vrienden via WhatsApp, Discord of een andere berichtenapp.
+32 Hoe ziet een puzzelcode eruit? [+]
+33 Codes beginnen met <code class="mono">CT-</code>, gevolgd door blokjes van 5 tekens met streepjes ertussen. Voorbeeld: <code class="mono">CT-D04B5-2Y9G0-C2EGT-V0000-00000-0000B</code>. In de code zitten het formaat, de plek van de paren, de plek en richting van diodes, en een controle op typefouten. Alles werkt offline, zonder server.
+34 Hoe speel ik een code die ik heb gekregen? [+]
+35 Open de Creator, tik op "Speel gedeelde puzzel", plak of typ de code en tik op Speel. De puzzel staat er meteen. Geen account, geen login: de code is genoeg.
+36 Kan ik advertenties uitzetten? [+]
+37 Ja. Met een eenmalige aankoop van €3.99, voorgoed en zonder abonnement; het zit ook in het Starterspakket van €4.99. Video's met een beloning zijn altijd vrijwillig: jij kiest of je er een bekijkt voor een extra hint. Tijdens het spelen krijg je nooit een advertentie.
+38 Wat is Cube Pro? [+]
+39 Een optioneel extra pakket met 50 van de moeilijkste 3D-kubuspuzzels: kubussen van 4×4 met minder kleuren en langere lijnen. Het kost eenmalig €2.49 en heeft geen advertenties tussen levels. Je vindt het bij SPELMODI, onderaan bij Extra pakketten.
+40 Hoe werken hints en bonus-hints? [+]
+41 Elk level heeft zijn eigen hints. Zijn die op, dan gebruikt het spel eerst je bonus-hints, en pas daarna kun je een video kijken voor nog een hint. Gratis bonus-hints verdien je met je reeks in de dagpuzzel (één na drie dagen achter elkaar, twee extra op elke zevende dag), en in de winkel koop je er 10 (€0.99) of 30 (€1.99).
+42 Wat zit er in het Starterspakket? [+]
+43 Advertenties weg, beide FX-pakketten (Neon Circuit en Hyper Grid) en 15 bonus-hints voor €4.99. Je krijgt het één keer aangeboden na level 20 van de campagne en het blijft drie dagen in de winkel staan.
+44 In welke talen is Circuit Trace? [+]
+45 Zes talen: English, Nederlands, Deutsch, Français, Español, Português. Alle teksten, hints, uitleg en menu's zijn vertaald. Het spel volgt de taal van je toestel, maar je kunt die in het spel wijzigen.
+46 Heb ik een Google-account nodig? [+]
+47 Nee. Je kunt volledig anoniem spelen. Inloggen bij Google Play Games is optioneel en alleen nodig voor prestaties en de wereldwijde ranglijsten (dagpuzzel, Time Trial, Eindeloos).
+48 Hoe meld ik een fout? [+]
+49 Mail naar <a href="mailto:contact@grounded-studio.app">contact@grounded-studio.app</a> met je toestel, je Android-versie, de versie van Circuit Trace (die zie je in de Play Store) en wat je deed toen het misging. Screenshots of een schermopname helpen enorm. We lezen elke mail.
+50 Komt Circuit Trace naar iOS? [+]
+51 Het staat gepland, maar er is nog geen datum. We zijn een kleine eenmansstudio en brengen het eerst op Android uit. Een iOS-versie kost flink wat voorbereiding. Volg ons op <a href="https://tiktok.com/@circuit_trace" target="_blank">TikTok</a> of <a href="https://instagram.com/circuittracegame" target="_blank">Instagram</a> voor nieuws.
+52 Hoe wis ik mijn gegevens? [+]
+53 De meeste spelgegevens staan alleen op je toestel: wis de opslag van de app of verwijder de app om ze weg te halen. Voor gegevens van vrienden en duels en voor spelstatistieken volg je de stappen op onze <a href="https://grounded-studio.app/delete-data-circuittrace.html">pagina over gegevens wissen</a>, of mail je naar <a href="mailto:contact@grounded-studio.app">contact@grounded-studio.app</a>. Meer staat in ons <a href="privacy.html">privacybeleid</a>.
+54 Wie maakt Circuit Trace? [+]
+55 Grounded Studio, een onafhankelijke eenmansstudio in Nederland. We maken ook <a href="https://buildexact.app/nl/" target="_blank">BuildExact</a> (bouwcalculators) en <a href="https://freshgarant.app/nl/" target="_blank">FreshGarant</a> (houdbaarheid van eten). Alles zelf betaald, zonder investeerders of uitgevers.
+56 Staat je vraag er niet bij?
+57 Neem contact op →

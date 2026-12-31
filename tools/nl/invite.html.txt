@@ -1,0 +1,11 @@
+0 🧩 Je bent uitgenodigd!
+1 <span id="inviterName">Iemand</span> wil je vriend worden in <span class="highlight">Circuit Trace</span>
+2 Installeer Circuit Trace om de uitnodiging aan te nemen, samen te spelen en elkaar uit te dagen met puzzels.
+3 Vriendencode
+4 LADEN...
+5 Gratis · Android 8.0+ · 65 MB
+6 Heb je Circuit Trace al?
+7 Open de app → Creator → Vriend toevoegen → plak de vriendencode hierboven.
+8 Wat is Circuit Trace?
+9 Een minimalistisch flow-puzzelspel. 700+ puzzels, 9 modi en een ingebouwde puzzel-editor. Gratis op Google Play.
+10 Meer over het spel →

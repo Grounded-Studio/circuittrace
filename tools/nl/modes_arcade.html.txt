@@ -1,0 +1,26 @@
+0 De gemengde modus
+1 Arcade: alles tegelijk
+2 Sterren, diodes en checkpoints op hetzelfde bord. Arcade voegt ze één voor één toe en gaat daarna los.
+3 Arcade begint met gewone borden en voegt daarna om de paar sectoren iets toe. Sterren komen in sector 2, diodes in sector 3 en checkpoints in sector 5.
+4 Sterren zijn een extraatje: laat een lijn erdoorheen lopen om er een te pakken. Diodes dwingen een lijn te vertrekken in de richting van hun pijl. Checkpoints zijn vakjes waar een lijn langs moet voordat het paar als verbonden telt.
+5 Vanaf sector 5 moet elk vakje gevuld zijn, en vanaf dan blijven alle onderdelen samen op het bord, tot aan de finale van 10×10.
+6 ✓ Borden van 6×6 tot 10×10
+7 ✓ 4 tot 9 kleurparen
+8 ✓ Sterren, diodes en checkpoints samen
+9 Bord
+10 Onderdelen
+11 Opwarmen, zonder extra's
+12 Sterren
+13 Sterren en diodes
+14 Checkpoints erbij, elk vakje moet gevuld
+15 Alle drie samen
+17 Tips voor Arcade
+18 Lees eerst de pijlen. Die geven je meer zekerheid dan al het andere op het bord.
+19 Zie checkpoints als vaste punten op een route en verbind dan de stukken ertussen.
+20 Sterren zijn het plannen waard, maar los eerst het bord op. Bij een level waar elk vakje gevuld moet, kom je er toch vanzelf langs.
+21 Is Arcade moeilijker dan de andere pakketten? [+]
+22 Er staan meer regels op één bord, dus de latere levels vragen meer denkwerk. De eerste sectoren zijn een rustige opwarmer.
+23 Heb ik sterren nodig om een level te halen? [+]
+24 Nee. Sterren zijn een extraatje, je haalt een level ook zonder.
+25 Wat is een checkpoint? [+]
+26 Een vakje waar een lijn langs moet voordat het paar als verbonden telt.

@@ -1,0 +1,25 @@
+0 Proef Expert
+1 Het voorproefje
+2 Proef Expert: spring een rondje vooruit
+3 Benieuwd hoe moeilijk dit spel wordt? Eén tik en je zit op een willekeurig bord uit de laatste twee sectoren van de campagne.
+4 Proef Expert kiest een willekeurig bord uit sector 9 en 10, het moeilijkste deel van de campagne. Zo zie je wat je te wachten staat, lang voordat je er bent. Je krijgt een bord van 9×9 met 8 kleuren. Verbind elk paar en het hele bord is vol.
+5 Alleen het bord komt mee, niet de strenge regels van die sectoren: ongedaan maken, opnieuw beginnen en hints werken allemaal. Je campagne verandert niet, dus je hebt niets te verliezen. Probeer het, loop vast, kom later terug.
+6 Zodra je in sector 9 van de campagne bent, speel je deze borden toch al, en verdwijnt de tegel uit het menu.
+7 ✓ Elke keer een willekeurig moeilijk level
+8 ✓ Uit sector 9 en 10 van de campagne
+9 ✓ Borden van 9×9, 8 kleurparen
+10 ✓ Ongedaan maken, opnieuw en hints mogen
+11 Waar het vandaan komt
+13 Lange routes, krappe hoeken
+15 De moeilijkste borden in het spel
+16 Tips voor Proef Expert
+17 Begin met kleuren waarvan de stippen aan de rand of in een hoek liggen: die kunnen de minste kanten op.
+18 Weet je niet wat een teken betekent? In de Spelgids in het hoofdmenu staat elk onderdeel uitgelegd.
+19 Nu nog te moeilijk? Open de tegel opnieuw voor een ander level, of speel de campagne en kom terug.
+20 Verandert Proef Expert iets aan mijn voortgang? [+]
+21 Nee. Je speelt een kopie van het level, dus je campagne blijft zoals hij was.
+22 Waarom zie ik Proef Expert niet meer? [+]
+23 De tegel verdwijnt zodra je sector 9 van de campagne bereikt, omdat je die levels vanaf dan zelf speelt.
+24 Is het elke keer hetzelfde level? [+]
+25 Nee. Elke keer dat je het opent, kiest het spel een willekeurig level uit die twee sectoren.
+27 Eén tik en je speelt, gratis op Google Play.

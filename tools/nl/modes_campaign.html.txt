@@ -1,0 +1,27 @@
+0 De campagne van Circuit Trace
+1 Tien sectoren, 100 levels en steeds één nieuw idee. Hier leert het spel je alles wat het in huis heeft.
+2 De campagne begint met de gewone regels: verbind elk paar gelijke stippen met een lijn en laat twee lijnen elkaar nooit kruisen. De eerste drie sectoren gebruiken niets anders, zodat je leert hoe je lijnen om elkaar heen plant.
+3 Vanaf sector 4 komen de extra's één voor één. Eerst sterren en checkpoints, dan diodes, en portals in sector 6. Vanaf sector 5 wordt ook de regel strenger: een level is pas gehaald als elk vakje op het bord gevuld is.
+4 Voor elk level krijg je tot drie sterren: één voor alle paren verbinden, twee als je dat in de minste zetten doet en drie als je elk vakje vult.
+5 ✓ Borden van 5×5 tot 9×9
+6 ✓ 3 tot 8 kleurparen
+7 ✓ Sterren, checkpoints, diodes en portals
+8 Wat is er nieuw
+10 De basis
+12 Vollere borden
+14 Routes die in elkaar grijpen
+16 Sterren en checkpoints
+18 Diodes, en elk vakje moet gevuld
+21 Alles samen
+23 Lastigere combinaties
+25 Grotere borden
+27 De finale
+28 Tips voor de campagne
+29 Begin met het paar dat de minste kanten op kan. Stippen in hoeken en langs de rand zijn meestal de beste eerste zet.
+30 Komt er iets nieuws bij, lees dan de korte uitleg boven het level. Daar staat precies wat er verandert.
+31 Zoek vanaf sector 5 naar vakjes waar nog maar één lijn bij kan. Die bepalen het grootste deel van het bord.
+32 Hoeveel levels heeft de campagne? [+]
+33 100 levels, verdeeld over 10 sectoren van 10 levels.
+34 In sector 1 tot en met 4 is het genoeg om alle paren te verbinden; het bord vullen geeft de derde ster. Vanaf sector 5 is een level pas gehaald als elk vakje gevuld is.
+35 Is de campagne gratis? [+]
+36 Ja. Elk level is gratis te spelen. Advertenties komen tussen levels, nooit tijdens het puzzelen, en met een optionele aankoop zijn ze weg.

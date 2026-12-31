@@ -1,0 +1,30 @@
+2 Circuit Trace 2.1.2: elke puzzel vult nu vanzelf het hele bord.
+3 📅 9 december 2026 · ⏱ 4 min lezen · ✍️ Grounded Studio
+4 Dit is een van de grootste updates tot nu toe, en het meeste gebeurt onder de motorkap. We hebben alle 750 levels, de dag- en weekpuzzels en elk automatisch gemaakt bord nagelopen, zodat ze allemaal spelen zoals een flow puzzel hoort te spelen.
+5 Verbind elk paar en het bord is vol
+6 Sommige oudere levels kon je "oplossen" met alle paren verbonden, terwijl er nog een paar vakjes leeg waren. Dan moest je terug om een lijn op te rekken tot het gat dicht was. Dat voelde meer als een klusje dan als een puzzel. In 2.1.2 is elk bord zo gebouwd dat de ene juiste manier om alle paren te verbinden ook elk vakje vult. Vind je de route, dan licht het hele circuit in één keer op.
+7 Dat geldt ook voor de <a href="../daily/">dagpuzzel</a>, de weekpuzzels, Eindeloos en Time Trial. Nieuwe dag- en weekpuzzels vanaf 14 december komen uit de nieuwe generator.
+8 <strong>Je voortgang is veilig.</strong> Herstelde levels, sterren en je dagreeks blijven staan. We hebben alleen een record in zetten gewist als dat op een veranderd bord niet meer mogelijk is.
+9 Een eerlijkere regel voor 3 sterren
+10 Drie sterren betekenen nu dat je het echt netjes hebt opgelost: <strong>elke kleur in één keer getekend, zonder ongedaan maken en zonder hint</strong>. Zo wordt PERFECT iets om voor te gaan, en geen kwestie van geluk. Ook de sterren op het winscherm zijn vernieuwd, dus een level met 3 sterren ziet er nu ook zo uit.
+11 12 nieuwe prestaties
+12 Speel een heel levelpakket uit (Classic, Diodes, Portals, Arcade, Labyrint of de 3D-kubus), haal 10 levels van Cube Pro, houd een dagreeks van 7 of 30 dagen vol, kom tot 25 in Eindeloos, win duels met vrienden of deel een puzzel die je zelf hebt gemaakt. Je ziet ze in je profiel en in Google Play Games.
+13 Nieuwe geluiden: Klassiek, Neon en Zen
+14 Alle drie de geluidsstijlen zijn opnieuw opgenomen. Neon, de standaard, kreeg een korter en helderder geluid als je verbindt, en nieuwe tikjes in het menu. Zen is helemaal nieuw en zachter, gemaakt voor rustige avonden. Je wisselt ertussen in Instellingen, bij <strong>Geluidsstijl</strong>.
+15 Proef Expert is nu echt expert
+16 <a href="../modes/expert.html">Proef Expert</a> gaf je vroeger een level uit het midden van de campagne. Nu kiest het een willekeurig <strong>bord van 9×9 met 8 kleuren</strong> uit de laatste twee sectoren, de moeilijkste levels van het spel. Ongedaan maken, opnieuw en hints werken nog steeds. Het is dus moeilijk door de puzzel, niet door extra regels.
+17 Kleine dingen die je zult merken
+18 <strong>Al je levels in één tik:</strong> tik op de kaart met je voortgang in het hoofdmenu en je ziet het overzicht van alle levels.
+19 <strong>Puzzels delen met een link:</strong> puzzels uit de <a href="../editor.html">editor</a> deel je als een gewone link die het spel opent.
+20 <strong>Een opgeruimde shop</strong>, en je zet je <a href="../themes.html">effecten</a> aan of uit vanuit je profiel.
+21 Beter worden op de nieuwe borden? Begin met <a href="how-to-solve-flow-puzzles.html">flow puzzels oplossen</a> en ga daarna verder met de <a href="advanced-flow-puzzle-strategy.html">strategie voor gevorderden</a>.
+22 <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Circuit Trace gratis bijwerken of downloaden op Google Play.</a>
+23 Veelgestelde vragen
+24 Raak ik mijn voortgang kwijt met 2.1.2?
+25 Nee. Je herstelde levels, sterren en dagreeks blijven. Alleen een record dat op een veranderd bord niet meer mogelijk is, wordt gewist.
+26 Hoe haal ik nu 3 sterren?
+27 Teken elke kleur in één keer, zonder ongedaan maken en zonder hint. Dan is het level PERFECT.
+28 Waar verander ik de geluidsstijl?
+29 Open Instellingen en kies Klassiek, Neon of Zen bij Geluidsstijl. Neon is de standaard voor nieuwe spelers.
+30 Wat zit er nu in Proef Expert?
+31 Een willekeurig bord van 9x9 met 8 kleuren uit de laatste twee sectoren van de campagne. Ongedaan maken, opnieuw en hints werken allemaal, en je voortgang in de campagne verandert niet.

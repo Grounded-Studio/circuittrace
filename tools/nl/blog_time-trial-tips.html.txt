@@ -1,0 +1,42 @@
+0 Tips voor Time Trial
+1 Gids
+2 Time Trial: 7 tips om meer puzzels op te lossen in 60 seconden.
+3 📅 26 november 2026 · ⏱ 5 min lezen · ✍️ Grounded Studio
+4 Time Trial is de snelle modus van Circuit Trace: één klok, een stroom puzzels en één getal aan het eind. Het speelt heel anders dan de levelpakketten. Zo werkt het, en dit helpt echt als je een betere score wilt.
+5 <strong>Time Trial</strong>Klok, score en combo
+6 <strong>Snel herstellen</strong>Teken opnieuw vanaf een stip
+7 De regels
+8 Je begint met <strong>60 seconden</strong>.
+9 Elke opgeloste puzzel geeft <strong>5 seconden</strong> extra, tot maximaal 60 op de klok.
+10 De volgende puzzel komt meteen. Je score is het aantal puzzels dat je oplost.
+11 Een puzzel telt als opgelost zodra <strong>elk paar verbonden</strong> is. Je hoeft het bord niet te vullen.
+12 Je kunt niets ongedaan maken en er zijn geen hints. Een lijn teken je wel meteen opnieuw vanaf een van zijn stippen.
+13 Zo lopen de puzzels op
+14 <strong>Puzzel 1–6</strong><span>4×4, eerst 2 en dan 3 kleuren</span>
+15 <strong>Puzzel 7–15</strong><span>5×5, eerst 3 en dan 4 kleuren</span>
+16 <strong>Vanaf puzzel 16</strong><span>6×6, 4 kleuren</span>
+17 Elke puzzel is nieuw gemaakt, dus je speelt nooit twee keer hetzelfde. De eerste zijn in een paar seconden klaar. Op de borden van 6×6 win of verlies je.
+18 Zeven tips voor een betere score
+19 1. Vergeet het vullen
+20 In de levelpakketten ben je gewend elk vakje te vullen. In Time Trial is dat zonde van de tijd. Verbind elk paar met de kortste route die geen andere kleur blokkeert, en ga door.
+21 2. Eerst kijken, dan tekenen
+22 Een seconde kijken kost minder dan een verkeerde lijn. Zoek het paar dat vlak bij elkaar ligt of in een hoek vastzit, en teken dat eerst.
+23 3. Korte paren eerst, lange als laatste
+24 Korte verbindingen zitten bijna nooit in de weg. Staan die, dan blijft er voor het lange paar meestal maar één logische route over.
+25 4. Houd de combo vast
+26 Los je een puzzel op binnen 8 seconden na de vorige, dan gaat de comboteller omhoog. Het geeft geen punten, maar je ziet eraan dat je in je ritme zit. Valt hij terug, dan zijn de borden moeilijker geworden: doe even rustig aan en kijk.
+27 5. Herstel een lijn, vecht er niet mee
+28 Blokkeert een lijn het laatste paar? Sleep vanaf een van de stippen en teken hem opnieuw. Dat gaat sneller dan de laatste kleur eromheen proberen te wringen.
+29 6. Spaar vroeg tijd
+30 Met de eerste puzzels van 4×4 bouw je een voorraad op. Elke oplossing geeft 5 seconden, maar de klok komt nooit boven de 60. Ben je in het begin snel, dan kom je met een volle klok bij de borden van 6×6.
+31 7. Warm eerst op
+32 Een paar puzzels in <a href="../modes/endless.html">Eindeloos</a> op Ontspannen of Uitdagend laten je ogen wennen voordat je de klok start.
+33 <strong>Je records:</strong> op het startscherm staan je record aller tijden en je beste score van vandaag. Ingelogd bij Google Play Games? Dan komt je score ook op de ranglijst van Time Trial. En je kunt vrienden een duel sturen.
+34 Meer weten over de technieken achter snel oplossen? In <a href="how-to-solve-flow-puzzles.html">Flow puzzels oplossen</a> lees je over randen, verplichte zetten en doodlopende wegen.
+35 <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Speel Circuit Trace gratis op Google Play en zet je eerste record in Time Trial.</a>
+36 Hoe werkt Time Trial?
+37 Je begint met 60 seconden. Elke opgeloste puzzel geeft 5 seconden extra, tot maximaal 60, en de volgende puzzel komt meteen. Je score is het aantal puzzels dat je oplost voordat de klok op nul staat.
+38 Moet ik in Time Trial elk vakje vullen?
+39 Nee. In Time Trial is een puzzel opgelost zodra elk paar verbonden is. Lege vakjes mogen.
+40 Kan ik in Time Trial iets ongedaan maken?
+41 Nee. Je kunt een lijn wel meteen opnieuw tekenen door vanaf een van zijn stippen te slepen.

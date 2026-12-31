@@ -1,0 +1,20 @@
+0 De modus met één richting
+1 Diodes: lijnen met een richting
+2 Vakjes met een pijl maken van een flow puzzel een kwestie van richting. Waar je binnenkomt kies je zelf, waar je eruit gaat niet.
+3 Een diode is een vakje met een pijl erop. Een lijn mag er van elke kant in, maar moet eruit in de richting van de pijl.
+4 Die ene regel verandert hoe je een bord leest. Een pijl naast een rand, of een pijl die naar een andere kleur wijst, vertelt je al veel voordat je iets tekent. In de eerste sectoren staan er maar een paar per level, in de laatste ongeveer zes.
+5 Vanaf sector 5 moet elk vakje gevuld zijn, dus je kunt een pijl niet zomaar overslaan.
+6 ✓ Pijlen in één richting op elk bord
+7 Doel
+8 Verbind alle paren
+10 Vul elk vakje
+13 Tips voor Diodes
+14 Kijk eerst waar elke pijl naartoe wijst. Het vakje erachter hoort bijna zeker bij die lijn.
+15 Onthoud dat een lijn van elke kant een diode in mag. Alleen de uitgang ligt vast.
+16 Een pijl die naar een stip wijst, betekent vaak dat die kleur erdoorheen gaat, vlak voor het einde van de lijn.
+17 Wat doet een diode? [+]
+18 Het is een vakje met eenrichtingsverkeer. Een lijn mag er van elke kant in, maar moet eruit in de richting van de pijl.
+19 Hoeveel pijlen heeft een level? [+]
+20 Een of twee in de eerste sector, en ongeveer zes op de borden van 10×10 aan het eind.
+21 Moet ik eerst de campagne spelen? [+]
+22 Nee. Diodes begint rustig met een paar pijlen op 6×6, dus je kunt er zo in stappen.

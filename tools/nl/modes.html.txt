@@ -1,0 +1,89 @@
+0 <a href="modes.html" class="active">Modi</a>
+1 Spelmodi: negen manieren om flow puzzels te spelen.
+2 <a href="video.html">▶ Bekijk de trailer: elke modus in 2:37</a>
+3 Elke modus draait om hetzelfde idee, verbind elk paar, maar maakt er iets heel anders van.
+4 De hoofdcampagne
+5 Het hart van het spel. 100 levels in 10 sectoren, met in elke sector iets nieuws en een stapje moeilijker.
+6 <a href="modes/campaign.html" style="font-weight:600;">Volledige uitleg van de campagne →</a>
+7 <strong>Sector 1-3:</strong> gewone flow puzzels, je leert de basis
+8 <strong>Sector 4:</strong> sterren (extra doelen) en checkpoints
+9 <strong>Sector 5:</strong> diodes in één richting, en elk vakje moet gevuld zijn
+11 <strong>Sector 7-10:</strong> alles door elkaar op grotere borden
+12 💡 Nieuwe onderdelen komen er stap voor stap bij. Nooit te veel tegelijk.
+13 De rustige modus
+14 Pure flow puzzels. Geen extra regels, geen verrassingen. Alleen jij en gekleurde paren die je verbindt.
+15 <a href="modes/classic.html" style="font-weight:600;">Volledige uitleg van Classic →</a>
+17 ✓ Geen extra regels
+18 ✓ Fijn om mee tot rust te komen voor het slapen
+19 ✓ Goed begin als flow puzzels nieuw voor je zijn
+20 De logische modus
+22 Pijlen in één richting maken het een denkpuzzel. Elke diode dwingt je lijn een kant op. Eerst denken, dan tekenen.
+23 <a href="modes/diodes.html" style="font-weight:600;">Volledige uitleg van Diodes →</a>
+25 ✓ Diodes bepalen de richting van je lijn
+26 ✓ Voor wie graag logisch redeneert
+27 ✓ Moeilijker dan Classic, en des te fijner als het lukt
+28 De ruimtelijke puzzel
+30 Gekoppelde portals teleporteren je lijn over het bord. Alsof je op twee borden tegelijk speelt die met elkaar verbonden zijn.
+31 <a href="modes/portals.html" style="font-weight:600;">Volledige uitleg van Portals →</a>
+33 ✓ Portals verbinden vakjes die ver uit elkaar liggen
+34 ✓ Ruimtelijk inzicht nodig
+35 ✓ Je leert denken in lijnen die springen
+36 De meestermodus
+38 Alles tegelijk: sterren, diodes, checkpoints en elk vakje vullen. 100 puzzels die steeds pittiger worden, voor wie de basis beheerst.
+39 <a href="modes/arcade.html" style="font-weight:600;">Volledige uitleg van Arcade →</a>
+41 ✓ Alle onderdelen gecombineerd
+42 ✓ Wordt steeds moeilijker
+43 ✓ Voor kenners, niet voor beginners
+44 De doolhofmodus
+45 Labyrint ▦
+46 Flow puzzels die geen vierkant meer zijn. De borden hebben de vorm van ringen, torens, kastelen en forten, met gaten waar je omheen moet en lichtgevende muren waar je lijnen niet door kunnen.
+47 <a href="modes/labyrinth.html" style="font-weight:600;">Volledige uitleg van Labyrint →</a>
+48 ✓ 100 levels in 10 sectoren
+49 ✓ Borden in vormen tot 9×14, met gaten erin
+50 ✓ Muren die de weg tussen twee vakjes blokkeren
+51 ✓ Elk level heeft precies één oplossing
+52 Nieuw · zes kanten
+53 3D-kubus ◧
+54 De puzzel zit om een kubus heen. Lijnen lopen over de rand door naar de volgende kant, dus de uitweg van de ene kant ligt vaak op een andere. Veeg om de kubus te draaien, of trek een lijn naar een kant die je niet ziet en de kubus draait mee.
+55 <a href="modes/3d-cube.html" style="font-weight:600;">Volledige uitleg van de 3D-kubus →</a>
+56 ✓ 100 levels in 10 sectoren
+57 ✓ 3×3 en 4×4 vakjes op elke kant
+58 ✓ Geen bordrand om op te leunen, dus elk begin kost denkwerk
+59 ✓ Elk level heeft precies één oplossing
+60 Extra pakket · €2.49
+62 Voor wie de 3D-kubus uit heeft en meer wil. 50 van de moeilijkste kubussen in het spel, met minder kleuren en langere lijnen die helemaal rondom lopen.
+63 <a href="blog/cube-pro.html" style="font-weight:600;">Meer over Cube Pro →</a>
+64 ✓ 50 levels in 5 sectoren
+65 ✓ Kubussen van 4×4 met 8 tot 11 lijnen
+66 ✓ Geen advertenties tussen levels
+67 ✓ Eenmalige aankoop, optioneel
+68 De modus zonder einde
+69 Eindeloos ∞
+70 Nieuwe puzzels die nooit ophouden. Kies uit zeven moeilijkheden, van een rustige 5×5 tot een legendarische 8×8, en los er zoveel op als je wilt.
+71 <a href="modes/endless.html" style="font-weight:600;">Volledige uitleg van Eindeloos →</a>
+72 ✓ Onbeperkt puzzels
+73 ✓ 7 moeilijkheden (5×5 tot 8×8)
+74 ✓ Houdt je reeks bij
+75 ✓ Wissel van moeilijkheid zonder je reeks te verliezen
+76 Het voorproefje
+78 Meteen een willekeurige puzzel uit sector 8 of 9. Proef het einde van de campagne zonder die eerst vrij te spelen. Fijn om je hersens even wakker te schudden.
+79 <a href="modes/expert.html" style="font-weight:600;">Volledige uitleg van Expert →</a>
+80 ✓ Meteen puzzels op topniveau
+81 ✓ Elke tik een andere puzzel
+82 ✓ Verandert niets aan je campagne
+83 ✓ Ideaal voor 2 minuten denkwerk
+84 Dagelijks &amp; samen
+85 Elke dag nieuwe puzzels
+86 Naast de 700+ levels is er altijd iets nieuws, alleen of samen.
+87 Elke dag een nieuwe puzzel van 6×6, voor iedereen ter wereld hetzelfde bord. Vergelijk je tijd met vrienden.
+88 elke dag · 6×6 · voor iedereen gelijk
+89 Zes nieuwe puzzels per week, van maandag tot en met zaterdag, steeds iets moeilijker: van opwarmer tot expert.
+90 6 per week · ma t/m za
+91 Een sprint van 60 seconden. Los zoveel mogelijk puzzels van 5×5 op. Je beste van vandaag en je beste ooit worden bijgehouden.
+92 60 seconden · onbeperkt puzzels
+93 Speel live met 2 tot 4 spelers, online of op dezelfde wifi. Race op hetzelfde bord, val elkaar aan of los als team één groot bord op.
+94 2–4 spelers · <a href="blog/wire-duel-online-multiplayer.html">Uitleg online →</a> · <a href="blog/wire-duel-wifi-multiplayer.html">Uitleg wifi (zonder internet) →</a>
+95 Strijd wereldwijd op snelheid in de dagpuzzel, je score in Time Trial en je reeks in Eindeloos, via Google Play Games.
+96 3 ranglijsten · wereldwijd
+97 Kies je modus. Speel nu.
+98 700+ puzzels in 9 modi. Allemaal gratis op Google Play.

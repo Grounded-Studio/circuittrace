@@ -1,0 +1,19 @@
+0 De teleportmodus
+1 Portals: spring over het bord
+2 Twee gekoppelde ringen, één lijn, en opeens ligt de verste hoek van het bord vlak naast je.
+3 Portals horen altijd per twee bij elkaar. Komt je lijn bij een portal, haal dan je vinger weg en tik op de andere om daar verder te gaan. De lijn springt, en alles ertussen blijft vrij voor andere kleuren.
+4 Elke portal in dit pakket hoort bij de route, hij staat er nooit zomaar. Zit je vast, vraag je dan af welke lijn erdoorheen moet.
+5 Het pakket begint met één paar portals per level, gaat naar twee in sector 4 en naar drie vanaf sector 8. Vanaf sector 5 moet elk vakje gevuld zijn.
+6 ✓ 4 tot 10 kleurparen
+7 ✓ Eén tot drie paar portals per level
+8 Paren portals
+9 Tips voor Portals
+10 Zie een portal als een kortere weg die het bord ook splitst: het stuk dat een lijn overslaat, wordt ruimte voor een andere kleur.
+11 Zoek een kleur waarvan de stippen duidelijk van elkaar zijn afgesneden. Die heeft waarschijnlijk de portal nodig.
+12 Kijk wat er rond de uitgang ligt voordat je springt. Kom je uit in een krappe hoek, dan kan je lijn daarna minder kanten op.
+13 Hoe gebruik ik een portal? [+]
+14 Trek je lijn naar een portal, haal je vinger weg en tik op de gekoppelde portal. De lijn gaat daar verder.
+15 Moet ik elke portal gebruiken? [+]
+16 Elke portal in dit pakket hoort bij de route van een lijn, dus je hebt ze nodig om eruit te komen.
+17 Hoeveel portals kan een level hebben? [+]
+18 Maximaal drie gekoppelde paren, in de laatste sectoren.

@@ -1,0 +1,89 @@
+0 Privacybeleid
+1 Privacybeleid
+2 Laatst bijgewerkt: 30 december 2026
+3 <strong>Kort gezegd</strong>: we verzamelen bijna niets. Geen volgcookies op deze website. In de app: anonieme spelstatistieken (GameAnalytics), plus wat nodig is voor Google Play Games, uitdagingen met vrienden en Stroomduel online (alleen als je die gebruikt) en voor advertenties (als je die niet hebt weggekocht). Je kunt alles op elk moment laten wissen. We verkopen je gegevens nooit.
+4 Wie we zijn
+5 @Circuit Trace is developed by=>Circuit Trace wordt gemaakt door@trade name=>handelsnaam@a sole proprietorship registered in the Netherlands (KvK number=>een eenmanszaak in Nederland (KvK-nummer@Address:=>Adres:@, Netherlands. Contact=>, Nederland. Contact
+6 Gegevens die we in de app verzamelen
+7 Alleen op je toestel (verlaat je toestel nooit)
+8 Voortgang in het spel (opgeloste levels, sterren, reeksen)
+9 Puzzels uit de editor (je bewaarde puzzels in de bibliotheek met 5 plekken)
+10 Instellingen (taal, geluid, animaties)
+11 Statistieken (speeltijd, aantal puzzels)
+12 Deze gegevens staan alleen op je eigen toestel. Wij kunnen er niet bij, tenzij je zelf opslag in de cloud aanzet.
+13 Google Play Games (als je dat aanzet)
+14 Log je met je Google-account in voor Play Games, dan geeft Google ons: je weergavenaam in Play Games, je unieke speler-ID van Play Games en je voortgang in prestaties en ranglijsten. We gebruiken dat alleen om je statistieken te tonen, je voortgang in de cloud te bewaren en je plek op de wereldwijde ranglijsten te laten zien. Je e-mailadres, telefoonnummer en andere gegevens van je Google-account zien we nooit.
+15 Je kunt Circuit Trace volledig anoniem spelen door het inloggen bij Play Games over te slaan.
+16 Advertenties (als die getoond worden)
+17 Circuit Trace toont tussen campagnelevels advertenties via Google AdMob. AdMob kan advertentie-ID's en gebruiksgegevens verzamelen, zoals beschreven in het <a href="https://policies.google.com/privacy" target="_blank">privacybeleid van Google</a>. Je kunt:
+18 Met een eenmalige aankoop (€3.99) alle advertenties voorgoed uitzetten
+19 Gepersonaliseerde advertenties uitzetten via de instellingen van Android → Google → Advertenties
+20 Spelstatistieken (GameAnalytics)
+21 Om te zien welke puzzels te moeilijk of te makkelijk zijn, stuurt Circuit Trace anonieme spelstatistieken naar <a href="https://gameanalytics.com" target="_blank">GameAnalytics</a>. Daarin zit:
+22 Een willekeurig gebruikers-ID dat op je toestel is gemaakt (niet gekoppeld aan je naam, e-mailadres of Google-account)
+23 Gegevens over de sessie (nummer, begintijd, duur)
+24 Je platform, je Android-versie en het versienummer van het spel
+25 Gebeurtenissen in het spel, zoals welk level je haalde en in hoeveel zetten, en wanneer je op Delen tikt
+26 Er gaat geen naam, e-mailadres, contactpersoon, locatie of advertentie-ID mee. Net als elke webdienst ontvangt GameAnalytics je IP-adres als de gegevens binnenkomen, en kan daaruit je land schatten. GameAnalytics verwerkt de gegevens in onze opdracht; zie hun <a href="https://gameanalytics.com/privacy" target="_blank">privacybeleid</a>. Je kunt ons altijd vragen deze gegevens te wissen via <a href="contact.html">onze contactpagina</a>.
+27 Cijfers over aankopen en advertentie-inkomsten
+28 Google Play en Google AdMob delen totaalcijfers over aankopen en advertentie-inkomsten met ons project in Google Analytics voor Firebase, zodat we zien welke aankopen en advertenties werken. Dat gebeurt tussen diensten van Google en bevat geen naam of contactgegevens.
+29 Crashmeldingen
+30 Circuit Trace bevat geen software voor crashmeldingen. Google Play kan anonieme cijfers over crashes en stabiliteit met ons delen (bijvoorbeeld via Android vitals). Gaat er iets mis, dan bereik je ons het snelst via de <a href="contact.html">contactpagina</a>.
+31 Firebase (vrienden, uitdagingen en Community)
+32 De sociale functies (vrienden toevoegen met een link of code, uitdagingen en de Community met puzzels) draaien op Google Firebase (Cloud Firestore, Firebase Authentication en Cloud Messaging). Als de app op Android start, logt hij anoniem in en maakt hij een klein spelersprofiel, zodat vrienden je met je code kunnen vinden. Dit wordt bewaard:
+33 Een anoniem gebruikers-ID van Firebase (willekeurige tekens, vanzelf gemaakt, niet gekoppeld aan je naam, e-mailadres of Google-account)
+34 Een weergavenaam (je naam in het spel, of "PLAYER" als je er nooit een koos)
+35 Een vriendencode van 5 tekens die je kunt delen
+36 Een registratiecode van Firebase Cloud Messaging (voor een melding als een vriend je uitdaagt)
+37 Uitdagingen die je maakt (puzzelcode, tijd, zetten) en je pogingen bij uitdagingen
+38 Je vriendenlijst (koppelingen tussen anonieme ID's)
+39 Je weekscores voor de ranglijst met vrienden: de week, je beste Time Trial van die week en hoeveel dagpuzzels je oploste. Dit staat in je spelersprofiel, is in het spel zichtbaar voor je vrienden en wordt elke week overschreven
+40 <strong>Puzzels die je in de Community publiceert</strong>: de puzzelcode, de naam die je hem geeft, je weergavenaam en de datum. Deze zijn <strong>openbaar</strong>: elke speler kan ze zien in de Community.
+41 Likes en meldingen die je bij communitypuzzels geeft (gekoppeld aan je anonieme ID, zodat elke speler één keer telt), en een anonieme teller per puzzel van hoe vaak hij gespeeld is
+42 Je spelersrang (nummer en sterren) en de titel, profielrand en kaartachtergrond die je koos. Ze staan in je spelersprofiel en zijn in het spel zichtbaar voor je vrienden
+43 <strong>Vergelijking bij de dagpuzzel</strong>: als je de dagpuzzel oplost, telt de app er één op bij een gedeelde, anonieme teller voor die dag en voor jouw tijd (in stappen van 5 seconden), zodat je ziet dat je sneller was dan X% van alle spelers van vandaag. De teller bevat alleen totalen per tijd: hij is niet gekoppeld aan je ID, naam of toestel
+44 Deze gegevens staan op servers van Google Firebase in de regio <strong>europe-west</strong> (volgens de AVG). Google verwerkt ze in onze opdracht volgens de <a href="https://firebase.google.com/terms/data-processing-terms" target="_blank">verwerkingsvoorwaarden van Firebase</a>. Er gaan geen gegevens naar Firebase waarmee je te herkennen bent (echte naam, e-mailadres, telefoonnummer, adres). Zet daarom geen persoonlijke gegevens in de naam van een puzzel of speler.
+45 <strong>Toezicht op de Community</strong>: namen van puzzels en spelers worden gefilterd op beledigende woorden. Elke communitypuzzel heeft een knop MELDEN; een puzzel met meerdere meldingen wordt vanzelf verborgen, en wij bekijken meldingen en verwijderen wat tegen deze regels ingaat. Je kunt ook een maker blokkeren, zodat je diens puzzels niet meer ziet. Je eigen puzzels haal je altijd zelf weg via Community → MIJN.
+46 <strong>Wissen</strong>: mail naar <a href="mailto:contact@grounded-studio.app">contact@grounded-studio.app</a> (of gebruik de <a href="https://grounded-studio.app/delete-data-circuittrace.html">pagina over gegevens wissen</a>) met als onderwerp "Delete my Circuit Trace data". We verwijderen je profiel, vrienden, uitdagingen, pogingen en gepubliceerde puzzels binnen 7 dagen. Als je de app verwijdert, verdwijnt het anonieme ID van je toestel.
+47 Stroomduel (samen spelen op dezelfde wifi)
+48 Bij Stroomduel gaan je spelersnaam, spelersrang en zetten rechtstreeks van jouw toestel naar de andere spelers, via de wifi of hotspot. Om te verbinden zien de toestellen ook elkaars lokale netwerkadres. Niets hiervan gaat naar ons of wordt op een server bewaard.
+49 Stroomduel online (spelen via internet)
+50 Alleen als je ervoor kiest om Stroomduel online te spelen, maakt het spel verbinding met onze eigen spelserver in de Europese Unie. Die doet niets anders dan wedstrijden draaien en laten zien welke vrienden online zijn. De server ontvangt:
+51 Je spelersnaam en spelersrang, die de andere spelers in je wedstrijd zien (dat kunnen onbekenden zijn, dus gebruik niet je echte naam)
+52 Je zetten, de emoji die je aantikt en het spel dat je kiest, die naar de andere spelers in je wedstrijd gaan
+53 Een willekeurig nummer dat de app bij elke start maakt, zodat je terug kunt in een wedstrijd als je verbinding wegvalt. Het zegt niets over jou of je toestel
+54 Je vriendencode en die van je vrienden, pas nadat je de vriendenlijst in Stroomduel hebt geopend. Vanaf dan maakt het spel verbinding zolang het open is, zodat je vrienden zien dat je online bent of speelt en je kunnen uitnodigen, en jij ziet wie van hen online is. Je zet dit uit met de schakelaar in die lijst
+55 Vraag je een andere speler om vrienden te worden of nodig je een vriend uit, dan gaat je vriendencode naar die ene speler
+56 Je IP-adres, zoals bij elke internetverbinding. De andere spelers zien dat nooit
+57 Namen en zetten staan alleen in het geheugen van de server en zijn weg als de wedstrijd voorbij is. Vriendencodes staan er alleen zolang je verbonden bent. Het willekeurige nummer wordt na hooguit 30 dagen gewist, technische serverlogs na 14 dagen en back-ups na 14 dagen. Er is geen chat, en grove namen worden niet getoond. Al het verkeer is versleuteld en we delen deze gegevens met niemand anders.
+58 Gegevens die we op deze website verzamelen
+59 Eigenlijk niets. Deze website:
+60 <strong>Gebruikt geen volgcookies</strong>
+61 <strong>Gebruikt geen Google Analytics</strong>
+62 Telt bezoeken met <strong>Cloudflare Web Analytics</strong>, zonder cookies: bekeken pagina, site waar je vandaan kwam, browser, soort apparaat, land en laadtijd. Geen fingerprinting, geen profiel van jou; we zien alleen totalen
+63 <strong>Heeft geen advertentietrackers</strong>
+64 Loopt via Cloudflare (dat voor de beveiliging standaard servergegevens kan vastleggen: IP-adres, browser, opgevraagde pagina, tijdstip)
+65 Geen accounts. Geen nieuwsbrief. Gewoon pagina's.
+66 <strong>Contactformulier</strong>: gebruik je het formulier op de <a href="contact.html">contactpagina</a>, dan gaan je naam, e-mailadres, onderwerp, eventuele toestelgegevens en bericht via onze eigen server (bij STRATO in Duitsland) rechtstreeks naar onze mailbox. Er zit geen andere formulierdienst tussen. We gebruiken dit alleen om je te antwoorden en wissen het als het gesprek klaar is. Je kunt ons ook gewoon mailen.
+67 Aankopen via Google Play
+68 Betalingen in de app (advertenties weg, Themapakket en de visuele FX-pakketten) lopen volledig via Google Play. Je betaalgegevens zien we nooit. We krijgen alleen een bevestiging dat de aankoop is gedaan.
+69 Gegevens die we nooit verzamelen
+70 Je echte naam
+71 Je e-mailadres (tenzij je contact met ons opneemt)
+72 Je telefoonnummer
+73 Je locatie
+74 Je contactpersonen
+75 Je foto's of bestanden
+76 Wat je buiten Circuit Trace bekijkt
+77 Jouw rechten (AVG / privacy)
+78 Je hebt het recht om:
+79 Je gegevens <strong>in te zien</strong>: mail ons en we sturen je alles wat we hebben (dat is bijna niets)
+80 Je gegevens te laten <strong>wissen</strong>: in de app via Instellingen → Account en gegevens verwijderen. Of mail naar <a href="mailto:contact@grounded-studio.app">contact@grounded-studio.app</a>
+81 Je gegevens <strong>mee te nemen</strong>: mail ons voor een kopie
+82 <strong>Te stoppen</strong> met Play Games, op elk moment, door in de app uit te loggen
+83 <strong>Een klacht in te dienen</strong> bij de Autoriteit Persoonsgegevens als je vindt dat we je rechten hebben geschonden
+84 Privacy van kinderen
+85 Circuit Trace heeft de leeftijdsaanduiding 3+ en is veilig voor kinderen. We verzamelen niet bewust gegevens van kinderen onder de 13. Ben je ouder of voogd en denk je dat je kind ons gegevens heeft gegeven, neem dan contact op, dan wissen we ze meteen.
+86 Wijzigingen in dit beleid
+87 We kunnen dit beleid af en toe bijwerken. Belangrijke wijzigingen melden we in het spel en op deze website. De datum bovenaan hoort altijd bij de huidige versie.
+88 Vragen over privacy? Mail naar <a href="mailto:contact@grounded-studio.app">contact@grounded-studio.app</a>

@@ -1,0 +1,51 @@
+1 Puzzel-editor
+2 Bouw je eigen flow puzzels.
+3 Ontwerpen, controleren, bewaren, delen. Met de puzzel-editor maak je zelf puzzels waar je vrienden op kunnen kraken.
+4 Ontwerp puzzels.<br>Deel ze met iedereen.
+5 De puzzel-editor zit gewoon in Circuit Trace, met alles meteen beschikbaar. Kies een formaat, zet tot 8 kleurparen neer, voeg diodes, portals, sterren en checkpoints toe en geef je puzzel een naam. Deel daarna een korte code of publiceer hem in de Community, zodat elke speler hem kan proberen.
+6 <span class="badge badge-cyan">Borden van 5×5 tot 8×8</span> <span class="badge badge-magenta">Diodes · Portals · Sterren · Checkpoints</span> <span class="badge badge-yellow">Directe controle</span> <span class="badge badge-purple">5 plekken om te bewaren</span> <span class="badge badge-success">Community</span>
+7 Probeer de editor →
+8 In vier stappen een gedeelde puzzel.
+9 Geen account, geen aanmelding. Gewoon ontwerpen en delen.
+10 Kies een formaat
+11 Kies een bord: 5×5 voor snel, 6×6 voor normaal, 7×7 voor lastig of 8×8 als je hersens echt aan het werk moeten.
+12 Zet stippen en onderdelen neer
+13 Tik op een kleur en dan op twee vakjes om een paar te maken, tot 8 paren op een bord van 8×8. Voeg daarna diodes, portals, sterren en checkpoints toe. Alles is vanaf het begin beschikbaar.
+14 Controleer
+15 Tik op CONTROLEER. De editor kijkt meteen of je puzzel een oplossing heeft. Zitten paren elkaar in de weg, dan zegt hij welke.
+16 Deel de code
+17 Tik op DELEN en geef je puzzel een naam. Je krijgt een korte code zoals <code class="mono">CT-D04B5-2Y9G0-C2EGT-V0000-00000-0000B</code> die je via WhatsApp, Discord of sms stuurt, of je publiceert hem met één tik in de Community. Vrienden zonder de app kunnen <a href="puzzle/">je code in de browser spelen</a>.
+18 Waarom makers er blij mee zijn
+19 Puzzels zijn leuker als je ze deelt.
+20 Met de puzzel-editor wordt Circuit Trace iets wat je samen doet.
+21 Daag vrienden uit
+22 Deel je moeilijkste puzzel. "Verbeter mijn tijd maar 👀" en vergelijk daarna wie het snelst was.
+23 Bibliotheek met 5 plekken
+24 Bewaar je puzzels, pas ze aan en deel ze opnieuw. Geef elke plek een naam, zodat je je meesterwerk terugvindt.
+25 Meteen testen
+26 Met TEST speel je je eigen puzzel voordat je hem deelt. Zo weet je dat hij echt leuk is, en niet alleen oplosbaar.
+27 Slimme controle
+28 De editor gebruikt een echte solver om te bevestigen dat je puzzel minstens één oplossing heeft, en vertelt anders precies welke paren botsen.
+29 Codes ontvangen
+30 Plak een gedeelde code en speel wat een vriend heeft gemaakt. De code is gewoon tekst: geen extra app, account of login nodig.
+31 Eindeloos veel mogelijkheden
+32 Meer dan 10^18 mogelijke puzzels. Je raakt nooit door je ideeën heen.
+34 Publiceer hem.<br>Zie hoe anderen hem spelen.
+35 Eén tik op PUBLICEER IN COMMUNITY en je puzzel staat klaar voor elke speler. Blader door wat anderen bouwden, filter op formaat en geef een like aan de puzzels die je te pakken hadden.
+36 ✓ <strong>NIEUW, TOP en MIJN</strong>: nieuwe puzzels, de meeste likes en je eigen werk
+37 ✓ <strong>Likes en aantal keer gespeeld</strong> bij elke puzzel die je publiceert
+38 ✓ <strong>Filter op formaat</strong>: van 5×5 tot 8×8
+39 ✓ <strong>Veilig</strong>: melden of blokkeren met één tik, en beledigende namen worden verwijderd
+40 Zo werkt de Community →
+41 Techniek
+42 Over de code
+43 Kort en zonder tekens die je door elkaar haalt.
+45 Elke code gebruikt <strong>Crockford Base32</strong>, een schrijfwijze die gemaakt is voor korte codes die mensen moeten overnemen. We kozen hem omdat hij:
+46 <strong>Duidelijk te lezen is</strong>: geen tekens die op elkaar lijken, zoals 0/O of 1/I/L
+47 <strong>Makkelijk te typen is</strong>: in blokjes van 5 met streepjes. Een simpele puzzel past in 30 tekens, grotere met portals, sterren en checkpoints worden een paar blokjes langer
+48 <strong>Zichzelf controleert</strong>: een typefout wordt vanzelf herkend
+49 <strong>Compact is</strong>: formaat, tot 8 paren, diodes met richting en kleur, portals, sterren en checkpoints zitten er allemaal in
+50 De code werkt <strong>volledig offline</strong>, zonder server. De hele puzzel zit in de code zelf.
+51 Maak iets wat anderen willen oplossen.
+52 De puzzel-editor zit gratis in Circuit Trace. Download het spel en begin met ontwerpen.
+53 <small>Download op</small><span>Google Play</span>

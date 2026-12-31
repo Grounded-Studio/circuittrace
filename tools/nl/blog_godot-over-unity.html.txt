@@ -1,0 +1,41 @@
+0 Waarom we voor Godot kozen en niet voor Unity
+1 Logboek van de maker
+2 Waarom we voor Godot kozen en niet voor Unity.
+3 Elke keer dat ik een andere ontwikkelaar vertel dat Circuit Trace in Godot is gemaakt, komt dezelfde vraag. "Maar <em>waarom</em>?" Alsof er een horrorverhaal over Unity achter moet zitten. Dat is niet zo. Het eerlijke antwoord is saaier, en volgens mij nuttiger.
+4 De licentierel van 2023 telde minder mee dan je denkt
+5 Je zou beginnen bij het gedoe rond de Unity Runtime Fee, eind 2023, maar dat is eigenlijk het minst interessante deel van de keuze. Ja, elke kleine maker die ik ken schrok ervan. Ja, Unity heeft veel teruggedraaid. Maar toen hadden genoeg van ons al bij de uitgang gekeken en daar iets gevonden dat de moeite waard was.
+6 Wat die rel vooral deed, was mij toestemming geven om alternatieven serieus te <em>bekijken</em>. Voor 2023 had ik zonder nadenken aangenomen: "serieuze mobiele game = Unity". Na 2023 bouwde ik twee weken lang hetzelfde prototype in allebei en liet ik het resultaat beslissen.
+7 Prototype 1: een flow puzzel in Unity
+8 Drie dagen om te installeren, een project te openen en een bord te maken waarop je kunt slepen. Prima. Het invoersysteem kan veel. Er is overal gereedschap voor. En er zijn 90 lessen over elk onderwerp, dus je zit nooit echt vast.
+9 Wat me stoorde, van erg naar minder erg:
+10 <strong>De installatie was 7 GB.</strong> Met de Android-tools erbij nog eens 4 GB. En dan de Hub zelf. Bij elke keer opslaan hoorde ik de ventilator van mijn laptop.
+11 <strong>Het scènebestand is binair.</strong> Je kunt in git niet zien wat er in een scène veranderde. Voor één ontwikkelaar is dat lastig, voor een team kost het echt tijd.
+12 <strong>C# is fijn, maar er hoort veel bij.</strong> Visual Studio, een pakketbeheerder, serialisatie-attributen, scriptable objects, assembly definitions. Voor een puzzelspel is dat veel bedrading.
+13 <strong>Het lege project was al 32 MB.</strong> Voor een spel waarvan alle spellogica uiteindelijk nog geen 2 MB aan GDScript is, voelde dat niet goed.
+14 Prototype 2: hetzelfde in Godot
+15 De editor gedownload. 95 MB. Eén los programma. Geopend. En in een lange middag hetzelfde bord met slepen gemaakt.
+16 Drie dingen vielen op hun plek:
+17 <strong>Alles is een scène.</strong> Een bord is een scène. Een knop is een scène. Het hele hoofdmenu is een scène die naar andere scènes verwijst. Een spel als scènes in scènes past bij hoe ik over schermen denk, en daar zat het meeste werk in.
+18 <strong>GDScript lijkt op Python.</strong> Niet beter dan C#, wel lichter. Je hoeft niets te bouwen. Aanpassen, F5, en je ziet het. Voor schaven aan kleine puzzelregels is dat verrassend snel.
+19 <strong>Scènebestanden zijn tekst.</strong> Een `.tscn`-bestand is gewone tekst die je kunt vergelijken en samenvoegen. In een pull request zie ik precies wat iemand aan een scène veranderde. Voor mij, die later mijn eigen werk terugleest, telt dat zwaarder dan ik dacht.
+20 Wat Unity nog steeds beter doet
+21 Ik wil niet doen alsof Godot al Unity is. Dat is het niet, en deze verschillen zijn echt:
+22 <strong>Gereedschap voor 3D.</strong> Voor een racespel of shooter zou ik waarschijnlijk nog steeds Unity kiezen. De 3D van Godot gaat hard vooruit, maar het aanbod aan 3D-modellen, werkwijzen en plug-ins van anderen komt nog niet in de buurt.
+23 <strong>Diepte van de documentatie.</strong> De documentatie van Unity behandelt uitzonderingen waarvan ik niet wist dat ze bestonden. Die van Godot is goed, die van Unity is geweldig.
+24 <strong>Mensen aannemen.</strong> Als Grounded Studio ooit groter wordt dan "ik", zijn er 10 Unity-ontwikkelaars voor elke Godot-ontwikkelaar. In je eentje maakt dat niets uit, voor een team van vijf wel.
+25 <strong>Een grote winkel met onderdelen.</strong> Snel een dialoogsysteem of een bundel shaders nodig? In de Unity Asset Store vind je er 50. De AssetLib van Godot is kleiner en de kwaliteit wisselt.
+26 Wat bij Circuit Trace de doorslag gaf
+27 Drie dingen maakten Godot de logische keuze voor <em>dit</em> project:
+28 <strong>1. Het spel bestaat vooral uit schermen.</strong> Circuit Trace is een puzzel op een aanraakscherm, met menu's, kaarten, badges, thema's en een puzzel-editor. Platte borden en vectorbeelden. Het systeem van Godot voor schermen past daar precies bij. De uGUI van Unity kan veel, maar het voelt alsof je met een 3D-engine vecht om een plat scherm te tekenen.
+29 <strong>2. De download moest klein blijven.</strong> Spelers met een goedkope Android-telefoon downloaden geen puzzelspel van 60 MB als dat niet hoeft. Onze AAB zit rond de 62 MB, met 5 modi, 500+ handgemaakte puzzels en alle beelden. Dezelfde versie in Unity zou zonder optimaliseren vrijwel zeker groter zijn, en dat optimaliseren kost je een weekend.
+30 <strong>3. De licentie is gewoon MIT.</strong> Geen kosten per installatie, geen runtime fee, geen kleine lettertjes met "dit kan later veranderen". Ik hoef het verdienmodel van Godot niet in de gaten te houden, want er is er geen dat mij raakt. Als je in je eentje een spel van €0 maakt, met optioneel €3.99 om advertenties weg te halen, is die rust elke maand meer waard.
+31 Moet <em>jij</em> Godot gebruiken?
+32 Eerlijk antwoord: probeer ze allebei een weekend met je eigen idee. Welke engine past, hangt af van wat je maakt, niet van wat het internet roept.
+33 <strong>Maak je een 2D-puzzel, platformer, roguelike of een mobiel spel met veel schermen?</strong> Probeer eerst Godot. Dat past.
+34 <strong>Maak je een 3D-shooter, rijsimulator of iets met veel zware modellen?</strong> Begin met Unity (of Unreal). Godot kan het ook, maar je loopt tegen meer ruwe randjes aan.
+35 <strong>Neem je mensen aan voor een studio?</strong> Kies de engine die ze in jouw regio kennen. In het grootste deel van Europa is dat nog steeds Unity.
+36 <strong>Bang voor het verdienmodel van Unity op de lange termijn?</strong> Godot is MIT. Dat is geen functie, dat is een zorg minder.
+37 Drie jaar verder
+38 Circuit Trace is mijn eerste uitgebrachte spel in Godot. De volgende drie projecten van Grounded Studio zijn dat ook. Niet uit principe, want ik vind Unity prima. Maar voor het soort spellen dat ik in mijn eentje wil maken, klein, snel en rustig, blijft Godot winnen.
+39 Twijfel je? Download de editor van 95 MB en bouw een weekend lang aan je eigen idee. De engine vertelt je de rest.
+40 Circuit Trace is gemaakt in Godot 4.7 en je vindt het op <a href="https://circuittrace.app">circuittrace.app</a>. De engine zelf staat op <a href="https://godotengine.org" target="_blank" rel="noopener">godotengine.org</a>.

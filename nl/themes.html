@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>15 kleurthema's, kerst &amp; visuele FX | Circuit Trace</title>
+    <meta name="description" content="15 kleurthema's in Circuit Trace, met Winter Aurora en de Kersteditie. De meeste verdien je met sterren. Plus de FX-pakketten Neon Circuit en Hyper Grid.">
+    <link rel="canonical" href="https://circuittrace.app/nl/themes.html">
+    <link rel="alternate" hreflang="en" href="https://circuittrace.app/themes.html">
+    <link rel="alternate" hreflang="nl" href="https://circuittrace.app/nl/themes.html">
+    <link rel="alternate" hreflang="x-default" href="https://circuittrace.app/themes.html">
+    <script src="/assets/js/lang.js?v=1"></script>
+    <link rel="icon" type="image/png" href="../assets/icons/icon64.png">
+    <meta name="theme-color" content="#FAFAF8">
+    <meta property="og:title" content="Thema's &amp; visuele FX | Circuit Trace">
+    <meta property="og:description" content="15 kleurthema's in Circuit Trace, met Winter Aurora en de Kersteditie. De meeste verdien je met sterren. Plus de FX-pakketten Neon Circuit en Hyper Grid.">
+    <meta property="og:image" content="https://circuittrace.app/assets/og-image.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261116b">
+    <style>
+        .tf-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+        .tf-hero .hero-visual { min-height: 480px; }
+        .tf-hero h1 { font-size: clamp(2.3rem, 3.8vw, 3.4rem); line-height: 1.08; }
+        .tf-hero .hero-triptych { max-width: 440px; }
+        .tf-hero p.lead { font-size: 1.15rem; color: var(--ink-soft); margin: 16px 0 28px; max-width: 520px; }
+        .tf-stats { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 8px; }
+        .tf-stats div { display: flex; flex-direction: column; }
+        .tf-stats strong { font-size: 1.8rem; font-weight: 800; line-height: 1; }
+        .tf-stats span { color: var(--ink-mute); font-size: 0.9rem; margin-top: 6px; }
+
+        .group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin: 48px 0 20px; }
+        .group-head h3 { font-size: 1.4rem; }
+        .group-head p { color: var(--ink-mute); margin: 0; }
+        .group-head:first-of-type { margin-top: 8px; }
+        .screens-row.cols-6 { grid-template-columns: repeat(6, 1fr); gap: 16px; }
+        .screens-row.cols-6 .screen-card { border-radius: 18px; }
+        .screens-row.cols-6 .screen-label { bottom: 10px; left: 8px; right: 8px; padding: 8px 6px; font-size: 0.8rem; }
+        .swatch { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 8px; vertical-align: middle; box-shadow: 0 0 0 2px rgba(255,255,255,.9), 0 0 0 3px rgba(15,23,42,.12); }
+        .screen-card .screen-label small { display: block; font-weight: 500; color: var(--ink-mute); font-size: 0.78rem; margin-top: 2px; }
+
+        .pack { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center;
+                background: var(--bg-card); border: 1.5px solid var(--border); border-radius: var(--radius-xl);
+                padding: 48px; box-shadow: var(--shadow-sm); }
+        .pack .hero-visual { min-height: 420px; }
+        .pack h2 { margin: 12px 0 12px; }
+        .pack > div > p { color: var(--ink-soft); }
+        .ticks { list-style: none; padding: 0; margin: 20px 0 28px; display: grid; gap: 10px; }
+        .ticks li { position: relative; padding-left: 30px; color: var(--ink-soft); }
+        .ticks li::before { content: '✓'; position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%;
+                            background: var(--green-soft); color: #4D7C0F; font-size: 0.75rem; font-weight: 700;
+                            display: flex; align-items: center; justify-content: center; }
+        .price-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+        .price { font-size: 1.6rem; font-weight: 800; }
+        .price small { font-size: 0.9rem; font-weight: 500; color: var(--ink-mute); margin-left: 6px; }
+
+        .fx-compare { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .fx-tile { margin: 0; }
+        .fx-tile img, .fx-tile video { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: var(--radius-lg);
+                       border: 2px solid rgba(255,255,255,.9); box-shadow: 0 16px 36px -8px rgba(15,23,42,.22); background: #0a0a1a; }
+        .fx-tile figcaption { margin-top: 14px; text-align: center; }
+        .fx-tile figcaption strong { display: block; }
+        .fx-tile figcaption span { color: var(--ink-mute); font-size: 0.9rem; }
+
+        .fx-packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; align-items: stretch; }
+        .fx-pack { background: var(--bg-card); border: 1.5px solid var(--border); border-radius: var(--radius-lg);
+                   padding: 28px; display: flex; flex-direction: column; box-shadow: var(--shadow-sm); position: relative; }
+        .fx-pack h3 { margin: 14px 0 8px; }
+        .fx-pack p { color: var(--ink-soft); font-size: 0.95rem; }
+        .fx-pack .ticks { margin: 16px 0 20px; flex: 1; }
+        .fx-pack.best { border-color: var(--ink); box-shadow: var(--shadow-lg); }
+        .fx-pack .ribbon { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); white-space: nowrap; }
+
+        @media (max-width: 960px) {
+            .tf-hero, .pack { grid-template-columns: 1fr; }
+            .pack { padding: 32px 24px; }
+            .pack .hero-visual { order: -1; min-height: 360px; }
+            .fx-compare { grid-template-columns: repeat(2, 1fr); }
+            .fx-packs { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; }
+            .screens-row.cols-6 { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media (max-width: 640px) {
+            .screens-row.cols-6 { grid-template-columns: repeat(2, 1fr); }
+            .tf-hero .hero-visual { min-height: 360px; }
+        }
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://circuittrace.app/nl/"}, {"@type": "ListItem", "position": 2, "name": "Thema's & FX", "item": "https://circuittrace.app/nl/themes.html"}]}</script>
+<!-- xp-css:start --><style>.xp{padding:40px 20px;border-top:1px solid rgba(127,127,127,.2);color:inherit;font-family:inherit}
+.xp-in{max-width:1080px;margin:0 auto}
+.xp-h{margin:0 0 16px;text-align:center;font-size:1.05rem;font-weight:700;line-height:1.3}
+.xp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+a.xp-card{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.2);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+a.xp-card:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.45)}
+.xp-card img{width:48px;height:48px;border-radius:12px;flex:0 0 48px;margin:0}
+.xp-t{display:block;font-weight:700;font-size:.98rem;line-height:1.25}
+.xp-d{display:block;margin-top:3px;font-size:.84rem;line-height:1.4;opacity:.75}
+.xp-note{margin:14px 0 0;text-align:center;font-size:.78rem;opacity:.65}
+.xp-note a{color:inherit}
+.xp [data-xp-lang]{display:none}
+html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lang="en"]{display:block}</style><!-- xp-css:end -->
+</head>
+<body>
+
+<nav>
+    <div class="c nav-inner">
+        <a href="./" class="nav-logo"><img decoding="async" width="96" height="96" src="../assets/img/logo-96.webp" alt=""><span>Circuit Trace</span></a>
+        <ul class="nav-links">
+            <li><a href="./">Home</a></li>
+            <li><a href="features.html">Functies</a></li>
+            <li><a href="modes.html">Modi</a></li><li><a href="daily/">Dagpuzzel</a></li>
+            <li><a href="themes.html" class="active">Thema's</a></li>
+            <li><a href="editor.html">Editor</a></li>
+            <li><a href="support.html">Support</a></li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="nav-cta">Downloaden →</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mob-menu" id="mobMenu"><a href="./">🏠 Home</a><a href="features.html">✨ Functies</a><a href="modes.html">🎮 Modi</a><a href="daily/">🧩 Dagpuzzel</a><a href="themes.html">🌈 Thema's & FX</a><a href="editor.html">🎨 Puzzel-editor</a><a href="achievements.html">🏆 Prestaties</a><a href="support.html">💬 Support</a><a href="contact.html">✉️ Contact</a><a href="press.html">📰 Pers</a> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">⬇️ Downloaden</a></div>
+
+<nav class="breadcrumbs" aria-label="Kruimelpad"><div class="c"><ol><li><a href="./">Home</a></li><li aria-current="page">Thema's &amp; FX</li></ol></div></nav>
+
+<!-- HERO -->
+<header class="section">
+    <div class="c tf-hero">
+        <div>
+            <span class="badge badge-magenta">Nieuw · Thema's &amp; visuele FX</span>
+            <h1>Maak elk circuit van jou</h1>
+            <p class="lead">Kies uit 15 kleurthema's die het hele spel een andere kleur geven, van de achtergrond tot het bord. De meeste verdien je met sterren. Wil je meer, dan zijn er het exclusieve Themapakket en twee visuele FX-pakketten voor een nog helderder bord.</p>
+            <div class="tf-stats">
+                <div><strong>15</strong><span>kleurthema's</span></div>
+                <div><strong>10</strong><span>gratis te verdienen</span></div>
+                <div><strong>2</strong><span>visuele FX-pakketten</span></div>
+            </div>
+            <div class="mt-8"><a href="#themes" class="btn btn-primary">Bekijk alle thema's ↓</a> <a href="#fx" class="btn btn-secondary">Visuele FX</a></div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-triptych" aria-label="Drie thema's van Circuit Trace">
+                <div class="phone phone-left"><img decoding="async" width="360" height="780" src="../assets/img/theme-volcano.webp" alt="Thema Volcano" loading="eager"></div>
+                <div class="phone phone-center"><img decoding="async" fetchpriority="high" width="360" height="780" src="../assets/img/theme-cosmic-nebula.webp" alt="Thema Cosmic Nebula" loading="eager"></div>
+                <div class="phone phone-right"><img decoding="async" width="360" height="780" src="../assets/img/theme-deep-sea.webp" alt="Thema Deep Sea" loading="eager"></div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- CHRISTMAS & WINTER -->
+<section class="section xmas-sec" id="christmas">
+    <div class="c">
+        <div class="section-head">
+            <span class="badge xmas-badge">🎄 Kerst &amp; winter · 1 dec – 6 jan</span>
+            <h2>Kerst in Circuit Trace</h2>
+            <p>Elke december trekt het spel zijn winterjas aan. Het meeste is gratis voor iedereen; de Kersteditie is een optionele extra.</p>
+        </div>
+        <div class="screens-row">
+            <div class="screen-card"><img decoding="async" width="360" height="757" src="../assets/img/xmas-theme-en.webp" alt="Kerstthema: stippen worden kerstballen en het bord krijgt een slinger met lichtjes en sneeuw" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#F2594D"></span>Kerst<small>Kersteditie · €1.99</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="757" src="../assets/img/xmas-pack-en.webp" alt="Een kerstpuzzel in de vorm van een peperkoekhuisje" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#FFC74D"></span>50 kerstpuzzels<small>Kersteditie · 5 sectoren</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="757" src="../assets/img/theme-winter-aurora-en.webp" alt="Thema Winter Aurora met noorderlicht en vallende sneeuw" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#73F2CC"></span>Winter Aurora<small>Gratis · 1 dec – 6 jan</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="757" src="../assets/img/xmas-daily-tree-en.webp" alt="Dagpuzzel van kerstavond in de vorm van een kerstboom" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#4DD98C"></span>Decemberpuzzels<small>Gratis · elke dag een nieuwe vorm</small></div></div>
+        </div>
+        <div class="xmas-grid">
+            <div class="xmas-box">
+                <h3>🎁 Gratis voor iedereen</h3>
+                <ul class="ticks">
+                    <li><strong>Decemberpuzzels</strong>: elke dag van december heeft de dagpuzzel een kerstvorm: sneeuwvlokken, cadeaus, sokken, klokken, kaarsen, peperkoekhuisjes en sneeuwpoppen</li>
+                    <li><strong>Kerstavond en beide kerstdagen</strong> hebben elk een speciaal bord, met een complete kerstboom op de 24e</li>
+                    <li><strong>Thema Winter Aurora</strong>: noorderlicht en vallende sneeuw, gratis te gebruiken van 1 december tot en met 6 januari</li>
+                    <li><strong>Sneeuw in het startmenu</strong>, met welk thema je ook speelt, tot en met 6 januari</li>
+                </ul>
+            </div>
+            <div class="xmas-box xmas-box-paid">
+                <h3>🎄 Kersteditie</h3>
+                <ul class="ticks">
+                    <li><strong>Kerstthema</strong>: diep dennengroen met een warme rode gloed; elke stip wordt een kerstbal en de rand van het bord krijgt een slinger met lichtjes en sneeuw</li>
+                    <li><strong>50 kerstpuzzels</strong> in feestelijke vormen, in vijf sectoren van de eerste sneeuw tot de werkplaats van de Kerstman, zonder advertenties</li>
+                    <li>Te koop van 1 december tot en met 6 januari, daarna voor altijd van jou</li>
+                </ul>
+                <div class="price-row"><span class="price">€1.99<small>eenmalig</small></span> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="btn btn-primary">Haal het in het spel →</a></div>
+            </div>
+        </div>
+    </div>
+</section>
+<style>
+.xmas-sec{background:linear-gradient(180deg,#F4FAF6 0%,var(--bg) 100%);position:relative}
+.xmas-badge{background:#FDE8E8;color:#B42318;border:2px solid #F7B4AE}
+.xmas-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.xmas-box{background:var(--bg-card);border:2px solid #CDE9D6;border-radius:20px;padding:28px 30px}
+.xmas-box-paid{border-color:#F7B4AE;background:linear-gradient(160deg,#FFF6F4,#FFFFFF 60%)}
+.xmas-box h3{margin:0 0 12px;font-size:1.3rem}
+@media (max-width:800px){.xmas-grid{grid-template-columns:1fr}}
+</style>
+
+<!-- ALL THEMES -->
+<section class="section" id="themes" style="background: var(--bg-soft);">
+    <div class="c">
+        <div class="section-head">
+            <span class="badge badge-cyan">15 thema's</span>
+            <h2>Een thema voor elke stemming</h2>
+            <p>Wissel wanneer je wilt via Profiel → Kies thema. De rand en het bord volgen de kleuren van je thema.</p>
+        </div>
+
+        <div class="group-head">
+            <h3>Gratis vanaf het begin</h3>
+            <p>Meteen beschikbaar voor iedereen.</p>
+        </div>
+        <div class="screens-row">
+            <div class="screen-card"><img decoding="async" width="360" height="780" src="../assets/img/theme-midnight.webp" alt="Thema Midnight" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#4D8CF2"></span>Midnight<small>Standaard · diep marineblauw</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="780" src="../assets/img/theme-amethyst.webp" alt="Thema Amethyst" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#BF59F2"></span>Amethyst<small>Paars met een magenta gloed</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="780" src="../assets/img/theme-emerald.webp" alt="Thema Emerald" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#4DD98C"></span>Emerald<small>Bosgroen</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="780" src="../assets/img/theme-sunset.webp" alt="Thema Sunset" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#F28C40"></span>Sunset<small>Warm rood en oranje</small></div></div>
+        </div>
+
+        <div class="group-head">
+            <h3>Verdienen met sterren</h3>
+            <p>Verzamel sterren in welke modus dan ook en deze komen onderweg vrij.</p>
+        </div>
+        <div class="screens-row cols-6">
+            <div class="screen-card"><img decoding="async" width="360" height="780" src="../assets/img/theme-volcano.webp" alt="Thema Volcano" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#FF5926"></span>Volcano<small>★ 50 sterren</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="780" src="../assets/img/theme-arctic.webp" alt="Thema Arctic" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#99E6FF"></span>Arctic<small>★ 100 sterren</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="780" src="../assets/img/theme-rose-gold.webp" alt="Thema Rose Gold" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#FFA6B3"></span>Rose Gold<small>★ 150 sterren</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="780" src="../assets/img/theme-neon.webp" alt="Thema Neon" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#FF59E6"></span>Neon<small>★ 200 sterren</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="780" src="../assets/img/theme-deep-sea.webp" alt="Thema Deep Sea" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#4DE6CC"></span>Deep Sea<small>★ 300 sterren</small></div></div>
+            <div class="screen-card"><img decoding="async" width="360" height="780" src="../assets/img/theme-mono.webp" alt="Thema Mono" loading="lazy"><div class="screen-label"><span class="swatch" style="background:#D9E0F2"></span>Mono<small>★ 500 sterren</small></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- THEME PACK -->
+<section class="section" id="theme-pack">
+    <div class="c">
+        <div class="pack">
+            <div>
+                <span class="badge badge-yellow">💎 Themapakket</span>
+                <h2>Drie exclusieve thema's</h2>
+                <p>Golden Hour, Midnight Sakura en Cosmic Nebula zitten alleen in het Themapakket. Je kunt ze niet met sterren verdienen, dus ze zijn net wat specialer.</p>
+                <ul class="ticks">
+                    <li><strong>Golden Hour</strong>: zonsopkomst in warm goud en amber</li>
+                    <li><strong>Midnight Sakura</strong>: diep pruimenpaars met kersenbloesemroze</li>
+                    <li><strong>Cosmic Nebula</strong>: de ruimte met een paars en aqua noorderlicht</li>
+                    <li>Eenmalige aankoop, voor altijd van jou, op elk toestel terug te zetten</li>
+                </ul>
+                <div class="price-row"><span class="price">€1.99<small>eenmalig</small></span> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="btn btn-primary">Haal het in het spel →</a></div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-triptych" aria-label="De thema's van het Themapakket">
+                    <div class="phone phone-left"><img decoding="async" width="360" height="780" src="../assets/img/theme-golden-hour.webp" alt="Thema Golden Hour" loading="lazy"></div>
+                    <div class="phone phone-center"><img decoding="async" width="360" height="780" src="../assets/img/theme-cosmic-nebula.webp" alt="Thema Cosmic Nebula" loading="lazy"></div>
+                    <div class="phone phone-right"><img decoding="async" width="360" height="780" src="../assets/img/theme-midnight-sakura.webp" alt="Thema Midnight Sakura" loading="lazy"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- VISUAL FX -->
+<section class="section" id="fx" style="background: var(--bg-soft);">
+    <div class="c">
+        <div class="section-head">
+            <span class="badge badge-purple">Visuele FX</span>
+            <h2>Breng het bord tot leven</h2>
+            <p>FX-pakketten veranderen hoe de stippen, lijnen en het bord eruitzien, in elk level, elke modus en met elk thema. Je zet ze in de winkel aan of uit wanneer je wilt.</p>
+        </div>
+
+        <div class="fx-compare">
+            <figure class="fx-tile"><video autoplay muted loop playsinline preload="metadata" width="520" height="520" poster="../assets/img/fx-none.webp" aria-label="Bord zonder visuele FX"><source src="../assets/img/fx-none.mp4" type="video/mp4"></video><figcaption><strong>Standaard</strong><span>Het klassieke uiterlijk</span></figcaption></figure>
+            <figure class="fx-tile"><video autoplay muted loop playsinline preload="metadata" width="520" height="520" poster="../assets/img/fx-v1.webp" aria-label="Bord met Neon Circuit FX"><source src="../assets/img/fx-v1.mp4" type="video/mp4"></video><figcaption><strong>Neon Circuit</strong><span>Pulsen + datapakketjes</span></figcaption></figure>
+            <figure class="fx-tile"><video autoplay muted loop playsinline preload="metadata" width="520" height="520" poster="../assets/img/fx-v2.webp" aria-label="Bord met Hyper Grid FX"><source src="../assets/img/fx-v2.mp4" type="video/mp4"></video><figcaption><strong>Hyper Grid</strong><span>Gloed + circuitbord</span></figcaption></figure>
+            <figure class="fx-tile"><video autoplay muted loop playsinline preload="metadata" width="520" height="520" poster="../assets/img/fx-both.webp" aria-label="Bord met beide FX-pakketten"><source src="../assets/img/fx-both.mp4" type="video/mp4"></video><figcaption><strong>Beide pakketten</strong><span>Alles aan</span></figcaption></figure>
+        </div>
+
+        <div class="fx-packs">
+            <div class="fx-pack">
+                <div class="feature-icon blue">✨</div>
+                <h3>Neon Circuit FX</h3>
+                <p>Elke stip wordt een pulserende energiespoel.</p>
+                <ul class="ticks">
+                    <li>Sonargolven en een draaiende radar op elke stip</li>
+                    <li>Lichtgevende datapakketjes lopen over voltooide lijnen</li>
+                    <li>Een felle gloeidraad door elke lijn</li>
+                    <li>Vuurwerkvonken als je een level oplost</li>
+                </ul>
+                <div class="price-row"><span class="price">€1.99<small>eenmalig</small></span></div>
+            </div>
+            <div class="fx-pack best">
+                <span class="badge badge-success ribbon">⭐ Meeste voordeel · bespaar €1</span>
+                <div class="feature-icon green">⭐</div>
+                <h3>FX-bundel</h3>
+                <p>Neon Circuit en Hyper Grid samen, voor minder.</p>
+                <ul class="ticks">
+                    <li>Alles uit Neon Circuit FX</li>
+                    <li>Alles uit Hyper Grid FX</li>
+                    <li>Beide effecten tegelijk op hetzelfde bord</li>
+                    <li>Zet elk pakket aan of uit wanneer je wilt</li>
+                </ul>
+                <div class="price-row"><span class="price">€2.99<small>in plaats van €3.98</small></span></div>
+            </div>
+            <div class="fx-pack">
+                <div class="feature-icon magenta">⚡</div>
+                <h3>Hyper Grid FX</h3>
+                <p>Het bord zelf verandert in een circuit.</p>
+                <ul class="ticks">
+                    <li>De punten van het bord worden lichtgevende plustekens</li>
+                    <li>Een dikkere, fellere gloed om elke stip</li>
+                    <li>Bliksemvonken bij de stip die je versleept</li>
+                    <li>Werkt samen met Neon Circuit</li>
+                </ul>
+                <div class="price-row"><span class="price">€1.99<small>eenmalig</small></span></div>
+            </div>
+        </div>
+        <p class="text-center mt-8" style="color: var(--ink-mute);">Open het spel en tik op <strong>🛍 SHOP</strong> linksonder in het hoofdmenu.</p>
+    </div>
+</section>
+
+<!-- More in the Shop -->
+<section class="section" id="extras">
+    <div class="c">
+        <div class="section-head">
+            <span class="badge badge-orange">Ook in de winkel</span>
+            <h2>Meer extra's</h2>
+            <p>Niet voor het uiterlijk, maar altijd optioneel. Allemaal eenmalige aankopen via Google Play.</p>
+        </div>
+        <div class="fx-packs">
+            <div class="fx-pack">
+                <div class="feature-icon orange">🎁</div>
+                <h3>Starterspakket</h3>
+                <p>De beste start, in één aankoop.</p>
+                <ul class="ticks">
+                    <li>Advertenties voorgoed weg</li>
+                    <li>Neon Circuit FX en Hyper Grid FX</li>
+                    <li>15 bonus-hints</li>
+                    <li>Eén keer aangeboden na level 20, daarna drie dagen in de winkel</li>
+                </ul>
+                <div class="price-row"><span class="price">€4.99<small>eenmalig</small></span></div>
+            </div>
+            <div class="fx-pack">
+                <div class="feature-icon magenta">◧</div>
+                <h3>Cube Pro</h3>
+                <p>50 van de moeilijkste 3D-kubuspuzzels.</p>
+                <ul class="ticks">
+                    <li>Kubussen van 4×4 met minder, langere lijnen</li>
+                    <li>Vijf sectoren, één oplossing per level</li>
+                    <li>Geen advertenties tussen levels</li>
+                    <li><a href="blog/cube-pro.html">Meer over Cube Pro</a></li>
+                </ul>
+                <div class="price-row"><span class="price">€2.49<small>eenmalig</small></span></div>
+            </div>
+            <div class="fx-pack">
+                <div class="feature-icon green">💡</div>
+                <h3>Hint-pakketten</h3>
+                <p>Bonus-hints voor als je vastzit.</p>
+                <ul class="ticks">
+                    <li>Gebruikt als de hints van een level op zijn, nog voor een video</li>
+                    <li>10 hints voor €0.99 of 30 voor €1.99</li>
+                    <li>Zo vaak te kopen als je wilt</li>
+                    <li>Of verdien ze gratis met je dagreeks</li>
+                </ul>
+                <div class="price-row"><span class="price">€0.99<small>vanaf</small></span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+    <div class="c">
+        <div class="section-head">
+            <span class="badge badge-primary">Goed om te weten</span>
+            <h2>Eerlijk, en alleen voor het uiterlijk</h2>
+        </div>
+        <div class="faq">
+            <div class="faq-item">
+                <button class="faq-q" aria-expanded="false">Maken thema's of FX het spel makkelijker? <span class="faq-icon">+</span></button>
+                <div class="faq-a"><div class="faq-a-inner">Nee. Thema's en FX veranderen alleen het uiterlijk: puzzels en scores zijn voor iedereen gelijk. Hints kun je kopen, maar je verdient ze ook altijd gratis, met je dagreeks of een korte video als je dat wilt.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-q" aria-expanded="false">Hoe verdien ik de thema's met sterren? <span class="faq-icon">+</span></button>
+                <div class="faq-a"><div class="faq-a-inner">In de campagne en de andere modi liggen op veel puzzels sterren. Laat een lijn door een ster lopen om hem te pakken. Met je totaal speel je Volcano vrij bij 50 sterren, en daarna Arctic, Rose Gold, Neon, Deep Sea en tot slot Mono bij 500.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-q" aria-expanded="false">Zijn dit abonnementen? <span class="faq-icon">+</span></button>
+                <div class="faq-a"><div class="faq-a-inner">Nee. Elke aankoop is een eenmalige betaling via Google Play. Gekocht op een ander toestel? Zet je aankopen in de winkel terug op je nieuwe toestel.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-q" aria-expanded="false">Kan ik de FX weer uitzetten? <span class="faq-icon">+</span></button>
+                <div class="faq-a"><div class="faq-a-inner">Ja. Elk FX-pakket heeft een eigen schakelaar in de winkel, dus je kunt altijd terug naar het rustige standaardbord zonder je aankoop kwijt te raken.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-q" aria-expanded="false">Werken FX-pakketten met elk thema? <span class="faq-icon">+</span></button>
+                <div class="faq-a"><div class="faq-a-inner">Ja. De effecten gebruiken de kleuren van je lijnen en passen zich aan elk thema aan, ook aan die uit het Themapakket.</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-sm">
+    <div class="c">
+        <div class="cta-section">
+            <h2>Vind jouw favoriete thema</h2>
+            <p>Circuit Trace is gratis op Google Play. Tien thema's verdien je gewoon door te spelen.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener" class="btn-playstore">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3.18 23.75c.36.2.78.22 1.15.07l12.5-11.5L13.67 9 3.18 23.75Z" fill="#EA4335"/>
+                    <path d="M20.82 10.26a1.5 1.5 0 0 0 0-2.52l-3.17-1.84-3.64 3.35 3.64 3.35 3.17-1.34Z" fill="#FBBC04"/>
+                    <path d="M3.18.25 13.67 9l3.16-2.9L4.33.18C3.96.03 3.54.05 3.18.25Z" fill="#4285F4"/>
+                    <path d="M3.18.25C2.49.64 2 1.38 2 2.25v19.5c0 .87.49 1.61 1.18 2l10.49-12L3.18.25Z" fill="#34A853"/>
+                </svg>
+                <div class="pstext"><small>Download op</small><span>Google Play</span></div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- xp:start --><section class="xp" aria-label="Try our other apps"><div class="xp-in"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pawn race with cards. Free on Google Play.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></section><!-- xp:end -->
+<footer>
+    <div class="c">
+        <div class="foot-grid">
+            <div class="foot-brand"><img decoding="async" width="96" height="96" src="../assets/img/logo-96.webp" alt="Circuit Trace-logo"><p class="foot-name">Circuit Trace</p><p>Minimalistisch flow-puzzelspel van Grounded Studio.</p></div>
+            <div class="foot-col"><p class="foot-h">Product</p><ul><li><a href="features.html">Functies</a></li><li><a href="modes.html">Spelmodi</a></li><li><a href="themes.html">Thema's &amp; FX</a></li><li><a href="editor.html">Puzzel-editor</a></li><li><a href="achievements.html">Prestaties</a></li><li><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">Downloaden</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Info</p><ul><li><a href="support.html">Support &amp; FAQ</a></li><li><a href="press.html">Perskit</a></li><li><a href="blog/">Blog</a></li><li><a href="https://grounded-studio.app" target="_blank">Grounded Studio</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Juridisch</p><ul><li><a href="privacy.html">Privacybeleid</a></li><li><a href="terms.html">Gebruiksvoorwaarden</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        </div>
+        <div class="foot-bottom"><div>© 2026 Grounded Studio · <a href="../themes.html" class="lang-switch" hreflang="en" lang="en">English</a></div><div class="foot-socials"><a href="https://tiktok.com/@circuit_trace" target="_blank">🎵</a><a href="https://instagram.com/circuittracegame" target="_blank">📸</a><a href="https://facebook.com/profile.php?id=61594812523243" target="_blank">📘</a><a href="https://www.youtube.com/@CircuitTraceGame" target="_blank" aria-label="YouTube">▶️</a><a href="https://linktr.ee/grounded_studio" target="_blank" rel="noopener" aria-label="Alle links" title="Alle links">🔗</a></div></div>
+    </div>
+</footer>
+
+<script src="../assets/js/main.js?v=20261026b" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6dda600516274b5c81183e09a94936a2"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/assets/js/xmas.js?v=20261228" data-flake="#8fb3e0" defer></script>
+</body>
+</html>

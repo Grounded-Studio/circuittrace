@@ -1,0 +1,37 @@
+0 Communitypuzzels
+1 Nieuwe functie
+2 Communitypuzzels: maak ze, publiceer ze en zie hoe anderen ze spelen.
+3 📅 28 oktober 2026 · ⏱ 6 min lezen · ✍️ Grounded Studio
+4 <strong>Update, november 2026:</strong> Circuit Trace heeft nu 700+ puzzels in 7 pakketten van 100 levels, waaronder <a href="../modes/labyrinth.html">Labyrint</a> en de <a href="../modes/3d-cube.html">3D-kubus</a>, verdeeld over <a href="../modes.html">9 spelmodi</a>. Dit artikel is geschreven toen het er 500 waren.
+5 Een paar weken geleden schreven we over <a href="puzzle-editor-design.html">hoe we de puzzel-editor ontwierpen</a>. Bij "wat eruit ging" stond een stellige zin: geen galerij met puzzels van spelers. Te veel werk aan servers, te veel toezicht, en het zou ten koste gaan van puzzels delen met je echte vrienden.
+6 Tja. We zijn van gedachten veranderd.
+7 Waarom we het toch hebben gebouwd
+8 Deelcodes werkten. Mensen maakten puzzels en stuurden ze naar vrienden en familie. Maar een echt goede puzzel bereikte drie mensen en dan hield het op. Dat vonden we zonde.
+9 Een deelcode bereikt de mensen die je al kent. Sommige puzzels verdienen een groter publiek. Daarom heeft de Creator nu een tweede uitgang: naast een code naar één vriend sturen, kun je je puzzel publiceren voor <strong>alle spelers van Circuit Trace</strong>.
+10 <strong>Publiceren</strong>Geef hem een naam, één tik en hij staat online
+11 <strong>Community</strong>Nieuw, Top en je eigen puzzels
+12 Van leeg bord tot gepubliceerd in een paar minuten
+13 <strong>Open de Creator.</strong> Ga in het hoofdmenu naar <strong>SPELMODI → CREATOR</strong> en tik op <strong>MAAK EEN PUZZEL</strong>. Kies een bord van 5×5 tot 8×8.
+14 <strong>Zet je paren neer.</strong> Tik op een kleur en daarna op twee vakjes. Wil je het lastiger maken, voeg dan diodes, portals, sterren of checkpoints toe uit de werkbalk.
+15 <strong>CONTROLEER.</strong> Dezelfde solver die elk campagnelevel nakijkt, vertelt je meteen of je puzzel op te lossen is.
+16 <strong>Speel hem zelf met TEST.</strong> Dit moet: je lost je eigen puzzel één keer op voordat je hem kunt publiceren. Lukt het jou niet, dan hoeft een ander het ook niet te proberen.
+17 <strong>Geef hem een naam en publiceer.</strong> Tik op <strong>DELEN</strong>, geef je puzzel een naam en tik op <strong>PUBLICEER IN COMMUNITY</strong>. Klaar. Iedereen kan hem spelen.
+18 <strong>💡 Waarom de TEST verplicht is.</strong> De solver kan bewijzen dat een puzzel oplosbaar is, maar niet dat hij eerlijk is voor een mens. Elke maker eerst het eigen bord laten verslaan is het simpelste filter dat we konden bedenken. Zo blijft de lijst vrij van nachtmerries die "in theorie" kunnen.
+19 Rondkijken in de Community
+20 Open <strong>CREATOR → COMMUNITY</strong> en je ziet drie tabbladen:
+21 <strong>✨ NIEUW</strong>: de nieuwste puzzels, vers van andere spelers.
+22 <strong>❤️ TOP</strong>: de puzzels met de meeste likes, de beste plek om te beginnen.
+23 <strong>👤 MIJN</strong>: alles wat jij hebt gepubliceerd, met likes en hoe vaak het gespeeld is.
+24 Met filters voor het formaat (5×5, 6×6, 7×7, 8×8) kies je een korte opwarmer of een echte hersenkraker. Op elke kaart staan de naam van de puzzel, de maker, het formaat en twee getallen: <strong>♡ likes</strong> en <strong>▶ keer gespeeld</strong>.
+25 Tik op een kaart om te spelen. Als je hem oplost, vraagt het spel of je hem leuk vond. Met één tik geef je de maker een like. Die likes brengen een puzzel omhoog in TOP, dus een goede puzzel van een gloednieuwe speler kan bovenaan komen.
+26 We houden het vriendelijk
+27 Een openbare lijst heeft een paar regels nodig, en die hebben we simpel gehouden:
+28 <strong>Namen worden gefilterd.</strong> Namen van puzzels en spelers worden gecontroleerd voor het publiceren, en beledigende namen gaan eruit.
+29 <strong>Melden.</strong> Zie je iets wat niet kan? Meld het. Voor jou verdwijnt het meteen, en bij genoeg meldingen voor iedereen.
+30 <strong>Blokkeren.</strong> Wil je de puzzels van een bepaalde maker niet zien? Blokkeer de maker en ze zijn weg uit je lijst.
+31 <strong>Jij houdt de controle.</strong> Toch spijt van een puzzel? Haal hem op elk moment weg uit de community via MIJN. Je kunt maximaal 20 puzzels tegelijk gepubliceerd hebben.
+32 Er zijn geen reacties en er is geen chat, en dat is met opzet. Het enige wat spelers elkaar kunnen sturen is een like, en zo willen we het graag.
+33 Wat dit voor het spel betekent
+34 We maakten 500 puzzels met de hand. Dat klinkt als veel, tot je een speler ontmoet die ze allemaal perfect heeft. Door de Community raakt Circuit Trace nooit echt op: elke dag komen er borden bij van mensen die het spel net zo goed kennen als wij, en soms beter.
+35 En heb je ooit naar een level gekeken en gedacht: <em>"ik kan een gemenere maken dan deze"</em>? Dan is dit je kans om het te bewijzen.
+36 Lees meer over het gereedschap op de pagina <a href="../editor.html">Puzzel-editor</a>, of <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">installeer Circuit Trace</a> en publiceer vandaag je eerste puzzel.

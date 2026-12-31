@@ -1,0 +1,10 @@
+Sending… => Versturen…
+Thanks! Your message is on its way. You'll get a reply at the email you entered. => Bedankt! Je bericht is onderweg. Je krijgt antwoord op het e-mailadres dat je hebt ingevuld.
+Something went wrong sending your message. Please try again, or email contact@grounded-studio.app. => Er ging iets mis bij het versturen. Probeer het nog eens, of mail naar contact@grounded-studio.app.
+Couldn't reach the server. Check your connection, or email contact@grounded-studio.app. => De server is niet bereikbaar. Controleer je verbinding, of mail naar contact@grounded-studio.app.
+Send message → => Bericht versturen →
+Copied ✓ => Gekopieerd ✓
+Copy => Kopieer
+Select & copy => Selecteer en kopieer
+NO-CODE-FOUND => GEEN CODE
+⚠️ Invalid invite link => ⚠️ Deze uitnodiging klopt niet

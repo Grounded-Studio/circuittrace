@@ -1,0 +1,46 @@
+0 Perskit
+1 Perskit
+2 Voor pers &amp; makers.
+3 Alles wat je nodig hebt om over Circuit Trace te schrijven: logo's, screenshots, feiten en citaten.
+4 Feiten
+5 Titel
+6 Ontwikkelaar
+7 Grounded Studio (onafhankelijke eenmansstudio, Nederland 🇳🇱)
+9 Android 8.0+ (iOS gepland)
+11 Puzzel · Flow · Logica · Casual
+12 Verschenen
+13 oktober 2026
+14 Prijs
+15 Gratis (advertenties tussen campagnelevels) · advertenties eenmalig weg voor €3.99
+16 Talen
+24 Perscontact
+26 Omschrijving van het spel
+27 Kort
+28 <em>"Minimalistisch flow-puzzelspel. 700+ levels, 9 modi en een ingebouwde puzzel-editor om zelf puzzels te maken en te delen."</em>
+29 Middellang
+30 <em>"Circuit Trace is een minimalistische flow puzzel voor Android. 700+ levels in 9 modi: Classic, Diodes, Portals, Arcade, Labyrint, 3D-kubus en meer. Met de ingebouwde puzzel-editor ontwerp je je eigen puzzels en deel je ze met vrienden via korte codes. Gratis, offline, 6 talen."</em>
+31 Lang (volledig persbericht)
+32 Circuit Trace is een minimalistisch flow-puzzelspel voor Android, gemaakt door de onafhankelijke eenmansstudio Grounded Studio uit Nederland. Je verbindt gekleurde paren op een bord en herstelt zo puzzel voor puzzel de circuits.
+33 Het spel heeft <strong>700+ puzzels</strong> in pakketten van 100 levels: Circuit Trace, Classic, Diodes, Portals, Arcade, Labyrint (borden in vormen, met gaten en muren) en de nieuwe 3D-kubus (puzzels op alle zes kanten van een kubus). Elk level is beoordeeld door een solver die redeneert als een speler. De moeilijkheid loopt daardoor rustig op en geen bord doorzie je in één oogopslag. Daarnaast zijn er een eindeloze modus, een dagelijkse puzzel voor de hele wereld, weekpuzzels en Time Trial, een sprint van 60 seconden.
+34 Het meest bijzondere is de <strong>ingebouwde puzzel-editor</strong>. Spelers ontwerpen eigen puzzels van 5×5 tot 8×8 met diodes, portals, sterren en checkpoints, bewaren er 5 in hun bibliotheek, publiceren ze in de Community en delen ze met vrienden via een korte code (formaat: <code class="mono">CT-D04B5-2Y9G0-C2EGT-V0000-00000-0000B</code>). De codes werken offline: geen server, geen account, geen login.
+35 Circuit Trace gebruikt <strong>Google Play Games</strong> voor 27 prestaties en drie wereldwijde ranglijsten (snelheid in de dagpuzzel, score in Time Trial, reeks in Eindeloos). Wie dat liever heeft, speelt volledig anoniem.
+36 Het spel is <strong>gratis te downloaden</strong>. Advertenties verschijnen alleen tussen campagnelevels, nooit tijdens het spelen. Met een optionele eenmalige aankoop van €3.99 zijn ze voorgoed weg.
+37 Beschikbaar in <strong>zes talen</strong> (English, Nederlands, Deutsch, Français, Español, Português), met alle teksten, hints en uitleg vertaald. Volledig offline speelbaar.
+38 Grounded Studio is een onafhankelijke eenmansstudio in Nederland. De studio maakt ook BuildExact (bouwcalculators voor vakmensen) en FreshGarant (houdbaarheid van eten bijhouden).
+39 Citaten van de maker
+40 "We wilden een puzzelspel dat je tijd respecteert. Geen energie. Geen pay-to-win. Geen advertenties tijdens een puzzel. Alleen jij, het bord en je hersens."
+41 Rudy Sijbers, oprichter en ontwikkelaar, Grounded Studio
+42 "De puzzel-editor was het belangrijkste wat we konden toevoegen. Vrienden dagen elkaar uit met puzzels die ze zelf hebben bedacht."
+43 Rudy Sijbers
+44 "Elk level wordt nagekeken door een solver die denkt als een speler. Zie je de oplossing in één oogopslag, dan komt het level er niet in."
+45 Rudy Sijbers
+47 Alles hieronder mag je vrij gebruiken voor artikelen, reviews en pers. Naamsvermelding hoeft niet, maar we waarderen het wel.
+48 <a href="assets/icons/icon512.png">App-icoon (PNG, 512×512)</a>
+49 <a href="assets/screenshots/screen-ct-1.jpg">Screenshot 1: spelmodi</a>
+50 <a href="assets/screenshots/screen-ct-2.jpg">Screenshot 2: het spel</a>
+51 <a href="assets/screenshots/screen-ct-3.jpg">Screenshot 3: onderdelen</a>
+52 <a href="assets/screenshots/screen-ct-4.jpg">Screenshot 4: puzzel-editor</a>
+53 <a href="assets/screenshots/screen-ct-5.jpg">Screenshot 5: Labyrint</a>
+54 <a href="assets/og-image.jpg">Afbeelding voor social media (1200×630)</a>
+55 <em>De volledige perskit als zip en meer beelden in hoge resolutie stuur ik graag toe: <a href="mailto:contact@grounded-studio.app">contact@grounded-studio.app</a></em>
+56 Volg Circuit Trace

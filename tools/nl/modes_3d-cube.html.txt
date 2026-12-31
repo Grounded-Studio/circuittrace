@@ -1,0 +1,40 @@
+0 <a href="../modes.html" class="active">Modi</a>
+2 3D-kubus
+3 3D-kubus: zes kanten, één puzzel
+4 De puzzel zit om een kubus heen. Lijnen lopen over de rand door naar de volgende kant, en de uitweg van de ene kant ligt vaak op een andere.
+5 Elke kant van de kubus is een klein bord, en de kanten zijn met elkaar verbonden. Trek een lijn naar de rand en hij loopt gewoon door op de volgende kant.
+6 Veeg over een lege plek om de kubus te draaien. Je kunt ook een lijn over de rand trekken naar een kant die je niet ziet: de kubus draait die kant naar voren en je lijn gaat in één beweging mee. Het eerste level laat je allebei zien.
+7 Elk vakje moet gevuld zijn om een level te halen. Een kubus heeft geen bordrand, dus er is geen hoek om te beginnen. Elk level is gebouwd rond één oplossing.
+8 ✓ 100 levels in 10 sectoren
+9 ✓ 54 of 96 vakjes per puzzel
+10 ✓ 6 tot 12 kleurparen
+11 Zo wordt het moeilijker
+12 Sector
+13 Vakjes per kant
+14 Paren
+15 Eerste draai
+16 De hoek om
+17 Langere lijnen
+18 Alle zes kanten
+19 Weinig lijnen
+20 Een grotere kubus
+21 Twaalf kleuren
+22 Verborgen kanten
+23 Lange omwegen
+24 De laatste kubus
+25 Moeilijkere kubussen? Cube Pro
+26 Alle 100 kubussen gehaald? <strong>Cube Pro</strong> is een optioneel extra pakket met nog eens 50 kubussen van 4×4 in vijf sectoren. Het begint ongeveer waar sector 10 ophoudt en wordt veel moeilijker: minder kleuren, dus elke lijn is langer en loopt over meer kanten. Eén oplossing per level, geen advertenties tussen levels, een eenmalige aankoop van €2.49. Je vindt het bij SPELMODI, onder Extra pakketten. <a href="../blog/cube-pro.html">Meer over Cube Pro →</a>
+27 Tips voor de 3D-kubus
+28 Draai de kubus voordat je begint en bekijk alle zes kanten. Een stip op de achterkant verandert vaak je eerste zet.
+29 Minder lijnen betekent langere lijnen. In de latere sectoren loopt één kleur vaak over meerdere kanten.
+30 Op elke hoek van de kubus komen drie vakjes samen. Daar is weinig ruimte, dus bepaal vroeg welke lijnen er langs gaan.
+31 Meer over lijnen die over de rand lopen: <a href="../blog/cube-3d-puzzle.html">3D-kubus: flow puzzels op alle zes kanten →</a>
+32 Vragen
+33 Hoe draai ik de kubus? [+]
+34 Veeg over een lege plek op of naast de kubus. Een lijn over de rand trekken naar een verborgen kant draait hem ook.
+35 Lopen lijnen echt de hoek om? [+]
+36 Ja. Een lijn die de rand van een kant bereikt, gaat verder op de kant ernaast.
+37 Moet ik elk vakje vullen? [+]
+38 Ja. In de 3D-kubus is een level gehaald als alle paren verbonden zijn en elk vakje gevuld is.
+39 Meer manieren om te spelen
+41 100 levels, gratis op Google Play.

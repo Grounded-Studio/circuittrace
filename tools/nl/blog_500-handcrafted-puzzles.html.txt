@@ -1,0 +1,61 @@
+1 <a href="../features.html">Functies</a>
+2 <a href="../modes.html">Modi</a>
+3 <a href="../daily/">Dagpuzzel</a>
+4 <a href="../themes.html">Thema's</a>
+7 <a href="../">🏠 Home</a><a href="../features.html">✨ Functies</a><a href="../modes.html">🎮 Modi</a><a href="../daily/">🧩 Dagpuzzel</a><a href="../themes.html">🌈 Thema's &amp; FX</a><a href="../editor.html">🎨 Puzzel-editor</a><a href="../achievements.html">🏆 Prestaties</a><a href="../support.html">💬 Support</a><a href="../contact.html">✉️ Contact</a><a href="./">📝 Blog</a> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">⬇️ Downloaden</a>
+10 500 handgemaakte puzzels
+11 Puzzels ontwerpen
+12 500 handgemaakte puzzels.
+13 📅 18 oktober 2026 · ⏱ 6 min lezen · ✍️ Grounded Studio
+14 <strong>Update, november 2026:</strong> Circuit Trace heeft nu 700+ puzzels in 7 pakketten van 100 levels, waaronder <a href="../modes/labyrinth.html">Labyrint</a> en de <a href="../modes/3d-cube.html">3D-kubus</a>, verdeeld over <a href="../modes.html">9 spelmodi</a>. Dit artikel gaat over hoe de eerste 500 zijn gemaakt.
+15 <strong>Update, november 2026:</strong> we hebben de pakketten inmiddels opnieuw opgebouwd met een solver die meet hoeveel denkwerk een level kost. Lees <a href="smarter-puzzles.html">waarom onze puzzels moeilijker werden</a>.
+16 Circuit Trace verscheen met 500 handgemaakte puzzels. Vijf modi, elk 100 levels. Elke puzzel is door een mens neergezet, getest, opnieuw gespeeld en daarna gehouden of weggegooid. Die mens was ik.
+17 Dit is waarom we het zo deden, en hoe dat er in de praktijk uitziet.
+18 Waarom niet gewoon laten maken door de computer?
+19 We hebben een generator. Die gebruiken we voor Eindeloos: oneindig veel nieuwe puzzels, op elk formaat van 5×5 tot 9×9. Wie "nog eentje dan" wil, kan altijd door.
+20 Maar de campagne is anders. Die moet je puzzel voor puzzel iets <em>leren</em>. Een generator weet niet dat je juist in level 23 voor het eerst moet voelen hoe sterren en checkpoints samenwerken. En ook niet dat level 47 het level moet zijn waarin je twee keer vastloopt en dan opeens die mooie truc met de diode ziet.
+21 Een generator kan puzzels maken die <em>oplosbaar</em> zijn. Alleen een mens kan puzzels maken die je op het juiste moment het juiste leren.
+22 Zo zit een sector in elkaar
+23 De campagne van 100 levels is verdeeld in 10 sectoren van 10 levels. Elke sector heeft één taak: iets nieuws laten zien zonder je te overladen.
+24 <strong>Sector 1-2:</strong> pure flow. Stippen en lijnen. Verder niets.
+25 <strong>Sector 3-4:</strong> sterren (een extra doel) en de regel dat elk vakje gevuld moet zijn.
+26 <strong>Sector 5-6:</strong> checkpoints: lijnen moeten langs bepaalde vakjes.
+27 <strong>Sector 7-8:</strong> diodes met één richting. Opeens telt de richting mee.
+28 <strong>Sector 9-10:</strong> portals, en alles door elkaar.
+29 Binnen een sector hebben de 10 puzzels hun eigen opbouw: 2 makkelijke om het nieuwe te leren, 4 gemiddelde die het combineren met wat je al kende, 3 moeilijke om je uit te dagen, en op level 10 "de grote", waarin alles uit de sector terugkomt.
+30 Hoe één puzzel ontstaat
+31 Van begin tot eind gaat dat meestal zo:
+32 <strong>1. Kies de les.</strong> "Dit is sector 5, level 4. Checkpoints zijn nieuw. De les is: als je niet oplet, vechten twee lijnen om hetzelfde checkpoint."
+33 <strong>2. Schets in de editor.</strong> De puzzel-editor openen op mijn telefoon, een bord van 6×6 kiezen, stippen en een checkpoint neerzetten. Kost 2 tot 3 minuten.
+34 <strong>3. Druk op CONTROLEER.</strong> De solver bevestigt dat er minstens één oplossing is. Zo niet, dan verschuif ik stippen. Zijn er volgens de solver te <em>veel</em> oplossingen (daar letten we ook op), dan maak ik het strenger tot er precies één mooie oplossing overblijft.
+35 <strong>4. Zelf spelen.</strong> Ik los hem op zonder naar het antwoord van de solver te kijken. Lukt dat binnen 15 seconden, dan is hij te makkelijk voor sector 5. Lukt het niet in 3 minuten, dan is hij te moeilijk. Precies goed is: "ik moest 30 tot 60 seconden nadenken, en toen ik het zag, moest ik lachen."
+36 <strong>5. Nachtje over slapen.</strong> De volgende dag kijk ik altijd nog een keer. De slimme puzzel van gisteren is vaak de verwarrende van vandaag.
+37 <strong>6. Houden of weggooien.</strong> Ongeveer 1 op de 3 gooi ik weg. Wat overblijft, komt in het spel.
+38 Wanneer is een puzzel "mooi"?
+39 Goede puzzels hebben een paar dingen gemeen. Geen regels, maar eigenschappen:
+40 <strong>Achteraf voelt de oplossing logisch.</strong> Je kijkt naar het opgeloste bord en denkt: "natuurlijk, hoe zag ik dat niet." Voelt een oplossing willekeurig, dan wil je de puzzel niet nog eens spelen.
+41 <strong>Er is precies één oplossing.</strong> Niet ongeveer één. Niet één als je draaien niet meetelt. Eén. Bij een puzzel met meerdere oplossingen lijkt het alsof de maker zijn huiswerk niet af had.
+42 <strong>De eerste zet die je ziet, moet fout zijn.</strong> De puzzel moet je gevoel minstens één keer te slim af zijn. Werkt het eerste wat je probeert, dan was er geen puzzel.
+43 <strong>Het bord is niet groter dan nodig.</strong> Een goede puzzel van 6×6 is beter dan een opgeblazen 8×8 vol lege ruimte. Het bord is een beperking, geen schildersdoek.
+44 De modi voelen met opzet anders
+45 Elk van de vijf modi met levels moest anders aanvoelen, niet alleen in de regels maar ook in het gevoel:
+46 <strong>Circuit Trace</strong> is de hoofdmodus. Afwisselend, met een begin en een eind.
+47 <strong>Classic</strong> is voor het slapengaan. Alleen stippen en lijnen. Geen verrassingen. Na 20 puzzels achter elkaar hoor je rustiger te zijn, niet scherper.
+48 <strong>Diodes</strong> draait om logica. Je moet redeneren, niet proberen. Meer denken, minder tikken.
+49 <strong>Portals</strong> draait om ruimte. Je moet lijnen voor je zien tussen vakjes die niet naast elkaar liggen. Daar gebruik je een ander deel van je hersens voor.
+50 <strong>Arcade</strong> is de vuurproef. Alles kan voorkomen. 100 puzzels die steeds moeilijker worden, voor wie de andere vier modi al onder de knie heeft.
+51 Speelt iemand 10 puzzels in Classic en daarna 10 in Arcade, dan moet het voelen als twee verschillende spellen. Dat is de hele reden voor vijf modi in plaats van één grote.
+52 Waarom niet meer dan 500?
+53 Eerlijk gezegd: omdat 500 al veel is, en omdat puzzelspellen hun ziel verliezen als het alleen nog om aantallen gaat. Honderd echt mooie puzzels zijn altijd beter dan duizend matige.
+54 De dagpuzzel brengt elke dag een nieuwe puzzel. De weekpuzzels lopen elke week op van maandag tot zaterdag. Met de puzzel-editor maken en delen spelers hun eigen puzzels. En Eindeloos blijft nieuwe borden maken voor wie de campagne uit heeft en meer wil. Zo <em>groeit</em> het aanbod steeds, zonder dat de handgemaakte kern wordt opgeblazen.
+55 Bij 500 klopte het nog dat elke puzzel mijn volle aandacht had gekregen. Bij meer zou dat niet meer waar zijn.
+56 Zelf voelen hoe 500 handgemaakte puzzels spelen? <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Installeer Circuit Trace, gratis op Google Play.</a>
+57 <a href="../features.html">Functies</a>
+58 <a href="../modes.html">Spelmodi</a>
+59 <a href="../themes.html">Thema's &amp; FX</a>
+60 <a href="../editor.html">Puzzel-editor</a>
+61 <a href="../achievements.html">Prestaties</a>
+62 <a href="../support.html">Support &amp; FAQ</a>
+63 <a href="../press.html">Perskit</a>
+65 <a href="../privacy.html">Privacybeleid</a>
+66 <a href="../terms.html">Gebruiksvoorwaarden</a>

@@ -1,0 +1,30 @@
+0 Ongedaan maken, opnieuw en hints
+1 Ongedaan maken, opnieuw, hints en overdoen: zo werkt hulp in Circuit Trace.
+2 Onder elk level staan drie knoppen: ongedaan maken, opnieuw en hint. In het begin mag je er zo vaak op tikken als je wilt. Later staan er kleine getallen op. Dit is wat elke knop doet, hoe de limieten werken, en welke vierde hulp helemaal geen knop nodig heeft.
+3 <strong>De hulpknoppen</strong>Met hun getallen in sector 4
+4 <strong>Een lijn overdoen</strong>Geen knop nodig
+5 Wat elke knop doet
+6 <strong>Ongedaan maken</strong> gaat één zet terug. Druk nog eens om verder terug te gaan.
+7 <strong>Opnieuw</strong> maakt het hele bord leeg, zodat je het level van voren af aan begint.
+8 <strong>Hint</strong> laat de hele route van één paar zien. In de eerste twee sectoren zie je deze knop niet, omdat de puzzels daar klein genoeg zijn.
+9 <strong>Een lijn overdoen</strong> is geen knop: sleep vanaf een stip van een lijn om alleen die lijn opnieuw te tekenen (op de 3D-kubus houd je de stip vast). Zie <a href="redo-a-line.html">één lijn overdoen</a>.
+10 Wanneer de getallen gaan tellen
+11 In de levelpakketten kun je in sector 1 tot en met 3 onbeperkt ongedaan maken en opnieuw beginnen. Vanaf <strong>sector 4</strong> krijg je per level een vast aantal van elk, als klein getal op de knop. In sector 4 mag je bijvoorbeeld 6 keer per level ongedaan maken, en in latere sectoren minder. Bij elk level begint de telling opnieuw.
+12 Waarom een limiet? Zonder limiet wordt een moeilijk bord een kwestie van alle routes proberen tot er een past. Met een klein aantal kijk je eerst goed naar het bord, en juist dat maakt een flow puzzel zo fijn.
+13 Andere modi
+14 <strong>Dagpuzzel en weekpuzzels:</strong> onbeperkt ongedaan maken en opnieuw, en één gratis hint.
+15 <strong>Eindeloos:</strong> onbeperkt op Rustig, Ontspannen en Uitdagend. Expert, Meester, Grootmeester en Legende hebben een limiet, zodat de naam ook iets betekent.
+16 <strong>Time Trial:</strong> niets ongedaan maken en geen hints. Het draait om snelheid. In <a href="time-trial-tips.html">Tips voor Time Trial</a> lees je hoe je daar lijnen herstelt.
+17 Op? Dit kun je doen
+18 Staat een teller op nul, dan biedt het spel een korte video aan voor nog één beurt. Dat is altijd vrijwillig: je kunt ook gewoon wat langer nadenken. Heb je in de shop <strong>Advertenties weg</strong> gekocht, dan krijg je de extra beurt meteen, zonder video.
+19 <strong>Bonus-hints</strong> gaan voor. Zijn de hints van een level op, dan gebruikt het spel eerst een bonus-hint voordat het een video aanbiedt. Je verdient ze gratis met je reeks in de dagpuzzel: één na drie dagen achter elkaar, en twee extra op elke zevende dag. Je kunt in de shop ook een pakket van 10 of 30 kopen, en in het Starterspakket zitten er 15.
+20 <strong>Spaar je beurten:</strong> één verkeerde lijn? Doe hem over vanaf de stip in plaats van een paar keer ongedaan te maken. Overdoen kost geen beurt.
+21 Hulp en perfecte scores
+22 Sommige doelen vragen meer dan alleen het level oplossen, bijvoorbeeld zonder iets ongedaan te maken. Daarbij tellen ongedaan maken en een lijn overdoen allebei als hulp. Dat geldt ook voor het teken voor perfect bij de weekpuzzels. Wil je ervoor gaan? Lees eerst het bord: in de <a href="advanced-flow-puzzle-strategy.html">strategie voor gevorderden</a> staan technieken om de juiste route te vinden voordat je tekent.
+23 <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Speel Circuit Trace gratis op Google Play: 700+ flow puzzels.</a>
+24 Waarom staat er een getal op de knop ongedaan maken?
+25 Vanaf sector 4 van een levelpakket mag je per level een vast aantal keer ongedaan maken, opnieuw beginnen en een hint gebruiken. Het getal laat zien hoeveel je er in dit level nog hebt.
+26 Wat gebeurt er als ik niets meer ongedaan kan maken?
+27 Je kunt een korte video kijken voor nog één beurt. Heb je Advertenties weg gekocht, dan krijg je hem meteen, zonder video.
+28 Is ongedaan maken beperkt in de dagpuzzel?
+29 Nee. In de dagpuzzel en de weekpuzzels kun je onbeperkt ongedaan maken en opnieuw beginnen, en je krijgt één gratis hint.

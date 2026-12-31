@@ -1,0 +1,29 @@
+0 Labyrint: het bord is de puzzel
+1 Ringen, torens en kastelen in plaats van vierkanten, met gaten in het midden en lichtgevende muren waar je lijnen niet door kunnen.
+2 De borden van Labyrint zijn geen vierkanten. Er zijn vakjes uitgehaald om ringen, torens en kastelen te maken, dus een lijn moet vaak de lange weg nemen.
+3 Muren maken het nog spannender. Een lichtgevende muur staat tussen twee vakjes naast elkaar, en geen lijn kan eroverheen, ook al lijken de vakjes elkaar te raken.
+4 Vanaf sector 5 moet elk vakje gevuld zijn. Elk level is gebouwd rond één oplossing, dus de vorm van het bord is je beste aanwijzing.
+5 ✓ Borden in vormen tot 9×14
+6 ✓ 3 tot 9 kleurparen
+7 ✓ Gaten en muren in elk level
+8 Eerste muren
+9 Gangen
+10 Borden in vormen
+11 Ringen en trappen
+12 Lange gangen
+13 Doodlopende wegen
+14 Torens
+15 Diep doolhof
+16 Vormen en muren
+17 Het labyrint
+18 Tips voor Labyrint
+19 Volg de gangen. Door een gang van één vakje breed past maar één lijn, dus zoek uit bij welke kleur hij hoort.
+20 Een doodlopende weg heeft een stip nodig. Heeft een hoekje maar één ingang en geen stip, dan moet je plan anders.
+21 Kijk goed waar de muren staan. Je ziet ze makkelijk over het hoofd als je snel sleept.
+22 Hoe we dit pakket maakten, lees je in het <a href="../blog/labyrinth.html">artikel over Labyrint</a>.
+23 Wat doen de muren? [+]
+24 Een muur blokkeert de stap tussen twee vakjes naast elkaar. Lijnen moeten eromheen.
+25 Wat zijn de gaten in het bord? [+]
+26 Vakjes die er niet zijn. Ze geven het bord zijn vorm, en er kan geen lijn door.
+27 Is Labyrint gratis? [+]
+28 Ja. Je vindt het bij Spelmodi, en alle 100 levels zijn gratis te spelen.

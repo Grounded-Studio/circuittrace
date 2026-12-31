@@ -1,0 +1,28 @@
+0 Waarom onze puzzels moeilijker werden
+1 Waarom onze puzzels moeilijker werden, en waarom dat goed is.
+2 📅 5 november 2026 · ⏱ 6 min lezen · ✍️ Grounded Studio
+3 Bij het testen van de laatste sectoren van de campagne, dit najaar, was het oordeel hard. Drie screenshots, één opmerking: <em>"Hier hoort het echt moeilijk te zijn. Maar de kleuren liggen allemaal vlak naast elkaar. Eén blik en ik weet al wat ik moet doen."</em>
+4 Die opmerking klopte. En het ging niet om een of twee levels. Het ging om de meeste.
+5 Wat er mis was
+6 We keken naar de levels zoals een speler dat doet, en het patroon was duidelijk. De twee stippen van elke kleur lagen dicht bij elkaar, met een korte, logische route ertussen. Op een groot bord met acht kleuren krijg je dan acht kleine puzzels naast elkaar in plaats van één grote. Groter, maar niet moeilijker.
+7 Erger nog: veel borden kon je op allerlei manieren vullen. Als een puzzel veel antwoorden heeft, werkt bijna alles wat je probeert. Dat is een minuutje leuk, en daarna voelt het als niets.
+8 Een computer leren denken als een speler
+9 Om het op te lossen moesten we het eerst kunnen meten. "Moeilijk" is een gevoel, dus bouwden we een solver die puzzels oplost zoals mensen dat doen, in drie stappen:
+10 <strong>Zien.</strong> Zetten waar je niet over hoeft na te denken. Een stip met maar één vrije buur moet daarheen. Een hoekvakje is altijd het eind van een lijn of een bocht.
+11 <strong>Denken.</strong> "Wat als deze lijn naar links gaat?" Je probeert het in je hoofd, en loopt het dood, dan weet je dat hij de andere kant op moet. Elke keer dat de solver zo'n stap nodig heeft, telt het level als iets moeilijker.
+12 <strong>Gokken.</strong> Als ook vooruitdenken geen antwoord geeft, moet je iets proberen en terug als het mislukt. Dit telt het zwaarst.
+13 De solver maakt daar één score van. Een level dat hij oplost door alleen te kijken, zit dicht bij nul. Dat is de puzzel van "één blik" uit die opmerking. Een level met een stuk of tien keer "wat als" scoort veel hoger.
+14 De pakketten opnieuw opgebouwd
+15 Nu we konden meten, zijn we alles nagelopen:
+16 <strong>Classic, Diodes, Portals en Arcade</strong> zijn helemaal opnieuw opgebouwd, elk 100 levels. Elke sector kreeg een doelscore en de levels zijn daarop uitgekozen, dus elke sector is echt een stap omhoog.
+17 <strong>De campagne</strong> hield zijn uitleglevels precies zoals ze waren. De andere 86 levels kregen nieuwe borden met hetzelfde formaat, evenveel kleuren en dezelfde onderdelen, maar nu beoordeeld door de solver.
+18 <strong>Labyrint</strong>, het nieuwe pakket met borden in vormen en muren, is vanaf het begin zo gebouwd. <a href="labyrinth.html">Lees hier meer over Labyrint.</a>
+19 <strong>De dagpuzzel, weekpuzzels, Eindeloos en Time Trial</strong> beoordelen hun puzzels nu ook, op je eigen telefoon, voordat je ze ziet. Bij Eindeloos en Time Trial gaat dat kort, zodat je nooit hoeft te wachten.
+20 <strong>💡 Wat dit betekent als je vastzit.</strong> De meeste levels hebben nu één duidelijk antwoord, en de solver kon er met redeneren komen. Voelt een level alsof je geluk nodig hebt, dan is dat niet zo. Ergens op het bord ligt een vakje met maar één mogelijkheid. Kijk eerst in hoeken, bij doodlopende wegen en in smalle doorgangen.
+21 Een correctie
+22 In een eerder artikel schreven we over <a href="500-handcrafted-puzzles.html">500 handgemaakte puzzels</a>. Zo is het spel begonnen, en daarom deed die opmerking ook een beetje pijn. Onze handen maakten levels die er goed uitzagen, maar bij veel ervan hoefde je niet na te denken.
+23 Nu kiest de solver de puzzels en stellen wij de doelen met de hand af: hoe moeilijk elke sector moet zijn, waar het harder mag gaan en waar je even op adem komt. Dat is volgens ons een betere verdeling: de computer meet, en wij bepalen wat leuk is.
+24 Was het de moeite waard?
+25 Toen de nieuwe levels weer getest werden, werd de opmerking: <em>"De moeilijkheid is zoveel beter."</em> Daar hoopten we op.
+26 Heb je Circuit Trace al eens uitgespeeld? Kijk dan nog eens. De nummers van de levels zijn hetzelfde, maar de borden erachter zijn nieuw.
+27 Lees meer over het spel op de pagina <a href="../features.html">Functies</a>, of <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">werk Circuit Trace bij</a> en probeer nog eens een laat level van de campagne.

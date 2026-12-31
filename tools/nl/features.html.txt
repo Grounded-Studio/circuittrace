@@ -1,0 +1,101 @@
+0 <a href="features.html" class="active">Functies</a>
+1 <a href="./">🏠 Home</a> <a href="features.html">✨ Functies</a> <a href="modes.html">🎮 Modi</a><a href="daily/">🧩 Dagpuzzel</a><a href="themes.html">🌈 Thema's &amp; FX</a> <a href="editor.html">🎨 Puzzel-editor</a> <a href="support.html">💬 Support</a><a href="contact.html">✉️ Contact</a> <a href="press.html">📰 Pers</a> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">⬇️ Downloaden</a>
+2 Functies
+3 Functies
+4 Alles wat er in dit puzzelspel zit.
+5 Een rondleiding langs elke functie, elke spelregel en alle kleine dingen die het fijn maken.
+6 De basis
+7 Waar het om draait
+8 De puzzels zelf. Rustig, mooi en nooit te makkelijk.
+9 700+ puzzels die je laten nadenken
+10 Elk level is gecontroleerd door een solver die speelt als een mens: hij moet redeneren, niet alleen kijken. Borden die je in één oogopslag doorziet, vallen af. Zo is elke sector echt een stap moeilijker dan de vorige.
+11 Bediening met één vinger
+12 Tik en sleep om te tekenen. Laat los om een lijn te beëindigen. Meer is het niet. Werkt prima met één hand, in de bus, in bed of bij de koffie.
+13 Drie sterren per level
+14 Je verdient ★★★ door een puzzel op te lossen zonder ongedaan maken of opnieuw beginnen, en binnen het aantal zetten. Perfecte potjes leveren extra prestaties op.
+15 Zo vaak proberen als je wilt
+16 Geen levens. Geen wachttijden. Vast? Begin meteen opnieuw. Geen energie en niets om over te slaan tegen betaling.
+17 Ongedaan maken en hints
+18 Ongedaan maken haalt je laatste lijn weg. Een hint toont de hele volgende lijn van de kleur die je het laatst aanraakte: genoeg om verder te kunnen, zonder alles te verklappen.
+19 Uitleg die je speelt
+20 Nieuwe spelers leren de regels door ze te doen. Geen lappen tekst, gewoon spelen.
+21 Spelmodi
+22 Negen manieren om te spelen
+23 Van de campagne met 100 levels tot eindeloos nieuwe puzzels en sprints van 60 seconden.
+24 Circuit Trace-campagne
+25 100 levels in 10 sectoren. Elke sector brengt iets nieuws en wordt een stapje moeilijker.
+27 100 pure flow puzzels zonder extra regels. De rustige versie.
+29 100 puzzels met pijlen in één richting. Eerst denken, dan tekenen.
+31 100 teleportpuzzels. Gekoppelde portals laten je lijn over het bord springen.
+33 100 puzzels waarin alles samenkomt. Voor wie het spel in de vingers heeft.
+34 100 levels op borden in vormen (ringen, torens, kastelen), met gaten waar je omheen moet en lichtgevende muren waar je lijnen niet door kunnen.
+35 3D-kubus <span class="badge badge-orange" style="font-size:.7rem;vertical-align:middle;">Nieuw</span>
+36 100 levels op alle zes kanten van een kubus. Veeg om hem te draaien en trek je lijnen om de randen heen, naar kanten die je nog niet ziet.
+37 Eindeloos
+38 Onbeperkt nieuwe puzzels van 5×5 tot 8×8, in zeven moeilijkheden. Kies er een en ga door zolang je wilt.
+39 Expert
+40 Meteen een willekeurige puzzel uit sector 8 of 9. Proef hoe pittig het einde van de campagne is, zonder die eerst vrij te spelen.
+41 <a href="modes.html" class="btn btn-secondary">Alle modi uitgelegd →</a>
+42 Voortgang &amp; beloningen
+43 Elke puzzel brengt je verder
+44 XP in elke modus, een rang om in te klimmen en doelen voor elke dag. Alle beloningen verdien je, ze zijn nooit te koop.
+45 Jouw rang <span class="badge badge-orange" style="font-size:.7rem;vertical-align:middle;">Nieuw</span>
+46 50 rangen van Brons tot Legende, daarna een ster per 1500 XP. Speel titels, zes win-animaties, profielranden en kaartachtergronden vrij. <a href="blog/player-rank.html">Zo werkt het →</a>
+47 Dagopdrachten <span class="badge badge-orange" style="font-size:.7rem;vertical-align:middle;">Nieuw</span>
+48 Elke dag drie kleine opdrachten, +30 XP per stuk en +50 XP extra als je ze alle drie haalt. Houd je reeks vol.
+49 Stroomnet <span class="badge badge-orange" style="font-size:.7rem;vertical-align:middle;">Nieuw</span>
+50 Je campagne als stad bij nacht: elk opgelost level zet een gebouw aan, en bij elke afgeronde wijk gaat er een golf van licht doorheen. <a href="blog/daily-quests-power-grid-mastery.html">Bekijk het →</a>
+51 Maand-event
+52 Elke maand zeven speciale puzzels die één voor één opengaan, met extra XP en een stempel die je alleen die maand kunt halen.
+53 Sneller dan de rest?
+54 Na de dagpuzzel zie je hoe snel je was vergeleken met iedereen die vandaag speelde, op basis van een anonieme telling.
+55 Meesterschap
+56 Haal 3 sterren op elk level van een pakket en het wordt goud: een MASTER-tegel, een gouden vlag in je profiel en +200 XP.
+57 Dagelijks &amp; tegen elkaar
+58 Elke dag iets nieuws
+59 Nieuwe puzzels, wereldwijde uitdagingen en ranglijsten om in te klimmen.
+60 Elke dag één nieuwe puzzel van 6×6. Iedereen speelt hetzelfde bord. Deel je tijd met je vrienden.
+61 Weekpuzzels
+62 Zes nieuwe puzzels per week. Van maandag tot zaterdag gaat er elke dag een open, van opwarmer tot expert.
+63 Een sprint van 60 seconden. Los zoveel mogelijk puzzels op en jaag op je beste score van vandaag en van altijd.
+64 27 prestaties om te halen. Drie wereldwijde ranglijsten: dagpuzzel, Time Trial en Eindeloos. Inloggen hoeft niet.
+65 Stroomduel <span class="badge badge-orange" style="font-size:.7rem;vertical-align:middle;">Nieuw</span>
+66 Live spelen met 2 tot 4 spelers, online of op dezelfde wifi. Race, val elkaar aan of los samen één groot bord op. <a href="blog/wire-duel-online-multiplayer.html">Online spelen</a> · <a href="blog/wire-duel-friends-list.html">Vriendenlijst</a> · <a href="blog/wire-duel-wifi-multiplayer.html">Zelfde wifi</a>
+67 Statistieken
+68 Zie hoeveel je hebt opgelost, je perfecte reeksen, je records en je voortgang per sector. Alles op je eigen toestel, zonder account.
+69 Vrienden uitnodigen met een link
+70 Stuur je eigen uitnodigingslink. Je vriend tikt erop, tikt op VRIEND TOEVOEGEN en jullie zijn verbonden. Geen code om te typen (korte codes werken ook nog).
+71 Duels &amp; revanches
+72 Daag één vriend of iedereen tegelijk uit vanaf het winscherm, met de dagpuzzel of een Time Trial. Verloren? Tik op ↻ voor een revanche. Bij elke vriend zie je de onderlinge stand.
+73 Weekranglijst met vrienden
+74 DEZE WEEK zet jou en je vrienden op volgorde van beste Time Trial en opgeloste dagpuzzels. Elke maandag begint hij opnieuw. <a href="blog/friend-invites-and-duels.html">Zo werkt het →</a>
+75 Zelf maken
+76 Bouw en deel je eigen puzzels.
+77 Met de ingebouwde puzzel-editor word je zelf maker. Ontwerp puzzels, bewaar ze, daag vrienden uit met een korte code of publiceer in de Community.
+78 <span style="color: var(--magenta); font-weight: 700;">→</span><span><strong>Borden van 5×5 tot 8×8</strong>: kies je formaat</span>
+79 <span style="color: var(--magenta); font-weight: 700;">→</span><span><strong>Alles meteen beschikbaar</strong>: tot 8 kleuren, diodes, portals, sterren en checkpoints</span>
+80 <span style="color: var(--magenta); font-weight: 700;">→</span><span><strong>Directe controle</strong>: je weet of hij oplosbaar is voordat je hem deelt</span>
+81 <span style="color: var(--magenta); font-weight: 700;">→</span><span><strong>Bibliotheek met 5 plekken</strong>: bewaren, aanpassen, opnieuw delen</span>
+82 <span style="color: var(--magenta); font-weight: 700;">→</span><span><strong>Korte codes</strong>: formaat <code class="mono">CT-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code></span>
+83 <span style="color: var(--magenta); font-weight: 700;">→</span><span><strong>Community</strong>: publiceer je puzzels, blader door NIEUW en TOP, verzamel likes</span>
+84 Alles over de editor →
+85 Fijn in gebruik
+86 Met zorg gemaakt
+87 De kleine dingen waardoor je graag terugkomt.
+88 6 talen
+89 English · Nederlands · Deutsch · Français · Español · Português. Alle teksten, hints en uitleg zijn volledig vertaald.
+90 Offline speelbaar
+91 Volledig te spelen zonder internet. Inloggen is nooit verplicht.
+92 Respect voor je privacy
+93 Geen volgcookies, geen trucjes, geen verkoop van gegevens. Alleen anonieme spelstatistieken. Play Games en Vrienden zet je zelf aan. <a href="privacy.html">Lees meer</a>.
+94 Slimme hints
+95 Een hint toont de hele volgende lijn van de kleur die je het laatst aanraakte, niet maar één stap. Hulp zonder de puzzel te verklappen.
+96 Advertenties weg
+97 Met één optionele aankoop van €3.99 zijn alle advertenties voorgoed weg. Alle 700+ puzzels zijn gratis en advertenties komen alleen tussen campagnelevels. Extra's zoals Cube Pro en hint-pakketten zijn optioneel.
+98 Beoordelen in de app
+99 Een rustige vraag om een beoordeling via Google Play zelf. Geen opdringerige meldingen, en pas als je echt een eind op weg bent.
+100 13 thema's en visuele FX
+101 Geef het hele spel een andere kleur, verdien thema's met sterren of laat het bord oplichten met de effecten Neon Circuit en Hyper Grid.
+106 <a href="themes.html" class="btn btn-primary">Bekijk de thema's &amp; FX →</a>
+107 Klaar om te spelen?
+108 700+ puzzels. 9 modi. Puzzel-editor. Allemaal gratis op Google Play.

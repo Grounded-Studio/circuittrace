@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Communitypuzzels: maken, publiceren, spelen | Circuit Trace</title>
+    <meta name="description" content="Circuit Trace heeft een Community. Zo maak je een puzzel in de Creator, publiceer je hem voor alle spelers en vind je de beste borden van anderen.">
+    <link rel="canonical" href="https://circuittrace.app/nl/blog/community-puzzels.html">
+    <link rel="alternate" hreflang="en" href="https://circuittrace.app/blog/community-puzzles.html">
+    <link rel="alternate" hreflang="nl" href="https://circuittrace.app/nl/blog/community-puzzels.html">
+    <link rel="alternate" hreflang="x-default" href="https://circuittrace.app/blog/community-puzzles.html">
+    <script src="/assets/js/lang.js?v=1"></script>
+    <link rel="icon" type="image/png" href="../../assets/icons/icon64.png">
+    <meta name="theme-color" content="#FAFAF8">
+    <meta property="og:title" content="Communitypuzzels: maak ze, publiceer ze en zie hoe anderen ze spelen">
+    <meta property="og:description" content="Ooit zeiden we dat de puzzel-editor nooit een galerij zou krijgen. Waarom we van gedachten veranderden, en hoe de Community werkt.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://circuittrace.app/nl/blog/community-puzzels.html">
+    <meta property="og:image" content="https://circuittrace.app/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Communitypuzzels: maak ze, publiceer ze en zie hoe anderen ze spelen", "image": "https://circuittrace.app/assets/img/community-feed.webp", "author": {"@type": "Organization", "name": "Grounded Studio"}, "publisher": {"@type": "Organization", "name": "Grounded Studio", "logo": {"@type": "ImageObject", "url": "https://circuittrace.app/assets/icons/icon512.png"}}, "datePublished": "2026-10-28", "inLanguage": "nl"}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
+    <link rel="stylesheet" href="../../assets/css/style.css?v=20261116b">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://circuittrace.app/nl/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://circuittrace.app/nl/blog/"}, {"@type": "ListItem", "position": 3, "name": "Communitypuzzels", "item": "https://circuittrace.app/nl/blog/community-puzzels.html"}]}</script>
+    <style>
+        .post-shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin: 28px auto 12px; max-width: 560px; }
+        .post-shots figure { margin: 0; }
+        .post-shots img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.35); }
+        .post-shots figcaption { margin-top: 10px; text-align: center; font-size: .88rem; color: var(--ink-mute); }
+        .post-shots figcaption strong { display: block; color: var(--ink); font-size: .95rem; }
+        .post-steps { counter-reset: step; list-style: none; margin: 24px 0 !important; padding: 0; }
+        .post-steps li { counter-increment: step; position: relative; padding: 4px 0 14px 56px; margin: 0 !important; }
+        .post-steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 38px; height: 38px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+        .post-tip { background: var(--bg-soft); border: 1px solid var(--border); border-left: 4px solid var(--cyan); border-radius: 14px; padding: 18px 22px; margin: 28px 0; }
+        .post-tip p:last-child { margin-bottom: 0; }
+    </style>
+<!-- xp-css:start --><style>.xp{padding:40px 20px;border-top:1px solid rgba(127,127,127,.2);color:inherit;font-family:inherit}
+.xp-in{max-width:1080px;margin:0 auto}
+.xp-h{margin:0 0 16px;text-align:center;font-size:1.05rem;font-weight:700;line-height:1.3}
+.xp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+a.xp-card{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.2);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+a.xp-card:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.45)}
+.xp-card img{width:48px;height:48px;border-radius:12px;flex:0 0 48px;margin:0}
+.xp-t{display:block;font-weight:700;font-size:.98rem;line-height:1.25}
+.xp-d{display:block;margin-top:3px;font-size:.84rem;line-height:1.4;opacity:.75}
+.xp-note{margin:14px 0 0;text-align:center;font-size:.78rem;opacity:.65}
+.xp-note a{color:inherit}
+.xp [data-xp-lang]{display:none}
+html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lang="en"]{display:block}</style><!-- xp-css:end -->
+</head>
+<body>
+
+<nav>
+    <div class="c nav-inner">
+        <a href="../" class="nav-logo"><img decoding="async" width="96" height="96" src="../../assets/img/logo-96.webp" alt=""><span>Circuit Trace</span></a>
+        <ul class="nav-links">
+            <li><a href="../">Home</a></li>
+            <li><a href="../features.html">Functies</a></li>
+            <li><a href="../modes.html">Modi</a></li><li><a href="../daily/">Dagpuzzel</a></li>
+            <li><a href="../themes.html">Thema's</a></li>
+            <li><a href="../editor.html">Editor</a></li>
+            <li><a href="../support.html">Support</a></li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="nav-cta">Downloaden →</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mob-menu" id="mobMenu"><a href="../">🏠 Home</a><a href="../features.html">✨ Functies</a><a href="../modes.html">🎮 Modi</a><a href="../daily/">🧩 Dagpuzzel</a><a href="../themes.html">🌈 Thema's &amp; FX</a><a href="../editor.html">🎨 Puzzel-editor</a><a href="../achievements.html">🏆 Prestaties</a><a href="../support.html">💬 Support</a><a href="../contact.html">✉️ Contact</a><a href="./">📝 Blog</a> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">⬇️ Downloaden</a></div>
+
+<nav class="breadcrumbs" aria-label="Kruimelpad"><div class="c"><ol><li><a href="../">Home</a></li><li><a href="./">Blog</a></li><li aria-current="page">Communitypuzzels</li></ol></div></nav>
+
+<header class="page-header">
+    <div class="c">
+        <span class="badge badge-cyan">Nieuwe functie</span>
+        <h1>Communitypuzzels: maak ze, publiceer ze en zie hoe anderen ze spelen.</h1>
+        <p>📅 28 oktober 2026 · ⏱ 6 min lezen · ✍️ Grounded Studio</p>
+    </div>
+</header>
+
+<section class="section">
+    <div class="c">
+        <div class="prose">
+            <p style="background:var(--bg-soft);border-left:4px solid var(--cyan);padding:14px 18px;border-radius:10px;"><strong>Update, november 2026:</strong> Circuit Trace heeft nu 700+ puzzels in 7 pakketten van 100 levels, waaronder <a href="../modes/labyrinth.html">Labyrint</a> en de <a href="../modes/3d-cube.html">3D-kubus</a>, verdeeld over <a href="../modes.html">9 spelmodi</a>. Dit artikel is geschreven toen het er 500 waren.</p>
+
+            <p>Een paar weken geleden schreven we over <a href="zo-ontwierpen-we-de-puzzel-editor.html">hoe we de puzzel-editor ontwierpen</a>. Bij "wat eruit ging" stond een stellige zin: geen galerij met puzzels van spelers. Te veel werk aan servers, te veel toezicht, en het zou ten koste gaan van puzzels delen met je echte vrienden.</p>
+
+            <p>Tja. We zijn van gedachten veranderd.</p>
+
+            <h2>Waarom we het toch hebben gebouwd</h2>
+
+            <p>Deelcodes werkten. Mensen maakten puzzels en stuurden ze naar vrienden en familie. Maar een echt goede puzzel bereikte drie mensen en dan hield het op. Dat vonden we zonde.</p>
+
+            <p>Een deelcode bereikt de mensen die je al kent. Sommige puzzels verdienen een groter publiek. Daarom heeft de Creator nu een tweede uitgang: naast een code naar één vriend sturen, kun je je puzzel publiceren voor <strong>alle spelers van Circuit Trace</strong>.</p>
+
+            <div class="post-shots">
+                <figure><img decoding="async" loading="lazy" width="360" height="803" src="../../assets/img/community-publish.webp" alt="Een puzzel publiceren in de Community van Circuit Trace"><figcaption><strong>Publiceren</strong>Geef hem een naam, één tik en hij staat online</figcaption></figure>
+                <figure><img decoding="async" loading="lazy" width="360" height="803" src="../../assets/img/community-feed.webp" alt="De lijst met puzzels in de Community van Circuit Trace"><figcaption><strong>Community</strong>Nieuw, Top en je eigen puzzels</figcaption></figure>
+            </div>
+
+            <h2>Van leeg bord tot gepubliceerd in een paar minuten</h2>
+
+            <ol class="post-steps">
+                <li><strong>Open de Creator.</strong> Ga in het hoofdmenu naar <strong>SPELMODI → CREATOR</strong> en tik op <strong>MAAK EEN PUZZEL</strong>. Kies een bord van 5×5 tot 8×8.</li>
+                <li><strong>Zet je paren neer.</strong> Tik op een kleur en daarna op twee vakjes. Wil je het lastiger maken, voeg dan diodes, portals, sterren of checkpoints toe uit de werkbalk.</li>
+                <li><strong>CONTROLEER.</strong> Dezelfde solver die elk campagnelevel nakijkt, vertelt je meteen of je puzzel op te lossen is.</li>
+                <li><strong>Speel hem zelf met TEST.</strong> Dit moet: je lost je eigen puzzel één keer op voordat je hem kunt publiceren. Lukt het jou niet, dan hoeft een ander het ook niet te proberen.</li>
+                <li><strong>Geef hem een naam en publiceer.</strong> Tik op <strong>DELEN</strong>, geef je puzzel een naam en tik op <strong>PUBLICEER IN COMMUNITY</strong>. Klaar. Iedereen kan hem spelen.</li>
+            </ol>
+
+            <div class="post-tip">
+                <p><strong>💡 Waarom de TEST verplicht is.</strong> De solver kan bewijzen dat een puzzel oplosbaar is, maar niet dat hij eerlijk is voor een mens. Elke maker eerst het eigen bord laten verslaan is het simpelste filter dat we konden bedenken. Zo blijft de lijst vrij van nachtmerries die "in theorie" kunnen.</p>
+            </div>
+
+            <h2>Rondkijken in de Community</h2>
+
+            <p>Open <strong>CREATOR → COMMUNITY</strong> en je ziet drie tabbladen:</p>
+
+            <ul>
+                <li><strong>✨ NIEUW</strong>: de nieuwste puzzels, vers van andere spelers.</li>
+                <li><strong>❤️ TOP</strong>: de puzzels met de meeste likes, de beste plek om te beginnen.</li>
+                <li><strong>👤 MIJN</strong>: alles wat jij hebt gepubliceerd, met likes en hoe vaak het gespeeld is.</li>
+            </ul>
+
+            <p>Met filters voor het formaat (5×5, 6×6, 7×7, 8×8) kies je een korte opwarmer of een echte hersenkraker. Op elke kaart staan de naam van de puzzel, de maker, het formaat en twee getallen: <strong>♡ likes</strong> en <strong>▶ keer gespeeld</strong>.</p>
+
+            <p>Tik op een kaart om te spelen. Als je hem oplost, vraagt het spel of je hem leuk vond. Met één tik geef je de maker een like. Die likes brengen een puzzel omhoog in TOP, dus een goede puzzel van een gloednieuwe speler kan bovenaan komen.</p>
+
+            <h2>We houden het vriendelijk</h2>
+
+            <p>Een openbare lijst heeft een paar regels nodig, en die hebben we simpel gehouden:</p>
+
+            <ul>
+                <li><strong>Namen worden gefilterd.</strong> Namen van puzzels en spelers worden gecontroleerd voor het publiceren, en beledigende namen gaan eruit.</li>
+                <li><strong>Melden.</strong> Zie je iets wat niet kan? Meld het. Voor jou verdwijnt het meteen, en bij genoeg meldingen voor iedereen.</li>
+                <li><strong>Blokkeren.</strong> Wil je de puzzels van een bepaalde maker niet zien? Blokkeer de maker en ze zijn weg uit je lijst.</li>
+                <li><strong>Jij houdt de controle.</strong> Toch spijt van een puzzel? Haal hem op elk moment weg uit de community via MIJN. Je kunt maximaal 20 puzzels tegelijk gepubliceerd hebben.</li>
+            </ul>
+
+            <p>Er zijn geen reacties en er is geen chat, en dat is met opzet. Het enige wat spelers elkaar kunnen sturen is een like, en zo willen we het graag.</p>
+
+            <h2>Wat dit voor het spel betekent</h2>
+
+            <p>We maakten 500 puzzels met de hand. Dat klinkt als veel, tot je een speler ontmoet die ze allemaal perfect heeft. Door de Community raakt Circuit Trace nooit echt op: elke dag komen er borden bij van mensen die het spel net zo goed kennen als wij, en soms beter.</p>
+
+            <p>En heb je ooit naar een level gekeken en gedacht: <em>"ik kan een gemenere maken dan deze"</em>? Dan is dit je kans om het te bewijzen.</p>
+
+            <hr>
+
+            <p>Lees meer over het gereedschap op de pagina <a href="../editor.html">Puzzel-editor</a>, of <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">installeer Circuit Trace</a> en publiceer vandaag je eerste puzzel.</p>
+
+        </div>
+    </div>
+</section>
+
+<!-- xp:start --><section class="xp" aria-label="Try our other apps"><div class="xp-in"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pawn race with cards. Free on Google Play.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></section><!-- xp:end -->
+<footer>
+    <div class="c">
+        <div class="foot-grid">
+            <div class="foot-brand"><img decoding="async" width="96" height="96" src="../../assets/img/logo-96.webp" alt="Circuit Trace-logo"><p class="foot-name">Circuit Trace</p><p>Minimalistisch flow-puzzelspel van Grounded Studio.</p></div>
+            <div class="foot-col"><p class="foot-h">Product</p><ul><li><a href="../features.html">Functies</a></li><li><a href="../modes.html">Spelmodi</a></li><li><a href="../themes.html">Thema's &amp; FX</a></li><li><a href="../editor.html">Puzzel-editor</a></li><li><a href="../achievements.html">Prestaties</a></li><li><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">Downloaden</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Info</p><ul><li><a href="../support.html">Support &amp; FAQ</a></li><li><a href="../press.html">Perskit</a></li><li><a href="./">Blog</a></li><li><a href="https://grounded-studio.app" target="_blank">Grounded Studio</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Juridisch</p><ul><li><a href="../privacy.html">Privacybeleid</a></li><li><a href="../terms.html">Gebruiksvoorwaarden</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+        </div>
+        <div class="foot-bottom"><div>© 2026 Grounded Studio · <a href="../../blog/community-puzzles.html" class="lang-switch" hreflang="en" lang="en">English</a></div><div class="foot-socials"><a href="https://tiktok.com/@circuit_trace" target="_blank">🎵</a><a href="https://instagram.com/circuittracegame" target="_blank">📸</a><a href="https://facebook.com/profile.php?id=61594812523243" target="_blank">📘</a><a href="https://www.youtube.com/@CircuitTraceGame" target="_blank" aria-label="YouTube">▶️</a><a href="https://linktr.ee/grounded_studio" target="_blank" rel="noopener" aria-label="Alle links" title="Alle links">🔗</a></div></div>
+    </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=20261026b" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6dda600516274b5c81183e09a94936a2"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/assets/js/xmas.js?v=20261228" data-flake="#8fb3e0" defer></script>
+</body>
+</html>

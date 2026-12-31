@@ -1,0 +1,19 @@
+0 De rustige modus
+1 Classic: pure flow puzzels
+2 Gekleurde stippen, één vinger, geen extra regels. Classic is het oorspronkelijke idee en verder niets.
+3 Verbind elk paar gelijke stippen met een lijn. Lijnen mogen elkaar niet kruisen en in elk vakje past maar één lijn. Dat zijn alle regels.
+4 In Classic hoef je alleen de paren te verbinden om een level te halen. Elk vakje vullen levert de derde ster op. Je speelt het dus ontspannen, of je gaat voor het perfecte bord.
+5 Zijn flow puzzels nieuw voor je, dan is dit na de eerste campagnelevels de beste plek om te beginnen.
+6 ✓ Borden van 5×5 tot 10×10
+7 ✓ Geen pijlen, portals of muren
+8 Sectoren
+9 Tips voor Classic
+10 Lijnen langs de rand zijn zelden fout. Als je de rand volgt, blijft het midden vrij voor de rest.
+11 Ga je voor drie sterren? Zie elk leeg hoekje als een waarschuwing: er moet nog ergens een lijn doorheen.
+12 Zitten twee lijnen elkaar steeds in de weg, teken dan de andere eens eerst.
+13 Wat is het verschil tussen Classic en de campagne? [+]
+14 Classic heeft geen extra onderdelen, alleen paren om te verbinden. In de campagne komen er onderweg sterren, checkpoints, diodes en portals bij.
+15 Moet ik in Classic het hele bord vullen? [+]
+16 Nee. Als alle paren verbonden zijn, heb je het level gehaald. Elk vakje vullen geeft de derde ster.
+17 Hoe groot worden de borden? [+]
+18 In de laatste sector speel je op 10×10 met maximaal 9 paren.

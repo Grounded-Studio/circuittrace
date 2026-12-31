@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zo maakten we 500 flow puzzels met de hand | Circuit Trace</title>
+    <meta name="description" content="Hoe elk level van Circuit Trace ontstond, en waarom we 500 puzzels in 5 modi met de hand maakten in plaats van met een algoritme.">
+    <link rel="canonical" href="https://circuittrace.app/nl/blog/500-handgemaakte-puzzels.html">
+    <link rel="alternate" hreflang="en" href="https://circuittrace.app/blog/500-handcrafted-puzzles.html">
+    <link rel="alternate" hreflang="nl" href="https://circuittrace.app/nl/blog/500-handgemaakte-puzzels.html">
+    <link rel="alternate" hreflang="x-default" href="https://circuittrace.app/blog/500-handcrafted-puzzles.html">
+    <script src="/assets/js/lang.js?v=1"></script>
+    <link rel="icon" type="image/png" href="../../assets/icons/icon64.png">
+    <meta name="theme-color" content="#FAFAF8">
+    <meta property="og:title" content="Zo maakten we 500 flow puzzels met de hand | Circuit Trace">
+    <meta property="og:description" content="Waarom we 500 puzzels met de hand maakten in plaats van met een algoritme.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://circuittrace.app/assets/og-image.jpg">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "500 handgemaakte puzzels: zo ontstonden ze", "author": {"@type": "Organization", "name": "Grounded Studio"}, "publisher": {"@type": "Organization", "name": "Grounded Studio", "logo": {"@type": "ImageObject", "url": "https://circuittrace.app/assets/icons/icon512.png"}}, "datePublished": "2026-10-18", "inLanguage": "nl"}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
+    <link rel="stylesheet" href="../../assets/css/style.css?v=20261116b">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://circuittrace.app/nl/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://circuittrace.app/nl/blog/"}, {"@type": "ListItem", "position": 3, "name": "500 handgemaakte puzzels", "item": "https://circuittrace.app/nl/blog/500-handgemaakte-puzzels.html"}]}</script>
+<!-- xp-css:start --><style>.xp{padding:40px 20px;border-top:1px solid rgba(127,127,127,.2);color:inherit;font-family:inherit}
+.xp-in{max-width:1080px;margin:0 auto}
+.xp-h{margin:0 0 16px;text-align:center;font-size:1.05rem;font-weight:700;line-height:1.3}
+.xp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+a.xp-card{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.2);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+a.xp-card:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.45)}
+.xp-card img{width:48px;height:48px;border-radius:12px;flex:0 0 48px;margin:0}
+.xp-t{display:block;font-weight:700;font-size:.98rem;line-height:1.25}
+.xp-d{display:block;margin-top:3px;font-size:.84rem;line-height:1.4;opacity:.75}
+.xp-note{margin:14px 0 0;text-align:center;font-size:.78rem;opacity:.65}
+.xp-note a{color:inherit}
+.xp [data-xp-lang]{display:none}
+html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lang="en"]{display:block}</style><!-- xp-css:end -->
+</head>
+<body>
+
+<nav>
+    <div class="c nav-inner">
+        <a href="../" class="nav-logo"><img decoding="async" width="96" height="96" src="../../assets/img/logo-96.webp" alt=""><span>Circuit Trace</span></a>
+        <ul class="nav-links">
+            <li><a href="../">Home</a></li>
+            <li><a href="../features.html">Functies</a></li>
+            <li><a href="../modes.html">Modi</a></li><li><a href="../daily/">Dagpuzzel</a></li>
+            <li><a href="../themes.html">Thema's</a></li>
+            <li><a href="../editor.html">Editor</a></li>
+            <li><a href="../support.html">Support</a></li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="nav-cta">Downloaden →</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mob-menu" id="mobMenu"><a href="../">🏠 Home</a><a href="../features.html">✨ Functies</a><a href="../modes.html">🎮 Modi</a><a href="../daily/">🧩 Dagpuzzel</a><a href="../themes.html">🌈 Thema's &amp; FX</a><a href="../editor.html">🎨 Puzzel-editor</a><a href="../achievements.html">🏆 Prestaties</a><a href="../support.html">💬 Support</a><a href="../contact.html">✉️ Contact</a><a href="./">📝 Blog</a> <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">⬇️ Downloaden</a></div>
+
+<nav class="breadcrumbs" aria-label="Kruimelpad"><div class="c"><ol><li><a href="../">Home</a></li><li><a href="./">Blog</a></li><li aria-current="page">500 handgemaakte puzzels</li></ol></div></nav>
+
+<header class="page-header">
+    <div class="c">
+        <span class="badge badge-green">Puzzels ontwerpen</span>
+        <h1>500 handgemaakte puzzels.</h1>
+        <p>📅 18 oktober 2026 · ⏱ 6 min lezen · ✍️ Grounded Studio</p>
+    </div>
+</header>
+
+<section class="section">
+    <div class="c">
+        <div class="prose">
+            <p style="background:var(--bg-soft);border-left:4px solid var(--cyan);padding:14px 18px;border-radius:10px;"><strong>Update, november 2026:</strong> Circuit Trace heeft nu 700+ puzzels in 7 pakketten van 100 levels, waaronder <a href="../modes/labyrinth.html">Labyrint</a> en de <a href="../modes/3d-cube.html">3D-kubus</a>, verdeeld over <a href="../modes.html">9 spelmodi</a>. Dit artikel gaat over hoe de eerste 500 zijn gemaakt.</p>
+            <div style="background:var(--bg-soft);border:1px solid var(--border);border-left:4px solid var(--purple);border-radius:14px;padding:18px 22px;margin:0 0 28px;">
+                <p style="margin:0;"><strong>Update, november 2026:</strong> we hebben de pakketten inmiddels opnieuw opgebouwd met een solver die meet hoeveel denkwerk een level kost. Lees <a href="waarom-onze-puzzels-moeilijker-werden.html">waarom onze puzzels moeilijker werden</a>.</p>
+            </div>
+
+            <p>Circuit Trace verscheen met 500 handgemaakte puzzels. Vijf modi, elk 100 levels. Elke puzzel is door een mens neergezet, getest, opnieuw gespeeld en daarna gehouden of weggegooid. Die mens was ik.</p>
+
+            <p>Dit is waarom we het zo deden, en hoe dat er in de praktijk uitziet.</p>
+
+            <h2>Waarom niet gewoon laten maken door de computer?</h2>
+
+            <p>We hebben een generator. Die gebruiken we voor Eindeloos: oneindig veel nieuwe puzzels, op elk formaat van 5×5 tot 9×9. Wie "nog eentje dan" wil, kan altijd door.</p>
+
+            <p>Maar de campagne is anders. Die moet je puzzel voor puzzel iets <em>leren</em>. Een generator weet niet dat je juist in level 23 voor het eerst moet voelen hoe sterren en checkpoints samenwerken. En ook niet dat level 47 het level moet zijn waarin je twee keer vastloopt en dan opeens die mooie truc met de diode ziet.</p>
+
+            <p>Een generator kan puzzels maken die <em>oplosbaar</em> zijn. Alleen een mens kan puzzels maken die je op het juiste moment het juiste leren.</p>
+
+            <h2>Zo zit een sector in elkaar</h2>
+
+            <p>De campagne van 100 levels is verdeeld in 10 sectoren van 10 levels. Elke sector heeft één taak: iets nieuws laten zien zonder je te overladen.</p>
+
+            <ul>
+                <li><strong>Sector 1-2:</strong> pure flow. Stippen en lijnen. Verder niets.</li>
+                <li><strong>Sector 3-4:</strong> sterren (een extra doel) en de regel dat elk vakje gevuld moet zijn.</li>
+                <li><strong>Sector 5-6:</strong> checkpoints: lijnen moeten langs bepaalde vakjes.</li>
+                <li><strong>Sector 7-8:</strong> diodes met één richting. Opeens telt de richting mee.</li>
+                <li><strong>Sector 9-10:</strong> portals, en alles door elkaar.</li>
+            </ul>
+
+            <p>Binnen een sector hebben de 10 puzzels hun eigen opbouw: 2 makkelijke om het nieuwe te leren, 4 gemiddelde die het combineren met wat je al kende, 3 moeilijke om je uit te dagen, en op level 10 "de grote", waarin alles uit de sector terugkomt.</p>
+
+            <h2>Hoe één puzzel ontstaat</h2>
+
+            <p>Van begin tot eind gaat dat meestal zo:</p>
+
+            <p><strong>1. Kies de les.</strong> "Dit is sector 5, level 4. Checkpoints zijn nieuw. De les is: als je niet oplet, vechten twee lijnen om hetzelfde checkpoint."</p>
+
+            <p><strong>2. Schets in de editor.</strong> De puzzel-editor openen op mijn telefoon, een bord van 6×6 kiezen, stippen en een checkpoint neerzetten. Kost 2 tot 3 minuten.</p>
+
+            <p><strong>3. Druk op CONTROLEER.</strong> De solver bevestigt dat er minstens één oplossing is. Zo niet, dan verschuif ik stippen. Zijn er volgens de solver te <em>veel</em> oplossingen (daar letten we ook op), dan maak ik het strenger tot er precies één mooie oplossing overblijft.</p>
+
+            <p><strong>4. Zelf spelen.</strong> Ik los hem op zonder naar het antwoord van de solver te kijken. Lukt dat binnen 15 seconden, dan is hij te makkelijk voor sector 5. Lukt het niet in 3 minuten, dan is hij te moeilijk. Precies goed is: "ik moest 30 tot 60 seconden nadenken, en toen ik het zag, moest ik lachen."</p>
+
+            <p><strong>5. Nachtje over slapen.</strong> De volgende dag kijk ik altijd nog een keer. De slimme puzzel van gisteren is vaak de verwarrende van vandaag.</p>
+
+            <p><strong>6. Houden of weggooien.</strong> Ongeveer 1 op de 3 gooi ik weg. Wat overblijft, komt in het spel.</p>
+
+            <h2>Wanneer is een puzzel "mooi"?</h2>
+
+            <p>Goede puzzels hebben een paar dingen gemeen. Geen regels, maar eigenschappen:</p>
+
+            <ul>
+                <li><strong>Achteraf voelt de oplossing logisch.</strong> Je kijkt naar het opgeloste bord en denkt: "natuurlijk, hoe zag ik dat niet." Voelt een oplossing willekeurig, dan wil je de puzzel niet nog eens spelen.</li>
+                <li><strong>Er is precies één oplossing.</strong> Niet ongeveer één. Niet één als je draaien niet meetelt. Eén. Bij een puzzel met meerdere oplossingen lijkt het alsof de maker zijn huiswerk niet af had.</li>
+                <li><strong>De eerste zet die je ziet, moet fout zijn.</strong> De puzzel moet je gevoel minstens één keer te slim af zijn. Werkt het eerste wat je probeert, dan was er geen puzzel.</li>
+                <li><strong>Het bord is niet groter dan nodig.</strong> Een goede puzzel van 6×6 is beter dan een opgeblazen 8×8 vol lege ruimte. Het bord is een beperking, geen schildersdoek.</li>
+            </ul>
+
+            <h2>De modi voelen met opzet anders</h2>
+
+            <p>Elk van de vijf modi met levels moest anders aanvoelen, niet alleen in de regels maar ook in het gevoel:</p>
+
+            <ul>
+                <li><strong>Circuit Trace</strong> is de hoofdmodus. Afwisselend, met een begin en een eind.</li>
+                <li><strong>Classic</strong> is voor het slapengaan. Alleen stippen en lijnen. Geen verrassingen. Na 20 puzzels achter elkaar hoor je rustiger te zijn, niet scherper.</li>
+                <li><strong>Diodes</strong> draait om logica. Je moet redeneren, niet proberen. Meer denken, minder tikken.</li>
+                <li><strong>Portals</strong> draait om ruimte. Je moet lijnen voor je zien tussen vakjes die niet naast elkaar liggen. Daar gebruik je een ander deel van je hersens voor.</li>
+                <li><strong>Arcade</strong> is de vuurproef. Alles kan voorkomen. 100 puzzels die steeds moeilijker worden, voor wie de andere vier modi al onder de knie heeft.</li>
+            </ul>
+
+            <p>Speelt iemand 10 puzzels in Classic en daarna 10 in Arcade, dan moet het voelen als twee verschillende spellen. Dat is de hele reden voor vijf modi in plaats van één grote.</p>
+
+            <h2>Waarom niet meer dan 500?</h2>
+
+            <p>Eerlijk gezegd: omdat 500 al veel is, en omdat puzzelspellen hun ziel verliezen als het alleen nog om aantallen gaat. Honderd echt mooie puzzels zijn altijd beter dan duizend matige.</p>
+
+            <p>De dagpuzzel brengt elke dag een nieuwe puzzel. De weekpuzzels lopen elke week op van maandag tot zaterdag. Met de puzzel-editor maken en delen spelers hun eigen puzzels. En Eindeloos blijft nieuwe borden maken voor wie de campagne uit heeft en meer wil. Zo <em>groeit</em> het aanbod steeds, zonder dat de handgemaakte kern wordt opgeblazen.</p>
+
+            <p>Bij 500 klopte het nog dat elke puzzel mijn volle aandacht had gekregen. Bij meer zou dat niet meer waar zijn.</p>
+
+            <hr>
+
+            <p>Zelf voelen hoe 500 handgemaakte puzzels spelen? <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Installeer Circuit Trace, gratis op Google Play.</a></p>
+
+        </div>
+    </div>
+</section>
+
+<!-- xp:start --><section class="xp" aria-label="Try our other apps"><div class="xp-in"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pawn race with cards. Free on Google Play.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></section><!-- xp:end -->
+<footer>
+    <div class="c">
+        <div class="foot-grid">
+            <div class="foot-brand"><img decoding="async" width="96" height="96" src="../../assets/img/logo-96.webp" alt="Circuit Trace-logo"><p class="foot-name">Circuit Trace</p><p>Minimalistisch flow-puzzelspel van Grounded Studio.</p></div>
+            <div class="foot-col"><p class="foot-h">Product</p><ul><li><a href="../features.html">Functies</a></li><li><a href="../modes.html">Spelmodi</a></li><li><a href="../themes.html">Thema's &amp; FX</a></li><li><a href="../editor.html">Puzzel-editor</a></li><li><a href="../achievements.html">Prestaties</a></li><li><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">Downloaden</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Info</p><ul><li><a href="../support.html">Support &amp; FAQ</a></li><li><a href="../press.html">Perskit</a></li><li><a href="./">Blog</a></li><li><a href="https://grounded-studio.app" target="_blank">Grounded Studio</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Juridisch</p><ul><li><a href="../privacy.html">Privacybeleid</a></li><li><a href="../terms.html">Gebruiksvoorwaarden</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+        </div>
+        <div class="foot-bottom"><div>© 2026 Grounded Studio · <a href="../../blog/500-handcrafted-puzzles.html" class="lang-switch" hreflang="en" lang="en">English</a></div><div class="foot-socials"><a href="https://tiktok.com/@circuit_trace" target="_blank">🎵</a><a href="https://instagram.com/circuittracegame" target="_blank">📸</a><a href="https://facebook.com/profile.php?id=61594812523243" target="_blank">📘</a><a href="https://www.youtube.com/@CircuitTraceGame" target="_blank" aria-label="YouTube">▶️</a><a href="https://linktr.ee/grounded_studio" target="_blank" rel="noopener" aria-label="Alle links" title="Alle links">🔗</a></div></div>
+    </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=20261026b" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6dda600516274b5c81183e09a94936a2"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/assets/js/xmas.js?v=20261228" data-flake="#8fb3e0" defer></script>
+</body>
+</html>

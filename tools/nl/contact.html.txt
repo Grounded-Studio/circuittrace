@@ -1,0 +1,25 @@
+2 Neem contact op
+3 Een vraag, een fout, een idee of pers? Je bericht gaat rechtstreeks naar de maker, en elk bericht wordt gelezen.
+4 Stuur een bericht
+5 Meestal heb je binnen 24 tot 48 uur antwoord.
+6 Naam
+7 E-mail
+8 Onderwerp
+9 Algemene vraag
+10 Fout melden
+11 Idee voor het spel
+12 Aankoop of advertenties
+13 Privacy of gegevens
+14 Pers of zakelijk
+15 Toestel en Android-versie <span class="opt">(handig bij fouten)</span>
+16 Bericht
+17 Gaat rechtstreeks naar onze eigen mailbox. We gebruiken je gegevens alleen om te antwoorden. Zie het <a href="privacy.html">privacybeleid</a>.
+18 Bericht versturen →
+19 Liever mailen?
+20 Je kunt ook rechtstreeks schrijven.
+22 Kopiëren
+23 Snel antwoord
+24 De meeste vragen over advertenties, aankopen, offline spelen en de puzzel-editor staan in de FAQ.
+25 Naar de FAQ →
+26 Volg ons
+27 Nieuwe puzzels, updates en voorproefjes.

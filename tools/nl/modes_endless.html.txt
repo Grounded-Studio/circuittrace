@@ -1,0 +1,27 @@
+0 Eindeloos: het houdt nooit op
+1 Kies een moeilijkheid en ga door. Elke ronde is een gloednieuwe puzzel.
+2 Eindeloos heeft geen levels om af te werken. Je kiest een van de zeven moeilijkheden en het spel bouwt elke ronde een nieuwe puzzel voor je.
+3 Voor als je een pakket uit hebt, of gewoon nog één puzzel wilt in precies het formaat dat je fijn vindt. Weinig tijd? Rustig is zo klaar. Zin in een echte uitdaging? Probeer Legende.
+4 ✓ Onbeperkt nieuwe puzzels
+5 ✓ 7 moeilijkheden
+6 ✓ Borden van 5×5 tot 8×8
+7 ✓ 3 tot 7 kleurparen
+8 Moeilijkheid
+9 Kleuren
+10 Rustig
+11 Ontspannen
+12 Uitdagend
+14 Meester
+15 Grootmeester
+16 Legende
+17 Een moeilijkheid kiezen
+18 Is het spel nieuw voor je? Begin met Rustig of Ontspannen en ga omhoog als de borden makkelijk worden.
+19 Een extra kleur op hetzelfde formaat maakt echt verschil, dus probeer elke stap voordat je naar een groter bord gaat.
+20 Legende is een bord van 8×8 met 7 kleuren. Neem even de tijd om het te lezen voordat je tekent.
+21 Zijn de puzzels in Eindeloos altijd anders? [+]
+22 Ja. Elke ronde is een nieuw gemaakte puzzel.
+23 Kan ik de moeilijkheid wijzigen? [+]
+24 Ja. In het menu van Eindeloos kies je bij elke start een moeilijkheid.
+25 Zitten er diodes of portals in Eindeloos? [+]
+26 Nee. Eindeloos heeft alleen pure flow puzzels, in het formaat en met het aantal kleuren dat jij kiest.
+28 Onbeperkt puzzels, gratis op Google Play.
