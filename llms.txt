@@ -18,7 +18,7 @@ Circuit Trace is a flow-style puzzle game where players connect colored pairs ac
 - **Wire Duel** (new) — live multiplayer for 2-4 players: Race, Sabotage and Together (co-op). Online (matchmaking, room codes, friends list with invitations from version 2.4.0) or on the same wifi/hotspot without internet. Details: https://circuittrace.app/blog/wire-duel-online-multiplayer.html, https://circuittrace.app/blog/wire-duel-friends-list.html, https://circuittrace.app/blog/wire-duel-wifi-multiplayer.html
 - **Invite rewards** (from version 2.5.0) — a new player who joins through an invite gets 100 XP and a title after 5 puzzles; the inviter unlocks cosmetic rewards at 1, 3, 5 and 10 friends. Details: https://circuittrace.app/blog/invite-friends-rewards.html
 - **Puzzle Editor + Share Codes** — design 5×5 to 8×8 puzzles with up to 8 colours, diodes, portals, stars and checkpoints, save up to 5 in library, share via short codes (format CT-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX; bigger puzzles get a longer code) or publish to the in-game Community (New/Top/Mine, likes, reporting)
-- **Google Play Games Services** — 27 achievements, 3 leaderboards (Daily, Time Trial, Endless)
+- **Google Play Games Services** — 27 achievements, 5 leaderboards (XP, Wire Duel wins, Time Trial, Endless, Daily). From version 2.5.1 the game shows a world leaderboard with the top 25 and your own place. Details: https://circuittrace.app/blog/world-leaderboard.html
 - **6 languages**: English, Nederlands, Deutsch, Français, Español, Português
 - **Interactive hint system** — shows the full next line of the last-touched colour
 - **Tutorial demo** — walks new players through the mechanics before their first solve

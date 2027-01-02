@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>All 27 Achievements &amp; Leaderboards | Circuit Trace</title>
-    <meta name="description" content="All 27 Circuit Trace achievements and badges, what unlocks each one, and the Daily, Time Trial and Endless leaderboards on Google Play Games.">
+    <meta name="description" content="All 27 Circuit Trace achievements and badges, what unlocks each one, and the XP, Wire Duel, Time Trial, Endless and Daily leaderboards on Google Play Games.">
     <link rel="canonical" href="https://circuittrace.app/achievements.html">
     <link rel="alternate" hreflang="en" href="https://circuittrace.app/achievements.html">
     <link rel="alternate" hreflang="nl" href="https://circuittrace.app/nl/achievements.html">
@@ -13,7 +13,7 @@
     <link rel="icon" type="image/png" href="assets/icons/icon64.png">
     <meta name="theme-color" content="#FAFAF8">
     <meta property="og:title" content="Achievements & Leaderboards — Circuit Trace">
-    <meta property="og:description" content="All 27 Circuit Trace achievements and badges, what unlocks each one, and the Daily, Time Trial and Endless leaderboards on Google Play Games.">
+    <meta property="og:description" content="All 27 Circuit Trace achievements and badges, what unlocks each one, and the XP, Wire Duel, Time Trial, Endless and Daily leaderboards on Google Play Games.">
     <meta property="og:image" content="https://circuittrace.app/assets/og-image.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
@@ -32,6 +32,7 @@ a.xp-card:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.45)}
 .xp-note a{color:inherit}
 .xp [data-xp-lang]{display:none}
 html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lang="en"]{display:block}</style><!-- xp-css:end -->
+<style>.leaderboards-grid{display:flex;flex-wrap:wrap;justify-content:center}.leaderboards-grid .leaderboard-card{flex:0 1 calc((100% - 56px)/3)}@media(max-width:900px){.leaderboards-grid .leaderboard-card{flex:1 1 100%}}</style>
 </head>
 <body>
 
@@ -60,7 +61,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
 <header class="page-header">
     <div class="c">
         <span class="badge badge-yellow">Google Play Games</span>
-        <h1>27 badges. 3 leaderboards.</h1>
+        <h1>27 badges. 5 leaderboards.</h1>
         <p>Every achievement in Circuit Trace, what unlocks it, and where you can see your rank globally.</p>
     </div>
 </header>
@@ -114,11 +115,23 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
 
         <div class="section-head">
             <span class="badge badge-cyan">Global Leaderboards</span>
-            <h2>Three ways to climb</h2>
-            <p>Powered by Google Play Games. Sign in once, your scores sync everywhere.</p>
+            <h2>Five ways to climb</h2>
+            <p>Powered by Google Play Games. From version 2.5.1 you see the top 25 and your own place inside the game. <a href="blog/world-leaderboard.html">How it works →</a></p>
         </div>
 
         <div class="leaderboards-grid">
+
+            <div class="leaderboard-card">
+                <img decoding="async" loading="lazy" width="320" height="320" src="assets/img/badges/leaderboard_xp.webp" alt="Most XP leaderboard">
+                <h3>Most XP</h3>
+                <p>Every puzzle and every duel gives XP. The player with the most XP stands on top.</p>
+            </div>
+
+            <div class="leaderboard-card">
+                <img decoding="async" loading="lazy" width="320" height="320" src="assets/img/badges/leaderboard_duel.webp" alt="Wire Duel leaderboard">
+                <h3>Wire Duel</h3>
+                <p>Win matches online, on the same wifi or against the computer. The most wins lead the list.</p>
+            </div>
 
             <div class="leaderboard-card">
                 <img decoding="async" loading="lazy" width="320" height="320" src="assets/img/badges/leaderboard_daily.webp" alt="Daily Challenge leaderboard">
@@ -154,7 +167,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
             <ul style="list-style: none; max-width: 540px; margin: 0 auto; text-align: left;">
                 <li class="mb-3">✓ Badges unlock automatically as you hit each milestone</li>
                 <li class="mb-3">✓ Leaderboard scores push every time you set a new record</li>
-                <li class="mb-3">✓ Progress survives new phones — just sign in on the new device</li>
+                <li class="mb-3">✓ Your badges and scores are still there on a new phone: just sign in again</li>
                 <li class="mb-3">✓ Zero email, phone number, or personal info required beyond your Play Games display name</li>
             </ul>
             <p class="small mt-6" style="color: var(--ink-mute);">Google Play Games is optional. Everything in the game works without it — you just won't see the badges or climb the global boards.</p>
