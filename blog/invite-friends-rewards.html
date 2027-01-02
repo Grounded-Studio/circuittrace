@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invite a Friend and Both Get a Reward | Circuit Trace</title>
+    <meta name="description" content="From version 2.5.0 you and your friend both get a reward in Circuit Trace: XP, titles, a profile frame, a card background and a win animation.">
+    <link rel="canonical" href="https://circuittrace.app/blog/invite-friends-rewards.html">
+    <link rel="alternate" hreflang="en" href="https://circuittrace.app/blog/invite-friends-rewards.html">
+    <link rel="alternate" hreflang="nl" href="https://circuittrace.app/nl/blog/vrienden-uitnodigen-beloning.html">
+    <link rel="alternate" hreflang="x-default" href="https://circuittrace.app/blog/invite-friends-rewards.html">
+    <script src="/assets/js/lang.js?v=1"></script>
+    <link rel="icon" type="image/png" href="../assets/icons/icon64.png">
+    <meta name="theme-color" content="#FAFAF8">
+    <meta property="og:title" content="Invite a friend and you both get a reward">
+    <meta property="og:description" content="From version 2.5.0 you and your friend both get a reward in Circuit Trace: XP, titles, a profile frame, a card background and a win animation.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://circuittrace.app/blog/invite-friends-rewards.html">
+    <meta property="og:image" content="https://circuittrace.app/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Invite a friend and you both get a reward", "description": "From version 2.5.0 you and your friend both get a reward in Circuit Trace: XP, titles, a profile frame, a card background and a win animation.", "image": "https://circuittrace.app/assets/img/invite-list.webp", "author": {"@type": "Organization", "name": "Grounded Studio"}, "publisher": {"@type": "Organization", "name": "Grounded Studio", "logo": {"@type": "ImageObject", "url": "https://circuittrace.app/assets/icons/icon512.png"}}, "datePublished": "2027-01-02", "dateModified": "2027-01-02", "mainEntityOfPage": "https://circuittrace.app/blog/invite-friends-rewards.html", "inLanguage": "en"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://circuittrace.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://circuittrace.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Invite rewards", "item": "https://circuittrace.app/blog/invite-friends-rewards.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I have to pay for these rewards?", "acceptedAnswer": {"@type": "Answer", "text": "No. They can only be earned by inviting friends and are not for sale."}}, {"@type": "Question", "name": "Does a friend who already plays count?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only new players count, and each friend counts once."}}, {"@type": "Question", "name": "I invited someone but nothing happened. Why?", "acceptedAnswer": {"@type": "Answer", "text": "Your friend has to tap Add friend and solve 5 puzzles first. After that, open your Friends screen. You both need version 2.5.0 or newer."}}]}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"></noscript>
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261116b">
+    <style>
+        .post-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px auto 12px; max-width: 720px; }
+        .post-shots.two { grid-template-columns: repeat(2, 1fr); max-width: 520px; }
+        .post-shots.one { grid-template-columns: 1fr; max-width: 240px; }
+        .post-shots figure { margin: 0; }
+        .post-shots img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.35); }
+        .post-shots figcaption { margin-top: 10px; text-align: center; font-size: .88rem; color: var(--ink-mute); }
+        .post-shots figcaption strong { display: block; color: var(--ink); font-size: .95rem; }
+        @media (max-width: 600px) { .post-shots { grid-template-columns: repeat(2, 1fr); } }
+        .post-tip { background: var(--bg-soft); border: 1px solid var(--border); border-left: 4px solid var(--orange); border-radius: 14px; padding: 18px 22px; margin: 28px 0; }
+        .post-tip p:last-child { margin-bottom: 0; }
+        .post-levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0; }
+        .post-levels div { background: var(--bg-card); border: 1.5px solid var(--border); border-radius: 14px; padding: 16px; text-align: center; }
+        .post-levels strong { display: block; font-size: 1.05rem; }
+        .post-levels span { color: var(--ink-mute); font-size: .88rem; }
+        @media (max-width: 600px) { .post-levels { grid-template-columns: 1fr; } }
+    </style>
+<!-- xp-css:start --><style>.xp{padding:40px 20px;border-top:1px solid rgba(127,127,127,.2);color:inherit;font-family:inherit}
+.xp-in{max-width:1080px;margin:0 auto}
+.xp-h{margin:0 0 16px;text-align:center;font-size:1.05rem;font-weight:700;line-height:1.3}
+.xp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+a.xp-card{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.2);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+a.xp-card:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.45)}
+.xp-card img{width:48px;height:48px;border-radius:12px;flex:0 0 48px;margin:0}
+.xp-t{display:block;font-weight:700;font-size:.98rem;line-height:1.25}
+.xp-d{display:block;margin-top:3px;font-size:.84rem;line-height:1.4;opacity:.75}
+.xp-note{margin:14px 0 0;text-align:center;font-size:.78rem;opacity:.65}
+.xp-note a{color:inherit}
+.xp [data-xp-lang]{display:none}
+html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lang="en"]{display:block}</style><!-- xp-css:end -->
+</head>
+<body>
+
+<nav>
+    <div class="c nav-inner">
+        <a href="../" class="nav-logo"><img decoding="async" width="96" height="96" src="../assets/img/logo-96.webp" alt=""><span>Circuit Trace</span></a>
+        <ul class="nav-links">
+            <li><a href="../">Home</a></li>
+            <li><a href="../features.html">Features</a></li>
+            <li><a href="../modes.html">Modes</a></li><li><a href="../daily/">Daily</a></li>
+            <li><a href="../themes.html">Themes</a></li>
+            <li><a href="../editor.html">Editor</a></li>
+            <li><a href="../support.html">Support</a></li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" class="nav-cta">Download →</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+    <a href="../">🏠 Home</a><a href="../features.html">✨ Features</a><a href="../modes.html">🎮 Modes</a><a href="../daily/">🧩 Daily Puzzle</a><a href="../themes.html">🌈 Themes &amp; FX</a><a href="../editor.html">🎨 Puzzle Editor</a><a href="../achievements.html">🏆 Achievements</a><a href="../support.html">💬 Support</a><a href="../contact.html">✉️ Contact</a><a href="./">📝 Blog</a>
+    <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">⬇️ Download</a>
+</div>
+
+
+<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="c"><ol><li><a href="../">Home</a></li><li><a href="./">Blog</a></li><li aria-current="page">Invite rewards</li></ol></div></nav>
+
+<header class="page-header">
+    <div class="c">
+        <span class="badge badge-magenta">New in 2.5.0</span>
+        <h1>Invite a friend and you both get a reward</h1>
+        <p>📅 2 January 2027 · ⏱ 2 min read · ✍️ Grounded Studio</p>
+    </div>
+</header>
+
+<section class="section">
+    <div class="c">
+        <div class="prose">
+            <p>Puzzles are more fun when you can compare with someone. From <strong>version 2.5.0</strong> Circuit Trace says thank you when you bring a friend along, and your friend gets something too. The update is on its way to Google Play, so it can take a few days before you see it.</p>
+            <div class="post-shots"><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../assets/img/invite-list.webp" alt="The friends screen with the invite button and a bar showing 2 of 3 friends"><figcaption><strong>Your progress</strong>How many friends until the next one?</figcaption></figure><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../assets/img/invite-ask.webp" alt="The question Add Sam, with the promise of 100 XP"><figcaption><strong>Your friend</strong>Sees this after the first puzzle</figcaption></figure><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../assets/img/invite-reward.webp" alt="A reward window with 100 XP and the title Connector"><figcaption><strong>The reward</strong>For you, when your friend joins in</figcaption></figure></div>
+
+            <h2>How it works</h2>
+            <ol>
+                <li>Open <strong>FRIENDS</strong> in the main menu and tap <strong>INVITE A FRIEND</strong>. Send the link with any app you like.</li>
+                <li>Your friend installs the game with that link. After the first solved puzzle the game asks if they want to add you.</li>
+                <li>Once your friend has solved <strong>5 puzzles</strong>, you both get your reward.</li>
+            </ol>
+            <p>Did the question not appear? Tapping the link again or typing your five-character code under FRIENDS works too.</p>
+
+            <h2>What you get</h2>
+            <ul>
+                <li><strong>1 friend:</strong> 100 XP and the title <em>Connector</em></li>
+                <li><strong>3 friends:</strong> the profile frame <em>Chain</em></li>
+                <li><strong>5 friends:</strong> the card background <em>Network</em></li>
+                <li><strong>10 friends:</strong> the win animation <em>Linked</em>, which plays when you solve a puzzle</li>
+            </ul>
+            <p>Your friend gets 100 XP and the title <em>Invited</em>. You choose what you wear in your profile, and your friends see your title, frame and background.</p>
+            <div class="post-shots one"><figure><img decoding="async" loading="lazy" width="540" height="1170" src="../assets/img/invite-profile.webp" alt="A friend profile with the Chain frame, the Connector title and the Network background"><figcaption><strong>On your profile</strong>Chain, Connector and Network</figcaption></figure></div>
+
+            <h2>The fine print, in plain words</h2>
+            <ul>
+                <li>Only <strong>new players</strong> count, and every friend counts once.</li>
+                <li>Your friend has 14 days after the first start to say yes to the invite.</li>
+                <li>It is decoration and XP only. It gives no advantage in duels.</li>
+            </ul>
+            <div class="post-tip"><p><strong>Tip.</strong> Do you have a friend on the same sofa? Start a <a href="wire-duel-online-multiplayer.html">Wire Duel</a> right after the 5 puzzles.</p></div>
+
+            <hr>
+            <p><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Get Circuit Trace free on Google Play</a> and send your first invite. What we store for this is in the <a href="../privacy.html">privacy policy</a>.</p>
+
+            <h2>Frequently asked questions</h2>
+
+            <h3>Do I have to pay for these rewards?</h3>
+            <p>No. They can only be earned by inviting friends and are not for sale.</p>
+
+            <h3>Does a friend who already plays count?</h3>
+            <p>No. Only new players count, and each friend counts once.</p>
+
+            <h3>I invited someone but nothing happened. Why?</h3>
+            <p>Your friend has to tap Add friend and solve 5 puzzles first. After that, open your Friends screen. You both need version 2.5.0 or newer.</p>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- xp:start --><section class="xp" aria-label="Try our other apps"><div class="xp-in"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pawn race with cards. Free on Google Play.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></section><!-- xp:end -->
+<footer>
+    <div class="c">
+        <div class="foot-grid">
+            <div class="foot-brand"><img decoding="async" width="96" height="96" src="../assets/img/logo-96.webp" alt="Circuit Trace logo"><p class="foot-name">Circuit Trace</p><p>Minimalist flow puzzle game by Grounded Studio.</p></div>
+            <div class="foot-col"><p class="foot-h">Product</p><ul><li><a href="../features.html">Features</a></li><li><a href="../modes.html">Game Modes</a></li><li><a href="../themes.html">Themes &amp; FX</a></li><li><a href="../editor.html">Puzzle Editor</a></li><li><a href="../achievements.html">Achievements</a></li><li><a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank">Download</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Resources</p><ul><li><a href="../support.html">Support & FAQ</a></li><li><a href="../press.html">Press Kit</a></li><li><a href="./">Blog</a></li><li><a href="https://grounded-studio.app" target="_blank">Grounded Studio</a></li></ul></div>
+            <div class="foot-col"><p class="foot-h">Legal</p><ul><li><a href="../privacy.html">Privacy Policy</a></li><li><a href="../terms.html">Terms of Service</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+        </div>
+        <div class="foot-bottom"><div>© 2027 Grounded Studio · <a href="../nl/blog/vrienden-uitnodigen-beloning.html" class="lang-switch" hreflang="nl" lang="nl">Nederlands</a></div><div class="foot-socials"><a href="https://tiktok.com/@circuit_trace" target="_blank">🎵</a><a href="https://instagram.com/circuittracegame" target="_blank">📸</a><a href="https://facebook.com/profile.php?id=61594812523243" target="_blank">📘</a><a href="https://www.youtube.com/@CircuitTraceGame" target="_blank" aria-label="YouTube">▶️</a><a href="https://linktr.ee/grounded_studio" target="_blank" rel="noopener" aria-label="All links" title="All links">🔗</a></div></div>
+    </div>
+</footer>
+
+<script src="../assets/js/main.js?v=20261026b" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6dda600516274b5c81183e09a94936a2"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/assets/js/xmas.js?v=20261228" data-flake="#8fb3e0" defer></script>
+</body>
+</html>
