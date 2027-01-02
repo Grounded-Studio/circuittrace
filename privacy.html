@@ -103,11 +103,11 @@
             <p>Circuit Trace does not include a crash reporting SDK. Google Play may share anonymous crash and stability statistics with us (for example via Android vitals). If something goes wrong, the fastest way to reach us is the <a href="contact.html">contact page</a>.</p>
 
             <h3>Firebase (Friends, Challenges and Community)</h3>
-            <p>The social features (adding friends by invite link or code, puzzle challenges and the Community puzzle browser) run on Google Firebase (Cloud Firestore, Firebase Authentication and Cloud Messaging). When the app starts on Android it signs in anonymously and creates a small player profile, so friends can find you by code. The following data is stored:</p>
+            <p>The social features (adding friends by invite link, puzzle challenges and the Community puzzle browser) run on Google Firebase (Cloud Firestore, Firebase Authentication and Cloud Messaging). When the app starts on Android it signs in anonymously and creates a small player profile, so your invite link leads to you. The following data is stored:</p>
             <ul>
                 <li>An anonymous Firebase user ID (random string, created automatically — not linked to your name, email or Google account)</li>
                 <li>A display name (your in-game player name, or "PLAYER" if you never set one)</li>
-                <li>A 5-character friend code you can share with others</li>
+                <li>A short friend code. It is part of your invite link</li>
                 <li>A Firebase Cloud Messaging registration token (for notifications when a friend challenges you)</li>
                 <li>Challenges you create (puzzle code, solve time, moves) and attempts you post on challenges</li>
                 <li>Your friends list (links between anonymous IDs)</li>

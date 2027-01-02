@@ -54,20 +54,11 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
         <p class="lead mb-8">Installeer Circuit Trace om de uitnodiging aan te nemen, samen te spelen en elkaar uit te dagen met puzzels.</p>
 
         <div style="background: var(--bg-card); padding: 32px; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); border: 1px solid var(--border); max-width: 500px; margin: 0 auto;">
-            <div style="margin-bottom: 20px;">
-                <div style="font-size: 0.85rem; color: var(--ink-mute); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600;">Vriendencode</div>
-                <div class="mono" id="friendCode" style="font-size: 1.75rem; font-weight: 700; letter-spacing: 0.05em; color: var(--accent); padding: 16px; background: var(--bg-soft); border-radius: var(--radius);">LADEN...</div>
-            </div>
             <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener" class="btn-playstore" style="width: 100%; justify-content: center;">
                 <svg viewBox="0 0 24 24" fill="none"><path d="M3.18 23.75c.36.2.78.22 1.15.07l12.5-11.5L13.67 9 3.18 23.75Z" fill="#EA4335"/><path d="M20.82 10.26a1.5 1.5 0 0 0 0-2.52l-3.17-1.84-3.64 3.35 3.64 3.35 3.17-1.34Z" fill="#FBBC04"/><path d="M3.18.25 13.67 9l3.16-2.9L4.33.18C3.96.03 3.54.05 3.18.25Z" fill="#4285F4"/><path d="M3.18.25C2.49.64 2 1.38 2 2.25v19.5c0 .87.49 1.61 1.18 2l10.49-12L3.18.25Z" fill="#34A853"/></svg>
                 <div class="pstext"><small>Download op</small><span>Google Play</span></div>
             </a>
             <p class="small mt-6" style="color: var(--ink-mute);">Gratis · Android 8.0+ · 65 MB</p>
-        </div>
-
-        <div class="mt-8">
-            <p class="small">Heb je Circuit Trace al?</p>
-            <p class="small mt-2">Open de app → Creator → Vriend toevoegen → plak de vriendencode hierboven.</p>
         </div>
     </div>
 </section>
@@ -98,26 +89,10 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
 </footer>
 
 <script>
-// Parse invite code from URL
+// Old invite links: on to the new page, which opens the game.
 (function () {
-    const params = new URLSearchParams(window.location.search);
-    const code = params.get('code') || '';
-    const name = params.get('name') || '';
-
-    if (code) {
-        document.getElementById('friendCode').textContent = code;
-    } else {
-        document.getElementById('friendCode').textContent = "GEEN CODE";
-        document.getElementById('inviterBadge').textContent = "⚠️ Deze uitnodiging klopt niet";
-    }
-
-    if (name) {
-        document.getElementById('inviterName').textContent = decodeURIComponent(name);
-    }
-
-    // Try to open the app via deep link (if installed)
-    // Note: Android App Links handle this automatically if assetlinks.json is set up
-    // For now, we just show the code to copy manually
+    var m = /[?&]code=([A-Za-z0-9]{4,10})(?:&|$)/.exec(location.search);
+    if (m) location.replace('/friend/?c=' + m[1]);
 })();
 </script>
 <script src="../assets/js/main.js?v=20261026b" defer></script>
