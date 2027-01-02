@@ -76,8 +76,8 @@
             </div>
             <ol class="fi-steps" id="fSteps">
                 <li>Install Circuit Trace from Google Play.</li>
-                <li>Tap this invite link again, or open FRIENDS in the game.</li>
-                <li>Enter the code to add your friend.</li>
+                <li>Solve your first puzzle. The game then asks if you want to add your friend.</li>
+                <li>No question? Tap this link again or enter the code under FRIENDS.</li>
             </ol>
         </div>
     </div>
@@ -88,15 +88,15 @@
   var T = {
     en: { title: "You've been invited!", body: "A friend wants to play Circuit Trace with you. Open the invite in the app and you're friends with one tap.",
           open: "Open in Circuit Trace", play: "Get it free on Google Play", lbl: "New to the game? Your friend's code:", copy: "Copy", copied: "Copied ✓",
-          steps: ["Install Circuit Trace from Google Play.", "Tap this invite link again, or open FRIENDS in the game.", "Enter the code to add your friend."],
+          steps: ["Install Circuit Trace from Google Play.", "Solve your first puzzle. The game then asks if you want to add your friend.", "No question? Tap this link again or enter the code under FRIENDS."],
           foot: "Free neon puzzle game · 700+ puzzles · ", bad: "This invite link is incomplete. Ask your friend to send it again." },
     nl: { title: "Je bent uitgenodigd!", body: "Een vriend wil Circuit Trace met je spelen. Open de uitnodiging in de app en jullie zijn met één tik vrienden.",
           open: "Open in Circuit Trace", play: "Gratis in de Play Store", lbl: "Nieuw in de game? De code van je vriend:", copy: "Kopieer", copied: "Gekopieerd ✓",
-          steps: ["Installeer Circuit Trace via de Play Store.", "Tik nog een keer op deze uitnodigingslink, of open VRIENDEN in de game.", "Vul de code in om je vriend toe te voegen."],
+          steps: ["Installeer Circuit Trace via de Play Store.", "Los je eerste puzzel op. De game vraagt dan of je je vriend wilt toevoegen.", "Geen vraag gekregen? Tik nog een keer op deze link of vul de code in bij VRIENDEN."],
           foot: "Gratis neon puzzelspel · 700+ puzzels · ", bad: "Deze uitnodigingslink is niet compleet. Vraag je vriend om hem opnieuw te sturen." },
     de: { title: "Du bist eingeladen!", body: "Ein Freund möchte Circuit Trace mit dir spielen. Öffne die Einladung in der App und ihr seid mit einem Tipp befreundet.",
           open: "In Circuit Trace öffnen", play: "Gratis bei Google Play", lbl: "Neu im Spiel? Der Code deines Freundes:", copy: "Kopieren", copied: "Kopiert ✓",
-          steps: ["Installiere Circuit Trace über Google Play.", "Tippe noch einmal auf diesen Einladungslink oder öffne FREUNDE im Spiel.", "Gib den Code ein, um deinen Freund hinzuzufügen."],
+          steps: ["Installiere Circuit Trace über Google Play.", "Löse dein erstes Rätsel. Das Spiel fragt dann, ob du deinen Freund hinzufügen möchtest.", "Keine Frage bekommen? Tippe noch einmal auf diesen Link oder gib den Code unter FREUNDE ein."],
           foot: "Gratis Neon-Rätselspiel · über 700 Rätsel · ", bad: "Dieser Einladungslink ist unvollständig. Bitte deinen Freund, ihn noch einmal zu schicken." }
   };
   var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
@@ -120,6 +120,10 @@
   }
   $('fCode').textContent = code;
   $('fCodeBox').hidden = false;
+  // Google Play passes this on to the game at the first start, so a new player
+  // does not have to tap the invite again.
+  play += '&referrer=' + encodeURIComponent('utm_source=friend&utm_medium=invite&utm_content=' + code);
+  $('fPlay').href = play;
   // Android: hand the same link to the app; Chrome falls back to the Play Store.
   var isAndroid = /Android/i.test(navigator.userAgent);
   $('fOpen').href = isAndroid
